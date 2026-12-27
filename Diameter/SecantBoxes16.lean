@@ -1,13 +1,6 @@
 module
 
-public import Diameter.Defs
-public import Diameter.SecantBoxes
-public import Diameter.SecantLosing16
-public import Diameter.FiltersWord
-
-/-!
-# Certified rational vertex boxes for the eleven exclusion references
--/
+public import Diameter.SecantBoxes16Part01
 
 @[expose] public section
 
@@ -15,22 +8,14 @@ namespace Erdos1045.Secant.Order16
 
 open Price ReferenceBoxes
 
-def box (code : ℕ) (i : Fin 16) : CQI := (Z code i).box scale
-
-def transBox (code : ℕ) (i : Fin 8) : QI :=
-  (transversePart (Filters.word 8 code) 40 i).round (10^22)
-
-def checkVertices (code : ℕ) : Bool :=
-  (List.finRange 16).all fun i ↦
-    withinVertex scale (Z code i) (vertex (Filters.word 8 code) 40 i)
-
-set_option maxHeartbeats 3000000 in
-set_option maxRecDepth 8192 in
-theorem away : (SecantMatrix.Enclosure.Regular.eps 8 40).Away := by decide +kernel
-
 set_option maxHeartbeats 60000000 in
 set_option maxRecDepth 12000 in
-theorem vertices_checked : losing.all checkVertices = true := by decide +kernel
+private theorem boxBatch1 : List.all [18, 10, 4, 2, 0] checkVertices = true := by decide +kernel
+
+theorem vertices_checked : losing.all checkVertices = true := by
+  have he : losing = [12, 44, 20, 36, 42, 8] ++ [18, 10, 4, 2, 0] := by decide +kernel
+  rw [he]
+  simp only [List.all_append, boxBatch0, boxBatch1, Bool.and_true]
 
 variable {code : ℕ}
 

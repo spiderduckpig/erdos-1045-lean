@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantTicks66
+import Diameter.SecantFamily64
 
 /-!
 # Integer comparisons for order 66

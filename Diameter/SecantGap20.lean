@@ -1,46 +1,12 @@
 module
 
-public import Diameter.Defs
-public import Diameter.SecantBoxes20
-public import Diameter.StationaryLog
-public import Diameter.IntervalTrials
-public import Diameter.MatrixLoser20Data
-
-/-!
-# Absolute comparison target for the order-20 exclusion tests
--/
+public import Diameter.SecantGap20Part05
 
 @[expose] public section
 
 namespace Erdos1045.Secant.Order20
 
 open SecantMatrix.Loser20 (gap)
-
-noncomputable def target : ℝ := (GridTrial.target 20 : ℝ) + Real.log ((20 : ℝ)^20)
-
-def interval (code : ℕ) : QI := ⟨0, gap code + GridTrial.target 20⟩
-
-def checkGap (code : ℕ) : Bool := Stationary.checkNormalized (box code) (interval code)
-
-set_option maxRecDepth 14000 in
-set_option maxHeartbeats 40000000 in
-private theorem gapBatch0 : List.all [48, 88, 24, 52, 100, 92] checkGap = true := by decide +kernel
-
-set_option maxRecDepth 14000 in
-set_option maxHeartbeats 40000000 in
-private theorem gapBatch1 : List.all [204, 44, 40, 76, 178, 172] checkGap = true := by decide +kernel
-
-set_option maxRecDepth 14000 in
-set_option maxHeartbeats 40000000 in
-private theorem gapBatch2 : List.all [84, 72, 148, 82, 12, 36] checkGap = true := by decide +kernel
-
-set_option maxRecDepth 14000 in
-set_option maxHeartbeats 40000000 in
-private theorem gapBatch3 : List.all [20, 68, 170, 146, 16, 74] checkGap = true := by decide +kernel
-
-set_option maxRecDepth 14000 in
-set_option maxHeartbeats 40000000 in
-private theorem gapBatch4 : List.all [42, 38, 34, 8, 18, 10] checkGap = true := by decide +kernel
 
 set_option maxRecDepth 14000 in
 set_option maxHeartbeats 40000000 in

@@ -1,0 +1,71 @@
+module
+
+public import Diameter.StationarySamples122MidPart02
+
+@[expose] public section
+
+namespace Erdos1045.Stationary.Order122
+
+open Grid
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom60 : Segment sampleCheck 60 65 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom65 : Segment sampleCheck 65 70 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom70 : Segment sampleCheck 70 75 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom75 : Segment sampleCheck 75 80 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom80 : Segment sampleCheck 80 85 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom85 : Segment sampleCheck 85 90 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom90 : Segment sampleCheck 90 95 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom95 : Segment sampleCheck 95 100 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom100 : Segment sampleCheck 100 105 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom105 : Segment sampleCheck 105 110 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom110 : Segment sampleCheck 110 115 :=
+  Segment.checked (by decide +kernel)
+
+set_option maxHeartbeats 26000000 in
+set_option maxRecDepth 8000 in
+theorem checkedFrom115 : Segment sampleCheck 115 120 :=
+  Segment.checked (by decide +kernel)
+
+end Erdos1045.Stationary.Order122

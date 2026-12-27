@@ -1,22 +1,12 @@
 module
 
-public import Diameter.StationaryOrder106
-public import Diameter.StationaryAngles
+public import Diameter.StationaryAngles106Part01
 
 @[expose] public section
 
 namespace Erdos1045.Stationary.Order106
 
 open Grid
-
-theorem multipliers_pos (k : Fin 106) : 0 < weights root k :=
-  weights_positive root_mem weights_checked k
-
-set_option maxHeartbeats 26000000 in
-set_option maxRecDepth 8000 in
-theorem rotations :
-    Secant.Rotations (Word.canonical 53) Secant.grid Secant.mid (points root) 0.02 0.02 :=
-  Grid.rotations root_mem (by decide +kernel)
 
 set_option maxHeartbeats 24000000 in
 set_option maxRecDepth 8000 in

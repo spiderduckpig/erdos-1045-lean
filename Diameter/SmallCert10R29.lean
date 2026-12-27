@@ -1,6 +1,6 @@
 module
 
-public import Diameter.GraphMatrixLower
+public import Diameter.SmallCert10R29Group2
 
 @[expose] public section
 
@@ -10,248 +10,21 @@ namespace Erdos1045.Small.Cert10R29
 
 open Sine
 
-def ref : ℕ → Box
-  | 0 => 0
-  | 1 => Box.exactRat (40983813739019/100000000000000)
-  | 2 => Box.exactRat (66868825665721/100000000000000)
-  | 3 => Box.exactRat (108752593216258/100000000000000)
-  | 4 => Box.exactRat (133313427392690/100000000000000)
-  | 5 => Box.exactRat (157816358063331/100000000000000)
-  | 6 => Box.exactRat (201269436158043/100000000000000)
-  | 7 => Box.exactRat (233394213300486/100000000000000)
-  | 8 => Box.exactRat (253757684544114/100000000000000)
-  | 9 => Box.exactRat (277311733085466/100000000000000)
-  | _ => Box.pi
-
-def coord : ℕ → Option (Fin 9)
-  | 1 => some 0
-  | 2 => some 1
-  | 3 => some 2
-  | 4 => some 3
-  | 5 => some 4
-  | 6 => some 5
-  | 7 => some 6
-  | 8 => some 7
-  | 9 => some 8
-  | _ => none
-
-def keys (i : Fin 42) : Key :=
-  match i.val with
-  | 0 => ⟨[0],true,false⟩
-  | 1 => ⟨[0,2],false,false⟩
-  | 2 => ⟨[2],true,false⟩
-  | 3 => ⟨[1],true,false⟩
-  | 4 => ⟨[2,5],false,false⟩
-  | 5 => ⟨[5],true,false⟩
-  | 6 => ⟨[3,4],true,false⟩
-  | 7 => ⟨[2,5,8],false,false⟩
-  | 8 => ⟨[8],true,false⟩
-  | 9 => ⟨[6,7],true,false⟩
-  | 10 => ⟨[5,8],false,false⟩
-  | 11 => ⟨[5,8,9],false,false⟩
-  | 12 => ⟨[8,9],true,false⟩
-  | 13 => ⟨[1,8,9],false,false⟩
-  | 14 => ⟨[9],true,false⟩
-  | 15 => ⟨[1,9],false,false⟩
-  | 16 => ⟨[1,3,9],false,false⟩
-  | 17 => ⟨[1,3],false,false⟩
-  | 18 => ⟨[3],true,false⟩
-  | 19 => ⟨[3,4,6],false,false⟩
-  | 20 => ⟨[6],true,false⟩
-  | 21 => ⟨[4],true,false⟩
-  | 22 => ⟨[4,6],false,false⟩
-  | 23 => ⟨[4,6,7],false,false⟩
-  | 24 => ⟨[0,6,7],false,false⟩
-  | 25 => ⟨[7],true,false⟩
-  | 26 => ⟨[0,7],false,false⟩
-  | 27 => ⟨[0,2,7],false,false⟩
-  | 28 => ⟨[0,2,5],false,false⟩
-  | 29 => ⟨[1,3,8,9],false,false⟩
-  | 30 => ⟨[1,3,4,9],false,false⟩
-  | 31 => ⟨[1,3,4,6,9],false,false⟩
-  | 32 => ⟨[1,3,4],false,false⟩
-  | 33 => ⟨[1,3,4,6],false,false⟩
-  | 34 => ⟨[3,4,6,7],false,false⟩
-  | 35 => ⟨[0,4,6,7],false,false⟩
-  | 36 => ⟨[2,5,8,9],false,false⟩
-  | 37 => ⟨[1,5,8,9],false,false⟩
-  | 38 => ⟨[1,3,4,8,9],false,false⟩
-  | 39 => ⟨[1,3,4,6,7],false,false⟩
-  | 40 => ⟨[0,3,4,6,7],false,false⟩
-  | 41 => ⟨[0,2,6,7],false,false⟩
-  | _ => ⟨[],false,false⟩
-
-def f : Frame 9 42 := ⟨ref,fun i => i.val+1,coord,keys⟩
-
-def rows : List (Row 42) := [
-  ⟨2,0,100000000000000,100,.arc [0] [] 0 []⟩,
-  ⟨5,0,100000000000000,100,.arc [0,2] [1] 1 [⟨0,2,3,[(0,1),(2,1),(3,1)],3,[]⟩]⟩,
-  ⟨5,2,100000000000000,100,.arc [2] [] 2 []⟩,
-  ⟨8,2,100000000000000,100,.arc [2,5] [1] 4 [⟨2,5,6,[(2,1),(5,1),(6,1)],3,[]⟩]⟩,
-  ⟨9,2,100000000000000,100,.arc [2,5,8] [2,1] 7 [⟨4,8,9,[(4,1),(8,1),(9,1)],3,[]⟩,⟨2,5,6,[(2,1),(5,1),(6,1)],3,[]⟩,⟨2,8,6,[(2,1),(8,1),(6,1),(5,2),(9,2)],5,[]⟩]⟩,
-  ⟨8,5,100000000000000,100,.arc [5] [] 5 []⟩,
-  ⟨9,5,100000000000000,100,.arc [5,8] [1] 10 [⟨5,8,9,[(5,1),(8,1),(9,1)],3,[]⟩]⟩,
-  ⟨5,1,100000000000000,100,.arc [5,8,9] [1] 11 [⟨5,12,9,[(5,1),(12,1),(9,1)],3,[]⟩]⟩,
-  ⟨9,8,100000000000000,100,.arc [8] [] 8 []⟩,
-  ⟨8,1,100000000000000,100,.arc [8,9] [] 12 []⟩,
-  ⟨8,3,100000000000000,100,.arc [8,9,11] [2] 13 [⟨12,3,0,[(12,1),(3,1),(0,1)],3,[]⟩]⟩,
-  ⟨9,1,100000000000000,100,.arc [9] [] 14 []⟩,
-  ⟨9,3,100000000000000,100,.arc [9,11] [1] 15 [⟨14,3,0,[(14,1),(3,1),(0,1)],3,[]⟩]⟩,
-  ⟨9,4,100000000000000,100,.arc [9,11,13] [1,2] 16 [⟨14,17,0,[(14,1),(17,1),(0,1)],3,[]⟩,⟨14,18,2,[(14,1),(18,1),(2,1),(3,2),(0,2)],5,[]⟩,⟨3,18,2,[(3,1),(18,1),(2,1)],3,[]⟩]⟩,
-  ⟨3,1,100000000000000,100,.arc [1] [] 3 []⟩,
-  ⟨4,1,100000000000000,100,.arc [1,3] [1] 17 [⟨3,18,2,[(3,1),(18,1),(2,1)],3,[]⟩]⟩,
-  ⟨4,3,100000000000000,100,.arc [3] [] 18 []⟩,
-  ⟨6,3,100000000000000,100,.arc [3,4] [] 6 []⟩,
-  ⟨7,3,100000000000000,100,.arc [3,4,6] [2] 19 [⟨6,20,5,[(6,1),(20,1),(5,1)],3,[]⟩]⟩,
-  ⟨6,4,100000000000000,100,.arc [4] [] 21 []⟩,
-  ⟨7,4,100000000000000,100,.arc [4,6] [1] 22 [⟨21,20,5,[(21,1),(20,1),(5,1)],3,[]⟩]⟩,
-  ⟨4,0,100000000000000,100,.arc [4,6,7] [1] 23 [⟨21,9,5,[(21,1),(9,1),(5,1)],3,[]⟩]⟩,
-  ⟨7,6,100000000000000,100,.arc [6] [] 20 []⟩,
-  ⟨6,0,100000000000000,100,.arc [6,7] [] 9 []⟩,
-  ⟨6,2,100000000000000,100,.arc [6,7,10] [2] 24 [⟨9,0,12,[(9,1),(0,1),(12,1)],3,[]⟩]⟩,
-  ⟨7,0,100000000000000,100,.arc [7] [] 25 []⟩,
-  ⟨7,2,100000000000000,100,.arc [7,10] [1] 26 [⟨25,0,12,[(25,1),(0,1),(12,1)],3,[]⟩]⟩,
-  ⟨7,5,100000000000000,100,.arc [7,10,12] [1,2] 27 [⟨25,1,12,[(25,1),(1,1),(12,1)],3,[]⟩,⟨25,2,3,[(25,1),(2,1),(3,1),(0,2),(12,2)],5,[]⟩,⟨0,2,3,[(0,1),(2,1),(3,1)],3,[]⟩]⟩,
-  ⟨8,0,66697363336377,100,.arc [0,2,5] [1,2] 28 [⟨0,4,3,[(0,1),(4,1),(3,1)],3,[]⟩,⟨0,5,6,[(0,1),(5,1),(6,1),(2,2),(3,2)],5,[]⟩,⟨2,5,6,[(2,1),(5,1),(6,1)],3,[]⟩]⟩,
-  ⟨8,4,100000000000000,100,.cross 4 5 6 21 5⟩,
-  ⟨9,6,100000000000000,100,.cross 6 8 9 9 8⟩,
-  ⟨9,7,100000000000000,100,.cross 7 8 9 25 8⟩,
-  ⟨6,1,100000000000000,100,.cross 6 8 10 9 12⟩,
-  ⟨7,1,100000000000000,100,.cross 7 8 10 25 12⟩,
-  ⟨3,0,100000000000000,100,.cross 0 1 2 0 3⟩,
-  ⟨4,2,100000000000000,100,.cross 2 3 4 2 18⟩]
-
-def extras : List (Bonus 42) := [
-  ⟨46211401419313,.transfer 12 14 8⟩,
-  ⟨10000000000,.transfer 29 16 8⟩,
-  ⟨10000000000,.transfer 30 6 15⟩,
-  ⟨10000000000,.transfer 31 22 16⟩,
-  ⟨10000000000,.transfer 32 21 17⟩,
-  ⟨10000000000,.transfer 33 22 17⟩,
-  ⟨159907706108196,.transfer 19 22 18⟩,
-  ⟨10000000000,.transfer 34 23 18⟩,
-  ⟨10000000000,.transfer 35 26 22⟩,
-  ⟨39095586197068,.transfer 9 25 20⟩,
-  ⟨10000000000,.transfer 36 14 7⟩,
-  ⟨10000000000,.transfer 37 3 11⟩,
-  ⟨10000000000,.transfer 38 6 13⟩,
-  ⟨10000000000,.transfer 39 23 17⟩,
-  ⟨10000000000,.transfer 40 26 19⟩,
-  ⟨10000000000,.transfer 41 27 20⟩]
-
-def pivots : List (Pivot) := [
-  ⟨11659710840523,7,0⟩,
-  ⟨105453526003228,7,1⟩]
-
-def book : Plan 42 := ⟨[1,1,1,2,1,2,2],100000000000000,rows,extras,pivots⟩
-
-def factor : ℕ → ℕ → ℤ
-  | 0,0 => 7610183032
-  | 1,0 => 6216121697
-  | 1,1 => 22403532648
-  | 2,0 => -8620648108
-  | 2,1 => -18063499379
-  | 2,2 => 12755282990
-  | 3,0 => 11239636162
-  | 3,1 => 7636683257
-  | 3,2 => -8988193071
-  | 3,3 => 17192057702
-  | 4,1 => -5573118692
-  | 4,2 => 2020987778
-  | 4,3 => -7714054845
-  | 4,4 => 18668181842
-  | 5,0 => -11822419602
-  | 5,1 => 2685425817
-  | 5,2 => 4717651106
-  | 5,3 => -6960890443
-  | 5,4 => -16811301807
-  | 5,5 => 10252174517
-  | 6,0 => 9998360649
-  | 6,1 => -3658242935
-  | 6,2 => -7591341275
-  | 6,3 => 3765253706
-  | 6,4 => 4402527982
-  | 6,5 => -11371659714
-  | 6,6 => 14411950952
-  | 7,1 => -4968350816
-  | 7,2 => -3675185023
-  | 7,3 => -8598217032
-  | 7,4 => -4872229534
-  | 7,5 => 403451428
-  | 7,6 => -15828174594
-  | 7,7 => 9878979245
-  | 8,0 => -5375154781
-  | 8,1 => 11246540500
-  | 8,2 => 9547154936
-  | 8,3 => 3894897525
-  | 8,4 => 1209911665
-  | 8,5 => 11858663490
-  | 8,6 => 2653323261
-  | 8,7 => -9287326033
-  | 8,8 => 10251609359
-  | 9,1 => 5208174008
-  | 9,2 => -5199083039
-  | 9,3 => 703180205
-  | 9,4 => -385485389
-  | 9,5 => -9479453574
-  | 9,6 => -1276803419
-  | 9,7 => -459751574
-  | 9,8 => -10913254944
-  | 9,9 => 11363672852
-  | _,_ => 0
-
-def Z (i : Option (Fin 9)) (j : Fin 10) : ℤ :=
-  factor (i.elim 0 (fun a => a.val+1)) j.val
-
 set_option maxHeartbeats 12000000
 set_option maxRecDepth 14000
-
 set_option Elab.async false
 
-theorem passed : f.verified book = true := by decide +kernel
+def spec : Slice.Spec := (approxR0+approxR20)+approxA0+approxC0
 
+theorem certified : Slice.Covers (f.directBudget book) spec :=
+  f.directCover book (partR0.append partR20) partA0 partC0
 
-theorem paid : (f.budget book).chargeOK = true := by decide +kernel
-
-theorem row0 : lowerRow ((f.budget book).aug (boxLevel 10 (22469/100000))) Z 10000000000 100000000000000 BForm.number none = true ∧
-    lowerRow ((f.budget book).aug (boxLevel 10 (22469/100000))) Z 10000000000 100000000000000 BForm.number (some 0) = true ∧
-    lowerRow ((f.budget book).aug (boxLevel 10 (22469/100000))) Z 10000000000 100000000000000 BForm.number (some 1) = true := by
+theorem negative : certified.form.losing_lower (boxLevel 10 (22469/100000)) Z 10000000000 100000000000000 = true := by
   decide +kernel
-
-theorem row3 : lowerRow ((f.budget book).aug (boxLevel 10 (22469/100000))) Z 10000000000 100000000000000 BForm.number (some 2) = true ∧
-    lowerRow ((f.budget book).aug (boxLevel 10 (22469/100000))) Z 10000000000 100000000000000 BForm.number (some 3) = true ∧
-    lowerRow ((f.budget book).aug (boxLevel 10 (22469/100000))) Z 10000000000 100000000000000 BForm.number (some 4) = true := by
-  decide +kernel
-
-theorem row6 : lowerRow ((f.budget book).aug (boxLevel 10 (22469/100000))) Z 10000000000 100000000000000 BForm.number (some 5) = true ∧
-    lowerRow ((f.budget book).aug (boxLevel 10 (22469/100000))) Z 10000000000 100000000000000 BForm.number (some 6) = true ∧
-    lowerRow ((f.budget book).aug (boxLevel 10 (22469/100000))) Z 10000000000 100000000000000 BForm.number (some 7) = true := by
-  decide +kernel
-
-theorem row9 : lowerRow ((f.budget book).aug (boxLevel 10 (22469/100000))) Z 10000000000 100000000000000 BForm.number (some 8) = true := by
-  decide +kernel
-
-theorem negative : (f.budget book).losing_lower (boxLevel 10 (22469/100000)) Z 10000000000 100000000000000 = true := by
-  refine BForm.losing_lower_of_rows paid ?_
-  intro i
-  cases i with
-  | none => exact row0.1
-  | some i =>
-    fin_cases i
-    · exact row0.2.1
-    · exact row0.2.2
-    · exact row3.1
-    · exact row3.2.1
-    · exact row3.2.2
-    · exact row6.1
-    · exact row6.2.1
-    · exact row6.2.2
-    · exact row9
-
 
 theorem exclude {z : Fin 10 → ℂ} (p : Chart z) (hc : List.ofFn p.c = [1,1,1,2,1,2,2])
     (hi : Function.Injective z) : F p.slotsFn < level 10 ((22469/100000:ℚ):ℝ) := by
-  refine f.exclude_lower book p hc hi (f.fits_of ?_) rfl rfl passed negative
+  refine f.exclude_slice book p hc hi (f.fits_of ?_) rfl rfl passed certified negative
   intro i h
   interval_cases i <;> norm_num [f,coord,ref,p.t_zero,p.t_end]
 

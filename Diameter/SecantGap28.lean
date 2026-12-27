@@ -1,14 +1,6 @@
 module
 
-public import Diameter.Defs
-public import Diameter.SecantBoxes28
-public import Diameter.StationaryLog
-public import Diameter.IntervalTrials
-public import Diameter.MatrixLoser28Data
-
-/-!
-# Absolute comparison target for the order-28 exclusion tests
--/
+public import Diameter.SecantGap28Part01
 
 @[expose] public section
 
@@ -16,20 +8,14 @@ namespace Erdos1045.Secant.Order28
 
 open SecantMatrix.Loser28 (gap)
 
-noncomputable def target : ℝ := (GridTrial.target 28 : ℝ) + Real.log ((28 : ℝ)^28)
-
-def interval (code : ℕ) : QI := ⟨0, gap code + GridTrial.target 28⟩
-
-def checkGap (code : ℕ) : Bool := Stationary.checkNormalized (box code) (interval code)
-
 set_option maxRecDepth 14000 in
 set_option maxHeartbeats 40000000 in
-private theorem gapBatch0 : List.all [240, 224, 752] checkGap = true := by decide +kernel
+private theorem gapBatch1 : List.all [752] checkGap = true := by decide +kernel
 
 theorem gaps_checked : losing.all checkGap = true := by
-  have he : losing = [240, 224, 752] := by decide +kernel
+  have he : losing = [240, 224] ++ [752] := by decide +kernel
   rw [he]
-  simp only [List.all_append, gapBatch0, Bool.and_true]
+  simp only [List.all_append, gapBatch0, gapBatch1, Bool.and_true]
 
 theorem gap_le {code : ℕ} (hc : code ∈ losing) :
     Real.log (Δ (reference (Filters.word 14 code))) -

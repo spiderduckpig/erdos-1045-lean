@@ -1,10 +1,11 @@
 module
 
-public import Diameter.MatrixBalancedFast
+public import Diameter.ProjectionBalancedPacked
 public import Diameter.MatrixFrame48
 public import Diameter.MatrixRoot48Gram
 public import Diameter.SecantFamily48
 public import Diameter.StationaryCenter48
+import Diameter.MatrixRoot46
 
 @[expose] public section
 
@@ -22,13 +23,15 @@ def data : Balanced.Input 24 where
   delta := delta
 
 def block (start count : ℕ) : Bool :=
-  Fixed.scan (Fixed.plain data.fastEntries) centers start count
+  Fixed.scan (Fixed.plain data.packedEntries) centers start count
 
 set_option maxHeartbeats 48000000
 set_option maxRecDepth 32000
 set_option Elab.async false
 
 theorem ready : data.Ready := by decide +kernel
+
+theorem mild : data.Mild := by decide +kernel
 
 private theorem r0 : block 0 44 = true := by decide +kernel
 
@@ -55,6 +58,6 @@ theorem negative {y : Stationary.State 48}
     (hy : y ∈ Metric.closedBall (Stationary.Grid.decode center) Stationary.radius) :
     NegDef (Secant.winningMatrix (Word.canonical 24) y
       (priceL 65280) (priceK 65280) tau delta 0.02 0.10) :=
-  Balanced.scan_negative (X := data) verified Frame48.checked ready checked hy
+  Balanced.packed_negative (X := data) verified Frame48.checked ready mild checked hy
 
 end Erdos1045.SecantMatrix.Root48

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixRoot62Mid
+import Diameter.MatrixRoot62Part2
 
 @[expose] public section
 

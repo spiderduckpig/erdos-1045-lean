@@ -1,0 +1,338 @@
+module
+
+public import Diameter.StationaryFast
+public import Diameter.StationaryDelta
+public import Diameter.StationaryDirections
+public import Diameter.StationaryCenter100
+public import Diameter.StationaryGrid100
+
+@[expose] public section
+
+namespace Erdos1045.Stationary.Order100
+
+open Grid
+
+def localRows : Rows 100 := fun i =>
+  if i.val < 50 then
+    if i.val < 25 then
+      if i.val < 12 then
+        if i.val < 6 then
+          if i.val < 3 then
+            if i.val < 1 then
+              [0]
+            else
+              if i.val < 2 then
+                [1, 50]
+              else
+                [2, 51]
+          else
+            if i.val < 4 then
+              [3, 52]
+            else
+              if i.val < 5 then
+                [4, 53]
+              else
+                [5, 54]
+        else
+          if i.val < 9 then
+            if i.val < 7 then
+              [6, 55]
+            else
+              if i.val < 8 then
+                [7, 56]
+              else
+                [8, 57]
+          else
+            if i.val < 10 then
+              [9, 58]
+            else
+              if i.val < 11 then
+                [10, 59]
+              else
+                [11, 60]
+      else
+        if i.val < 18 then
+          if i.val < 15 then
+            if i.val < 13 then
+              [12, 61]
+            else
+              if i.val < 14 then
+                [13, 62]
+              else
+                [14, 63]
+          else
+            if i.val < 16 then
+              [15, 64]
+            else
+              if i.val < 17 then
+                [16, 65]
+              else
+                [17, 66, 67]
+        else
+          if i.val < 21 then
+            if i.val < 19 then
+              [18, 68]
+            else
+              if i.val < 20 then
+                [19, 69]
+              else
+                [20, 70]
+          else
+            if i.val < 23 then
+              if i.val < 22 then
+                [21, 71]
+              else
+                [22, 72]
+            else
+              if i.val < 24 then
+                [23, 73]
+              else
+                [24, 74]
+    else
+      if i.val < 37 then
+        if i.val < 31 then
+          if i.val < 28 then
+            if i.val < 26 then
+              [25, 75]
+            else
+              if i.val < 27 then
+                [26, 76]
+              else
+                [27, 77]
+          else
+            if i.val < 29 then
+              [28, 78]
+            else
+              if i.val < 30 then
+                [29, 79]
+              else
+                [30, 80]
+        else
+          if i.val < 34 then
+            if i.val < 32 then
+              [31, 81]
+            else
+              if i.val < 33 then
+                [32, 82]
+              else
+                [33]
+          else
+            if i.val < 35 then
+              [34, 83]
+            else
+              if i.val < 36 then
+                [35, 84]
+              else
+                [36, 85]
+      else
+        if i.val < 43 then
+          if i.val < 40 then
+            if i.val < 38 then
+              [37, 86]
+            else
+              if i.val < 39 then
+                [38, 87]
+              else
+                [39, 88]
+          else
+            if i.val < 41 then
+              [40, 89]
+            else
+              if i.val < 42 then
+                [41, 90]
+              else
+                [42, 91]
+        else
+          if i.val < 46 then
+            if i.val < 44 then
+              [43, 92]
+            else
+              if i.val < 45 then
+                [44, 93]
+              else
+                [45, 94]
+          else
+            if i.val < 48 then
+              if i.val < 47 then
+                [46, 95]
+              else
+                [47, 96]
+            else
+              if i.val < 49 then
+                [48, 97]
+              else
+                [49, 98]
+  else
+    if i.val < 75 then
+      if i.val < 62 then
+        if i.val < 56 then
+          if i.val < 53 then
+            if i.val < 51 then
+              [0, 50, 99]
+            else
+              if i.val < 52 then
+                [1, 51]
+              else
+                [2, 52]
+          else
+            if i.val < 54 then
+              [3, 53]
+            else
+              if i.val < 55 then
+                [4, 54]
+              else
+                [5, 55]
+        else
+          if i.val < 59 then
+            if i.val < 57 then
+              [6, 56]
+            else
+              if i.val < 58 then
+                [7, 57]
+              else
+                [8, 58]
+          else
+            if i.val < 60 then
+              [9, 59]
+            else
+              if i.val < 61 then
+                [10, 60]
+              else
+                [11, 61]
+      else
+        if i.val < 68 then
+          if i.val < 65 then
+            if i.val < 63 then
+              [12, 62]
+            else
+              if i.val < 64 then
+                [13, 63]
+              else
+                [14, 64]
+          else
+            if i.val < 66 then
+              [15, 65]
+            else
+              if i.val < 67 then
+                [16, 66]
+              else
+                [17]
+        else
+          if i.val < 71 then
+            if i.val < 69 then
+              [18, 67]
+            else
+              if i.val < 70 then
+                [19, 68]
+              else
+                [20, 69]
+          else
+            if i.val < 73 then
+              if i.val < 72 then
+                [21, 70]
+              else
+                [22, 71]
+            else
+              if i.val < 74 then
+                [23, 72]
+              else
+                [24, 73]
+    else
+      if i.val < 87 then
+        if i.val < 81 then
+          if i.val < 78 then
+            if i.val < 76 then
+              [25, 74]
+            else
+              if i.val < 77 then
+                [26, 75]
+              else
+                [27, 76]
+          else
+            if i.val < 79 then
+              [28, 77]
+            else
+              if i.val < 80 then
+                [29, 78]
+              else
+                [30, 79]
+        else
+          if i.val < 84 then
+            if i.val < 82 then
+              [31, 80]
+            else
+              if i.val < 83 then
+                [32, 81]
+              else
+                [33, 82, 83]
+          else
+            if i.val < 85 then
+              [34, 84]
+            else
+              if i.val < 86 then
+                [35, 85]
+              else
+                [36, 86]
+      else
+        if i.val < 93 then
+          if i.val < 90 then
+            if i.val < 88 then
+              [37, 87]
+            else
+              if i.val < 89 then
+                [38, 88]
+              else
+                [39, 89]
+          else
+            if i.val < 91 then
+              [40, 90]
+            else
+              if i.val < 92 then
+                [41, 91]
+              else
+                [42, 92]
+        else
+          if i.val < 96 then
+            if i.val < 94 then
+              [43, 93]
+            else
+              if i.val < 95 then
+                [44, 94]
+              else
+                [45, 95]
+          else
+            if i.val < 98 then
+              if i.val < 97 then
+                [46, 96]
+              else
+                [47, 97]
+            else
+              if i.val < 99 then
+                [48, 98]
+              else
+                [49, 99]
+
+set_option maxHeartbeats 48000000 in
+theorem rows_checked : checkRows edges localRows = true := by decide +kernel
+
+set_option maxHeartbeats 48000000 in
+theorem sharp_checked : checkSharp (Grid.eval edges directions) center = true := by decide +kernel
+
+theorem center_checked : checkCenter (Grid.eval edges directions) center = true :=
+  center_of_sharp sharp_checked
+
+set_option maxRecDepth 9000 in
+set_option maxHeartbeats 48000000 in
+theorem nearby : Nearby directions (regular 100) :=
+  nearby_of_check (terms := 70) (by decide +kernel)
+
+set_option maxHeartbeats 48000000 in
+theorem size_checked : checkWide center = true := by decide +kernel
+
+set_option maxHeartbeats 48000000 in
+theorem separation_checked : checkSeparation center = true := by decide +kernel
+
+def sampleCheck : ℕ → Bool :=
+  pulseColumn edges localRows directions center jgrid
+
+end Erdos1045.Stationary.Order100

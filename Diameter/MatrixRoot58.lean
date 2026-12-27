@@ -19,6 +19,6 @@ theorem negative {y : Stationary.State 58}
     (hy : y ∈ Metric.closedBall (Stationary.Grid.decode center) Stationary.radius) :
     NegDef (Secant.winningMatrix (Word.canonical 29) y
       (priceL 523264) (priceK 523264) tau delta 0.02 0.10) :=
-  Balanced.scan_negative (X := data) verified Frame58.checked ready checked hy
+  Balanced.packed_negative (X := data) verified Frame58.checked ready mild checked hy
 
 end Erdos1045.SecantMatrix.Root58

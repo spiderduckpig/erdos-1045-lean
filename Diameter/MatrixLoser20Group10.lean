@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixLoser20Input
+import Diameter.MatrixLoser20Group1
 
 @[expose] public section
 

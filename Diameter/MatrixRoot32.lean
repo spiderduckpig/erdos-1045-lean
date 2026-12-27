@@ -5,6 +5,7 @@ public import Diameter.MatrixRoot32Gram
 public import Diameter.MatrixFrame32
 public import Diameter.SecantPrices32
 public import Diameter.StationaryOrder32
+import Diameter.MatrixJoint32
 
 @[expose] public section
 

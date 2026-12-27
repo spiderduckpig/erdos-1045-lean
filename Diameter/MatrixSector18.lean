@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixReuseTable
 public import Diameter.MatrixFrame18
 public import Diameter.SecantPrices18
+import Diameter.MatrixRoot18
 
 @[expose] public section
 

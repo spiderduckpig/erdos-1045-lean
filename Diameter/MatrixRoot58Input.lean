@@ -1,10 +1,11 @@
 module
 
-public import Diameter.MatrixBalancedFast
+public import Diameter.ProjectionBalancedPacked
 public import Diameter.MatrixFrame58
 public import Diameter.MatrixRoot58Gram
 public import Diameter.SecantFamily58
 public import Diameter.StationaryCenter58
+import Diameter.MatrixRoot56
 
 @[expose] public section
 
@@ -22,12 +23,14 @@ def data : Balanced.Input 29 where
   delta := delta
 
 def block (start count : ℕ) : Bool :=
-  Fixed.scan (Fixed.plain data.fastEntries) centers start count
+  Fixed.scan (Fixed.plain data.packedEntries) centers start count
 
 set_option maxHeartbeats 48000000
 set_option maxRecDepth 32000
 set_option Elab.async false
 
 theorem ready : data.Ready := by decide +kernel
+
+theorem mild : data.Mild := by decide +kernel
 
 end Erdos1045.SecantMatrix.Root58
