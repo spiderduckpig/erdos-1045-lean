@@ -1,0 +1,30 @@
+module
+
+public import Diameter.MatrixRoot58Input
+
+@[expose] public section
+
+namespace Erdos1045.SecantMatrix.Root58
+
+set_option maxHeartbeats 48000000
+set_option maxRecDepth 32000
+set_option Elab.async false
+
+private theorem r82 : block 82 10 = true := by decide +kernel
+
+private theorem r92 : block 92 9 = true := by decide +kernel
+
+private theorem r101 : block 101 8 = true := by decide +kernel
+
+private theorem r109 : block 109 7 = true := by decide +kernel
+
+theorem part1 : block 82 34 = true := by
+  have h19 : block 82 19 = true :=
+    Fixed.scan_join (a := 82) (b := 10) (c := 9) r82 r92
+  have h27 : block 82 27 = true :=
+    Fixed.scan_join (a := 82) (b := 19) (c := 8) h19 r101
+  have h34 : block 82 34 = true :=
+    Fixed.scan_join (a := 82) (b := 27) (c := 7) h27 r109
+  exact h34
+
+end Erdos1045.SecantMatrix.Root58

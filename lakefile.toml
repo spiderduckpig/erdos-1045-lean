@@ -1,0 +1,29 @@
+name = "erdos1045"
+version = "0.1.0"
+defaultTargets = ["ValueChallenge", "ValueProof"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[lean_lib]]
+name = "Diameter"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "ValueChallenge"
+
+[[lean_lib]]
+name = "ValueProof"
+
+[[lean_lib]]
+name = "GeometryChallenge"
+
+[[lean_lib]]
+name = "GeometryProof"

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "GeometryChallenge",
+  "solution_module": "GeometryProof",
+  "theorem_names": [
+    "Erdos1045.all_orders",
+    "Erdos1045.optimal_congruent",
+    "Erdos1045.even_symmetries",
+    "Erdos1045.even_leaf_positions"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,94 @@
+version: v0.4
+project:
+  name: The maximum product of distances for planar sets of diameter two
+  description: >-
+    Among n complex points at pairwise distance at most two, maximize the
+    product of distances over ordered pairs of distinct indices. For every n
+    the maximum is attained by a unique configuration up to translation,
+    rotation and relabeling. A finite construction with rational polynomials
+    determines the value. A real number field of explicitly bounded degree
+    contains the value and coordinates of a maximizer. For odd n at least
+    three the maximizers are exactly the regular polygons of diameter two,
+    and the maximum divided by n^n tends to exp(pi^2/8). At every even n
+    at least six exactly three vertices have a unique diameter partner.
+    They are spaced as evenly as possible in boundary order. The number of
+    distance-preserving permutations is six if n is divisible by six and
+    two otherwise. The value and geometry configurations check separate
+    parts of these claims.
+  authors: [Brian Yu]
+  responsible_maintainers: [spiderduckpig]
+  license: Apache-2.0
+classification:
+  arxiv: [math.MG, math.CV]
+  msc2020: [52A40, 52C10, 30C10]
+sources:
+  - title: The maximum distance product for a planar set of diameter two
+    authors: [Brian Yu]
+    id: https://github.com/spiderduckpig/erdos-1045/tree/651f846561407ae222c2a322118adcc54b97982e
+    type: paper
+    relationship: formalizes
+    note: >-
+      Geometric argument, including the odd formula and the classification
+      at even orders. The formal proof changes some finite comparisons
+      and gives a separate algebraic construction for the general value.
+  - title: Erdős problem 1045
+    id: https://www.erdosproblems.com/1045
+    type: web discussion
+    relationship: background
+    note: Ordered distance product with diameter at most two.
+  - title: Metric properties of polynomials
+    authors: [P. Erdős, F. Herzog, G. Piranian]
+    id: https://users.renyi.hu/~p_erdos/1958-05.pdf
+    type: paper
+    relationship: background
+    note: The question about the absolute discriminant on page 143.
+  - title: On the maximum product of distances of diameter 2 point sets
+    authors: [S. Cambie, A. Decadt, Y. Dong, T. Hu, Q. Tang]
+    id: https://arxiv.org/abs/2603.07088
+    type: paper
+    relationship: background
+    note: Earlier cases, proposed structure of the even maximizers and the odd polygon conjecture.
+  - title: Eventual maximizers of the planar distance product
+    authors: [Boyang Hu]
+    id: https://github.com/Rogerhu12/Erdos1045/tree/278303faeaad3d74b9e6eac8a82e2fe51e390a28
+    type: paper
+    relationship: background
+    note: Prior eventual characterization and Fourier approach. No large lower threshold is assumed here.
+  - title: Sharp Perimeter and Chord-Layer Entropy Inequalities for Planar Discriminants
+    authors: [Yuxuan Zhou]
+    id: https://aixiv.online/abs/2612.04400
+    type: paper
+    relationship: independently-proves
+    note: The odd result overlaps. The general fixed-perimeter inequality is outside the claims here.
+  - title: Even orders in the Erdős–Herzog–Piranian distance product problem
+    authors: [Cinna Davis]
+    id: https://itsdavis.com/solved-conjectures/results/erdos-1045-even/
+    type: web discussion
+    relationship: background
+    note: Prior structural deductions at large even sizes.
+related_formalizations:
+  - id: https://github.com/google-deepmind/formal-conjectures/blob/d7b1172a938df013fcb897155647530647a337ec/FormalConjectures/ErdosProblems/1045.lean
+    relationship: adapts
+    note: >-
+      Reproduces the diameter, product, value and odd statements with
+      an explicit answer supplied by the solution. Uniqueness for every
+      order and the common field bound go beyond this source.
+  - id: https://github.com/spiderduckpig/erdos-1045/tree/c763fcf7746e9f1f19aed719b436b048a185b091/lean
+    relationship: extends
+    note: Earlier version of this development. This version includes the remaining finite orders.
+  - id: https://github.com/Rogerhu12/Erdos1045/tree/278303faeaad3d74b9e6eac8a82e2fe51e390a28
+    relationship: background
+    note: Prior eventual theorem. No import of this repository.
+automation:
+  methods:
+    - method: agent
+      tool_setup: >-
+        This was a human-AI collaboration.
+review:
+  status: machine-checked
+  notes: >-
+    Lean recompiled all 2742 project modules in an empty project cache.
+    A traversal of the dependencies of the proof terms found only
+    propext, Classical.choice and Quot.sound. The two standalone
+    comparison specifications are separate from that build.
+    No external human peer review is claimed.

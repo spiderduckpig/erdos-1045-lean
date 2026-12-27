@@ -1,0 +1,21 @@
+{
+  "challenge_module": "ValueChallenge",
+  "solution_module": "ValueProof",
+  "theorem_names": [
+    "Erdos1045.erdos_1045",
+    "Erdos1045.answer_attained",
+    "Erdos1045.answer_upper",
+    "Erdos1045.erdos_1045.variants.odd",
+    "Erdos1045.optimal_iff_oddRegular",
+    "Erdos1045.erdos_1045.variants.odd_limit",
+    "Erdos1045.exists_optimal_numberField"
+  ],
+  "definition_names": [
+    "Erdos1045.erdos_1045.answer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

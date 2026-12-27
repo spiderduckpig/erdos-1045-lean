@@ -1,0 +1,16 @@
+The maximum product of distances for planar sets of diameter two
+
+Copyright 2026 Brian Yu
+
+The definitions and problem statements in Diameter/Defs.lean,
+Diameter/Exact.lean, Diameter/OddSolution.lean, Challenge.lean,
+ValueChallenge.lean, GeometryChallenge.lean and Solution.lean adapt
+FormalConjectures/ErdosProblems/1045.lean.
+Copyright 2026 The Formal Conjectures Authors.
+https://github.com/google-deepmind/formal-conjectures/blob/d7b1172a938df013fcb897155647530647a337ec/FormalConjectures/ErdosProblems/1045.lean
+
+The mathematical argument and the earlier version of this development are
+available at the following revision.
+https://github.com/spiderduckpig/erdos-1045/tree/651f846561407ae222c2a322118adcc54b97982e
+
+Distributed under the Apache License, Version 2.0. See LICENSE.

@@ -1,0 +1,40 @@
+module
+
+public import Diameter.MatrixLoser18Input
+
+@[expose] public section
+
+namespace Erdos1045.SecantMatrix.Loser18
+
+set_option maxHeartbeats 18000000
+set_option maxRecDepth 16000
+set_option Elab.async false
+
+theorem good36 : good 36 = true := by decide +kernel
+
+theorem checked36 : test 36 0 37 = true := by
+  have r0 : test 36 0 27 = true := by decide +kernel
+  have r27 : test 36 27 10 = true := by decide +kernel
+  have h37 : test 36 0 37 = true :=
+    Fixed.scan_join (a := 0) (b := 27) (c := 10) r0 r27
+  exact h37
+
+theorem good16 : good 16 = true := by decide +kernel
+
+theorem checked16 : test 16 0 37 = true := by
+  have r0 : test 16 0 27 = true := by decide +kernel
+  have r27 : test 16 27 10 = true := by decide +kernel
+  have h37 : test 16 0 37 = true :=
+    Fixed.scan_join (a := 0) (b := 27) (c := 10) r0 r27
+  exact h37
+
+theorem good42 : good 42 = true := by decide +kernel
+
+theorem checked42 : test 42 0 37 = true := by
+  have r0 : test 42 0 27 = true := by decide +kernel
+  have r27 : test 42 27 10 = true := by decide +kernel
+  have h37 : test 42 0 37 = true :=
+    Fixed.scan_join (a := 0) (b := 27) (c := 10) r0 r27
+  exact h37
+
+end Erdos1045.SecantMatrix.Loser18
