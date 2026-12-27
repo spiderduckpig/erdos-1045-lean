@@ -1,0 +1,54 @@
+name: Measure geometry certificate builds
+on:
+  push:
+    branches: [geometry-profile]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    name: Representative Lean modules
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+          use-mathlib-cache: true
+          use-github-cache: false
+      - name: Measure memory use one certificate at a time
+        env:
+          LEAN_NUM_THREADS: 2
+        run: |
+          set -eu
+          df -h .
+          free -h
+          lake env lean --version
+          measure () {
+            echo "::group::Diameter.$1"
+            /usr/bin/time -f "wall %e user %U system %S maxrss_KiB %M" -o "$RUNNER_TEMP/current" lake build "Diameter.$1"
+            echo "::endgroup::"
+            echo "$1 $(cat "$RUNNER_TEMP/current")" | tee -a "$GITHUB_STEP_SUMMARY"
+          }
+          measure GraphMatrixLower
+          measure SmallCert10R32
+          measure SmallCert10R30
+          measure StationaryGrid126
+          measure StationarySamples126Mid
+          measure MatrixBalancedFast
+          measure MatrixRoot82
+          measure SecantBoxes20
+          measure SecantGap20
+          measure MatrixJoint32
+          measure MatrixSector32
+          measure MatrixRoot126Part3
+          measure SmallCert8R10
+          df -h .
