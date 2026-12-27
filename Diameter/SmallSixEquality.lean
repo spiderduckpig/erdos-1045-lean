@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallSixTight
+import Diameter.BuildGroup0398
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordClass
 public import Mathlib.Data.Finset.Card
+import Diameter.BuildGroup0058
 
 /-!
 # Recovering the sign runs from transition slots

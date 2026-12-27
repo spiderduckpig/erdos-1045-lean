@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryKKT
+import Diameter.BuildGroup0003
 
 /-! # Cancellation of first-order terms at a stationary root -/
 

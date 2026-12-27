@@ -3,6 +3,7 @@ module
 public import Diameter.GraphConstantsData
 public import Diameter.RegularGridData
 public import Diameter.IntervalFinite
+import Diameter.BuildGroup0311
 
 /-!
 # Integer tests for the two box constants

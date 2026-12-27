@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.SmallRow
+import Diameter.BuildGroup0388
 
 /-!
 # Exact constant terms for the reference configuration

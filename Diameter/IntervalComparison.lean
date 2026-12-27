@@ -12,6 +12,7 @@ public import Diameter.IntervalScoresF
 public import Diameter.IntervalScoresG
 public import Diameter.IntervalScoresH
 public import Diameter.IntervalScoresI
+import Diameter.BuildGroup0378
 
 @[expose] public section
 

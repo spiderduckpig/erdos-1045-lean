@@ -4,6 +4,7 @@ public import Diameter.ConvexLowData
 public import Diameter.FourierHeight
 public import Diameter.FourierRadius
 public import Diameter.SecantRectangleCheck
+import Diameter.BuildGroup0378
 
 /-!
 # Rectangle tests for the short cone chains

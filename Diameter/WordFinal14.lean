@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordLowRegion14
 public import Diameter.SecantLow14
+import Diameter.BuildGroup0437
 
 /-!
 # The maximum and all optimizers at order 14

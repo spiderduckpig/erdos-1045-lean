@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixCheck
 public import Mathlib.Data.Int.Basic
 public import Mathlib.Data.Int.DivMod
+import Diameter.BuildGroup0003
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.FourierEdge
+import Diameter.BuildGroup0054
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixGrid
 public import Diameter.MatrixPackedCheck
+import Diameter.BuildGroup0331
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionPSDCheck
+import Diameter.BuildGroup0228
 
 @[expose] public section
 

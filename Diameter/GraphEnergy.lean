@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphGrid
+import Diameter.BuildGroup0301
 
 /-! # Component energies of the linear force -/
 

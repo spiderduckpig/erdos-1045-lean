@@ -4,6 +4,7 @@ public import Diameter.FiltersGeo
 public import Diameter.FrozenActual
 public import Diameter.WordProjection
 public import Diameter.TailCenter
+import Diameter.BuildGroup0361
 
 /-!
 # Crossing projections for the spectral filter

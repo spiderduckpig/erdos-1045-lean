@@ -5,6 +5,7 @@ public import Diameter.Interval
 public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 public import Mathlib.Tactic.FieldSimp
 public import Mathlib.Tactic.Ring
+import Diameter.BuildGroup0042
 
 @[expose] public section
 

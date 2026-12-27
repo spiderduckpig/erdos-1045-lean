@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionPSDError
+import Diameter.BuildGroup0347
 
 /-!
 # Certification of a real two-dimensional quadratic form from rounded entries

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildGroup0054
 
 /-!
 # Integer evaluation of a negacyclic quadratic form

@@ -4,6 +4,7 @@ public import Diameter.SmallBound
 public import Diameter.RegularRows
 public import Diameter.GraphCornerNorm
 public import Diameter.StationaryFermat
+import Diameter.BuildGroup0393
 
 @[expose] public section
 

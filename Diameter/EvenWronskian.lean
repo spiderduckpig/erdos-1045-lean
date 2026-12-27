@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.EvenRecurrence
 public import Diameter.BoxTriple
+import Diameter.BuildGroup0279
 
 /-!
 # The kernel Wronskian and its sign

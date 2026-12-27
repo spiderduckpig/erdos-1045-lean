@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Mathlib.Algebra.Group.Fin.Basic
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 public import Mathlib.Data.Fintype.Prod
+import Diameter.BuildGroup0012
 
 /-!
 # Diameter graphs in boundary order

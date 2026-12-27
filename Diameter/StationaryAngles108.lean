@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryAngles108Part01
+import Diameter.BuildGroup0410
 
 @[expose] public section
 

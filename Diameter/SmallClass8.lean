@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallMotion
 public import Diameter.SmallEight
+import Diameter.BuildGroup0440
 
 @[expose] public section
 

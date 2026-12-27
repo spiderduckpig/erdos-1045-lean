@@ -2,6 +2,7 @@ module
 
 public import Diameter.BaseGreenCot
 public import Mathlib.Analysis.Real.Pi.Bounds
+import Diameter.BuildGroup0294
 
 /-!
 # Quarter-period grids and the coefficient of the homogeneous solution

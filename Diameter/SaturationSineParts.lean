@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SaturationSineChords
+import Diameter.BuildGroup0096
 
 @[expose] public section
 

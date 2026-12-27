@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SaturationSineChords
+import Diameter.BuildGroup0133
 
 /-! # A closed reference in the sine coordinates -/
 

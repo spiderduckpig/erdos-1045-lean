@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixForms
 public import Diameter.Secant
+import Diameter.BuildGroup0005
 
 @[expose] public section
 

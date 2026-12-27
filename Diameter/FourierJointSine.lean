@@ -2,6 +2,7 @@ module
 
 public import Diameter.FourierJointCheck
 public import Diameter.RegularGrid
+import Diameter.BuildGroup0356
 
 /-!
 # Fixed-point sine tests for the reference radius

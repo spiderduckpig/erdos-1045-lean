@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.FrozenPartial
+import Diameter.BuildGroup0375
 
 @[expose] public section
 

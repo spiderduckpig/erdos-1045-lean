@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionJointSector
+import Diameter.BuildGroup0083
 
 /-!
 # Supports of measurements in the four groups of variables

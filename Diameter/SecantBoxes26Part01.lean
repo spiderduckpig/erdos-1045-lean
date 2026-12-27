@@ -3,7 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantFamily26
 public import Diameter.SecantFamilyReference
-import Diameter.SecantGap24
+import Diameter.BuildGroup0154
 
 /-!
 # Exact geometric and scalar inputs for the order-26 exclusions

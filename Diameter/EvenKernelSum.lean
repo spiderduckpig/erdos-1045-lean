@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.BoxGreen
 public import Mathlib.Tactic.LinearCombination
+import Diameter.BuildGroup0261
 
 /-!
 # A finite trigonometric sum on the odd frequencies

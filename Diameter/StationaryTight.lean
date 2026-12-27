@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryCertificate
+import Diameter.BuildGroup0022
 
 /-! # A sharper enclosure from the center residual -/
 

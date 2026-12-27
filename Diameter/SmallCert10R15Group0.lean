@@ -2,6 +2,7 @@ module
 
 public import Diameter.SaturationSlice
 public import Diameter.SmallCert10R15Data
+import Diameter.BuildGroup0317
 
 @[expose] public section
 

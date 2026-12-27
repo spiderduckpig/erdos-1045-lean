@@ -3,6 +3,7 @@ module
 public import Diameter.GraphBlocks
 public import Diameter.GraphHub
 public import Diameter.ConvexTurn
+import Diameter.BuildGroup0068
 
 @[expose] public section
 

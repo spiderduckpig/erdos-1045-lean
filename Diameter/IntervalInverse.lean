@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.IntervalPi
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Diameter.BuildGroup0023
 
 @[expose] public section
 

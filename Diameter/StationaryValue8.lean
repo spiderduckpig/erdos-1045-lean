@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryValue
 public import Diameter.StationaryOrder8
+import Diameter.BuildGroup0376
 
 @[expose] public section
 

@@ -5,6 +5,7 @@ public import Diameter.SecantScalar
 public import Mathlib.Analysis.Complex.RealDeriv
 public import Mathlib.Analysis.Calculus.Deriv.Inv
 public import Mathlib.Tactic.GCongr
+import Diameter.BuildGroup0018
 
 @[expose] public section
 

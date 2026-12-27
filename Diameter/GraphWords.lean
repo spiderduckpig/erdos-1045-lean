@@ -4,6 +4,7 @@ public import Mathlib.Algebra.Ring.Parity
 public import Mathlib.Data.List.Lex
 public import Mathlib.Data.List.Rotate
 public import Mathlib.Algebra.BigOperators.Group.List.Basic
+import Diameter.BuildGroup0336
 
 /-!
 # Positive block words up to rotation and reversal

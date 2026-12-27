@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.TailSigns
 public import Diameter.WordClass
+import Diameter.BuildGroup0099
 
 /-!
 # A near antiperiod of every balanced triple

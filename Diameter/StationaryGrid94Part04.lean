@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryGrid94Part03
+import Diameter.BuildGroup0108
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.FiltersWord
 public import Diameter.TailMean
 public import Diameter.TailHarmonic
+import Diameter.BuildGroup0175
 
 @[expose] public section
 

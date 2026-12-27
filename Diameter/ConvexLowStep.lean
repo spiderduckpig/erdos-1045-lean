@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConeDualLayers
 public import Diameter.ConeDualSums
+import Diameter.BuildGroup0383
 
 /-!
 # A finite cone comparison without a spectral box price

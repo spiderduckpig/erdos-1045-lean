@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixForms
 public import Mathlib.Data.Fintype.EquivFin
 public import Mathlib.Logic.Equiv.Fin.Basic
+import Diameter.BuildGroup0004
 
 @[expose] public section
 

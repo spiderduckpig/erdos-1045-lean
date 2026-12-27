@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixFixedPair
+import Diameter.BuildGroup0086
 
 /-!
 # Error estimate for a product of two frame coordinates and one coefficient

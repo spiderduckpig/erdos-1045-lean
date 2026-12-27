@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.BoxResponse
+import Diameter.BuildGroup0357
 
 @[expose] public section
 

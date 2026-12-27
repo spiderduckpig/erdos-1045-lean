@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphContact
+import Diameter.BuildGroup0192
 
 /-!
 # Exact accounting of the logarithmic chord objective

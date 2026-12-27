@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConvexPolygon
 public import Diameter.GraphOrder
+import Diameter.BuildGroup0051
 
 @[expose] public section
 

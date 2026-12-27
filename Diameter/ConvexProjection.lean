@@ -2,6 +2,7 @@ module
 
 public import Diameter.Convex
 public import Mathlib.Tactic.Positivity
+import Diameter.BuildGroup0006
 
 @[expose] public section
 

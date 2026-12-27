@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenTrig
 public import Diameter.BoxPower
+import Diameter.BuildGroup0274
 
 @[expose] public section
 

@@ -5,6 +5,7 @@ public import Diameter.Perimeter
 public import Diameter.Convex
 public import Mathlib.Tactic.Abel
 public import Mathlib.Algebra.BigOperators.Field
+import Diameter.BuildGroup0059
 
 @[expose] public section
 

@@ -5,6 +5,7 @@ public import Diameter.SecantRange46
 public import Diameter.SecantReduction
 public import Diameter.SecantSelectedRows
 public import Diameter.SecantDirectRows
+import Diameter.BuildGroup0444
 
 /-!
 # Classification of the intervening even orders

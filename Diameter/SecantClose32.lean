@@ -6,6 +6,7 @@ public import Diameter.SecantRootPrices32
 public import Diameter.MatrixRoot32
 public import Diameter.MatrixLoser32
 public import Diameter.WordGridRegion
+import Diameter.BuildGroup0424
 
 /-!
 # Individual comparisons at order 32

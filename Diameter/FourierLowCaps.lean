@@ -3,6 +3,7 @@ module
 public import Diameter.ConeDualScalar
 public import Diameter.FourierLow
 public import Diameter.WordLowData
+import Diameter.BuildGroup0414
 
 /-!
 # Chord lengths for the low-order comparison

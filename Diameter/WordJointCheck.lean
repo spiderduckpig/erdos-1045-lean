@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordJoint
 public import Diameter.IntervalWitness
+import Diameter.BuildGroup0204
 
 /-!
 # Strict comparisons for a family of sign words against a common trial

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildGroup0133
 
 /-!
 # Fixed-point chord data for even orders from 16 to 126

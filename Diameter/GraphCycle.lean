@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphRegular
+import Diameter.BuildGroup0056
 
 /-! # Odd cycle with pendant vertices -/
 

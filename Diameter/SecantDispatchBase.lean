@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.StationarySelected
 public import Diameter.WordTarget
+import Diameter.BuildGroup0387
 
 /-!
 # Combining stationary classifications on consecutive even orders

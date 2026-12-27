@@ -4,6 +4,7 @@ public import Diameter.PerimeterBoundary
 public import Diameter.PerimeterFlow
 public import Mathlib.Algebra.BigOperators.Ring.Finset
 public import Mathlib.Tactic.LinearCombination
+import Diameter.BuildGroup0221
 
 @[expose] public section
 

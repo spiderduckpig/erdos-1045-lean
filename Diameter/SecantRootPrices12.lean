@@ -5,6 +5,7 @@ public import Diameter.SecantFamily12
 public import Diameter.SecantLift
 public import Diameter.StationaryOrder12
 public import Diameter.StationaryBoxes
+import Diameter.BuildGroup0214
 
 /-!
 # Secant prices at the isolated 12-point root

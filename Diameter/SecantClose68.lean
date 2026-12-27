@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantRootPrices68
 public import Diameter.MatrixRoot68
 public import Diameter.WordGridRegion
+import Diameter.BuildGroup0442
 
 /-!
 # The stationary comparison in the grid region at order 68

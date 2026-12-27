@@ -5,6 +5,7 @@ public import Diameter.TailLine
 public import Mathlib.Analysis.Calculus.Deriv.Prod
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Analysis.Calculus.Deriv.Add
+import Diameter.BuildGroup0370
 
 @[expose] public section
 

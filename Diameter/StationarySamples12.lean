@@ -15,35 +15,83 @@ def center : Input 12 := fun i =>
 def directions : Directions 12 := fun i b =>
   SecantMatrix.signedDigit 170 0x7fea1ace5f5e378d452d31e9da9017e0000000000020097b1ec148b01bd5d3695518339e7fc68708baf597fda1384fadd3f90a8b25aab9f318600e5e3dd1429e005794c6828721caeb4b385895bfa08000000000007fd4359cbebc6f1a8a5a63d3b5202fc0000000000020000000000000000000000000000000000000000007fda1384fadd3f90a8b25aab9f318600e5e3dd1429dffa86b397d78de3514b4c7a76a405f8000000000007fea1ace5f5e378d452d31e9da9017e000000000001ff684e13eb74fe42a2c96aae7cc61803978f7450a78000000000000000000000000000000000000000001ff50d672faf1bc6a29698f4ed480bf0000000000008015e531a0a1c872bad2ce16256fe82000000000001ff684e13eb74fe42a2c96aae7cc61803978f7450a78025ec7b0522c06f574da55460ce79ff1a1c22ebd65ffa86b397d78de3514b4c7a76a405f800000000000802bca63414390e575a59c2c4adfd040000000000020000000000000000000000000000000000000000008025ec7b0522c06f574da55460ce79ff1a1c22ebd66005794c6828721caeb4b385895bfa08000000000008015e531a0a1c872bad2ce16256fe820000000000020097b1ec148b01bd5d3695518339e7fc68708baf59800000000000000000000000000000000000000000200af298d050e4395d69670b12b7f41000000000000 (2*i.val + if b then 1 else 0)
 
-def edges : Edges 12 := fun i => match i.val with
-  | 0 => (0,6)
-  | 1 => (1,7)
-  | 2 => (2,8)
-  | 3 => (3,9)
-  | 4 => (4,10)
-  | 5 => (5,11)
-  | 6 => (1,6)
-  | 7 => (2,7)
-  | 8 => (2,9)
-  | 9 => (3,10)
-  | 10 => (5,10)
-  | 11 => (6,11)
-  | _ => (0,0)
+def edges : Edges 12 := fun i =>
+  if i.val < 6 then
+    if i.val < 3 then
+      if i.val < 1 then
+        (0,6)
+      else
+        if i.val < 2 then
+          (1,7)
+        else
+          (2,8)
+    else
+      if i.val < 4 then
+        (3,9)
+      else
+        if i.val < 5 then
+          (4,10)
+        else
+          (5,11)
+  else
+    if i.val < 9 then
+      if i.val < 7 then
+        (1,6)
+      else
+        if i.val < 8 then
+          (2,7)
+        else
+          (2,9)
+    else
+      if i.val < 11 then
+        if i.val < 10 then
+          (3,10)
+        else
+          (5,10)
+      else
+        if i.val < 12 then
+          (6,11)
+        else
+          (0,0)
 
-def localRows : Rows 12 := fun i => match i.val with
-  | 0 => [0]
-  | 1 => [1, 6]
-  | 2 => [2, 7, 8]
-  | 3 => [3, 9]
-  | 4 => [4]
-  | 5 => [5, 10]
-  | 6 => [0, 6, 11]
-  | 7 => [1, 7]
-  | 8 => [2]
-  | 9 => [3, 8]
-  | 10 => [4, 9, 10]
-  | 11 => [5, 11]
-  | _ => []
+def localRows : Rows 12 := fun i =>
+  if i.val < 6 then
+    if i.val < 3 then
+      if i.val < 1 then
+        [0]
+      else
+        if i.val < 2 then
+          [1, 6]
+        else
+          [2, 7, 8]
+    else
+      if i.val < 4 then
+        [3, 9]
+      else
+        if i.val < 5 then
+          [4]
+        else
+          [5, 10]
+  else
+    if i.val < 9 then
+      if i.val < 7 then
+        [0, 6, 11]
+      else
+        if i.val < 8 then
+          [1, 7]
+        else
+          [2]
+    else
+      if i.val < 11 then
+        if i.val < 10 then
+          [3, 8]
+        else
+          [4, 9, 10]
+      else
+        if i.val < 12 then
+          [5, 11]
+        else
+          []
 
 set_option maxHeartbeats 3000000 in
 theorem rows_checked : checkRows edges localRows = true := by decide +kernel

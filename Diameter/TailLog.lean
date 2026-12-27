@@ -6,6 +6,7 @@ public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 public import Mathlib.Tactic.FieldSimp
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Ring
+import Diameter.BuildGroup0279
 
 /-!
 # Paired logarithms and the sharp remainder estimate

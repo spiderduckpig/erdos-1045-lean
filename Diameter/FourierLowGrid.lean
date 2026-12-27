@@ -1,6 +1,7 @@
 module
 
 public import Diameter.RegularGrid
+import Diameter.BuildGroup0381
 
 /-!
 # Chord data at orders twelve and fourteen

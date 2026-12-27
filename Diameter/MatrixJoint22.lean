@@ -12,7 +12,15 @@ set_option Elab.async false
 
 theorem enclosed : test Frame22.values 11 centers 0 79 = true := by
   have h71 : test Frame22.values 11 centers 0 71 = true := enclosedThrough71
-  have r71 : test Frame22.values 11 centers 71 6 = true := by decide +kernel
+  have r71 : test Frame22.values 11 centers 71 6 = true := by
+    have u71 : test Frame22.values 11 centers 71 2 = true := by decide +kernel
+    have u73 : test Frame22.values 11 centers 73 2 = true := by decide +kernel
+    have u75 : test Frame22.values 11 centers 75 2 = true := by decide +kernel
+    have v4 : test Frame22.values 11 centers 71 4 = true :=
+      join (a := 71) (b := 2) (c := 2) u71 u73
+    have v6 : test Frame22.values 11 centers 71 6 = true :=
+      join (a := 71) (b := 4) (c := 2) v4 u75
+    exact v6
   have h77 : test Frame22.values 11 centers 0 77 = true :=
     join (a := 0) (b := 71) (c := 6) h71 r71
   have r77 : test Frame22.values 11 centers 77 2 = true := by decide +kernel

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierBounds
+import Diameter.BuildGroup0058
 
 /-!
 # Real-part projection on all chord frequencies

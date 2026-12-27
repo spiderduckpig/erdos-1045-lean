@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionJointFixed
+import Diameter.BuildGroup0086
 
 /-!
 # Nonzero denominators at orders 22 through 32

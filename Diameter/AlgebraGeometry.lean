@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordGlobal
 public import Diameter.WordExact
+import Diameter.BuildGroup0194
 
 /-!
 # Geometric consequences of a canonical optimizer

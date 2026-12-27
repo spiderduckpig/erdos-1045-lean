@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SaturationBlocks
+import Diameter.BuildGroup0377
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantTicks30
+import Diameter.BuildGroup0076
 
 /-!
 # Integer comparisons for order 30

@@ -5,7 +5,9 @@ public import Diameter.MatrixRoot32Gram
 public import Diameter.MatrixFrame32
 public import Diameter.SecantPrices32
 public import Diameter.StationaryOrder32
-import Diameter.MatrixJoint32
+public import Diameter.ProjectionBalancedPacked
+public import Diameter.SecantFamily32
+import Diameter.BuildGroup0354
 
 @[expose] public section
 
@@ -28,44 +30,57 @@ set_option maxRecDepth 16000
 
 theorem ready : data.Ready := by decide +kernel
 
-theorem checked : data.scan 0 64 = true := by
-  have r0 : data.scan 0 20 = true := by decide +kernel
-  have r20 : data.scan 20 8 = true := by decide +kernel
-  have h28 : data.scan 0 28 = true :=
-    Winning.join (a := 0) (b := 20) (c := 8) r0 r20
-  have r28 : data.scan 28 6 = true := by decide +kernel
-  have h34 : data.scan 0 34 = true :=
-    Winning.join (a := 0) (b := 28) (c := 6) h28 r28
-  have r34 : data.scan 34 5 = true := by decide +kernel
-  have h39 : data.scan 0 39 = true :=
-    Winning.join (a := 0) (b := 34) (c := 5) h34 r34
-  have r39 : data.scan 39 5 = true := by decide +kernel
-  have h44 : data.scan 0 44 = true :=
-    Winning.join (a := 0) (b := 39) (c := 5) h39 r39
-  have r44 : data.scan 44 4 = true := by decide +kernel
-  have h48 : data.scan 0 48 = true :=
-    Winning.join (a := 0) (b := 44) (c := 4) h44 r44
-  have r48 : data.scan 48 4 = true := by decide +kernel
-  have h52 : data.scan 0 52 = true :=
-    Winning.join (a := 0) (b := 48) (c := 4) h48 r48
-  have r52 : data.scan 52 3 = true := by decide +kernel
-  have h55 : data.scan 0 55 = true :=
-    Winning.join (a := 0) (b := 52) (c := 3) h52 r52
-  have r55 : data.scan 55 3 = true := by decide +kernel
-  have h58 : data.scan 0 58 = true :=
-    Winning.join (a := 0) (b := 55) (c := 3) h55 r55
-  have r58 : data.scan 58 3 = true := by decide +kernel
-  have h61 : data.scan 0 61 = true :=
-    Winning.join (a := 0) (b := 58) (c := 3) h58 r58
-  have r61 : data.scan 61 3 = true := by decide +kernel
-  have h64 : data.scan 0 64 = true :=
-    Winning.join (a := 0) (b := 61) (c := 3) h61 r61
+def packedInput : Balanced.Input 16 where
+  F := data.frame
+  center := data.center
+  family := Secant.Order32.family
+  code := 992
+  tau := data.tau
+  delta := data.delta
+
+def packedBlock (start count : ℕ) : Bool :=
+  Fixed.scan (Fixed.plain packedInput.packedEntries) data.grid start count
+
+set_option Elab.async false
+
+private theorem packedReady : packedInput.Ready := by decide +kernel
+
+private theorem packedMild : packedInput.Mild := by decide +kernel
+
+private theorem r0 : packedBlock 0 18 = true := by decide +kernel
+
+private theorem r18 : packedBlock 18 12 = true := by decide +kernel
+
+private theorem r30 : packedBlock 30 8 = true := by decide +kernel
+
+private theorem r38 : packedBlock 38 8 = true := by decide +kernel
+
+private theorem r46 : packedBlock 46 6 = true := by decide +kernel
+
+private theorem r52 : packedBlock 52 6 = true := by decide +kernel
+
+private theorem r58 : packedBlock 58 6 = true := by decide +kernel
+
+private theorem packedChecked : packedBlock 0 64 = true := by
+  have h30 : packedBlock 0 30 = true :=
+    Fixed.scan_join (a := 0) (b := 18) (c := 12) r0 r18
+  have h38 : packedBlock 0 38 = true :=
+    Fixed.scan_join (a := 0) (b := 30) (c := 8) h30 r30
+  have h46 : packedBlock 0 46 = true :=
+    Fixed.scan_join (a := 0) (b := 38) (c := 8) h38 r38
+  have h52 : packedBlock 0 52 = true :=
+    Fixed.scan_join (a := 0) (b := 46) (c := 6) h46 r46
+  have h58 : packedBlock 0 58 = true :=
+    Fixed.scan_join (a := 0) (b := 52) (c := 6) h52 r52
+  have h64 : packedBlock 0 64 = true :=
+    Fixed.scan_join (a := 0) (b := 58) (c := 6) h58 r58
   exact h64
 
 theorem negative :
     NegDef (Secant.winningMatrix (Word.canonical 16) root
       (fun i j => Secant.Order32.L 992 i j) (fun i j => Secant.Order32.K 992 i j)
       tau delta 0.02 0.10) :=
-  Winning.negative (X := data) (@Order32Root.negative) Frame32.checked ready root_mem checked
+  Balanced.packed_negative (X := packedInput) (C := data.grid)
+    (@Order32Root.negative) Frame32.checked packedReady packedMild packedChecked root_mem
 
 end Erdos1045.SecantMatrix.Root32

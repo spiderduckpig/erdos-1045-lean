@@ -3,7 +3,6 @@ module
 public import Diameter.MatrixJointCheck
 public import Diameter.MatrixJointGram26
 public import Diameter.MatrixFrame26
-import Diameter.SecantBoxes26
 
 @[expose] public section
 

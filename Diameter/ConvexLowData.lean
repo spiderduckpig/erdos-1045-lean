@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ConeDualLegal
+import Diameter.BuildGroup0367
 
 /-!
 # Short chains of cone comparisons for orders twelve and fourteen

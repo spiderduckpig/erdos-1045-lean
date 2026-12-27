@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.SecantJointData
+import Diameter.BuildGroup0396
 
 /-!
 # Chord bounds for the completed center field

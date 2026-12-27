@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Mathlib.Topology.MetricSpace.Contracting
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.NormNum
+import Diameter.BuildGroup0290
 
 @[expose] public section
 

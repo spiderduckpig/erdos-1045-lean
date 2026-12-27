@@ -3,7 +3,7 @@ module
 public import Diameter.SmallFastFrame
 
 public import Diameter.GraphMatrixLower
-import Diameter.SmallCert10R12
+import Diameter.BuildGroup0290
 
 @[expose] public section
 

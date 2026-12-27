@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenLog
 public import Diameter.FrozenCurve
+import Diameter.BuildGroup0352
 
 @[expose] public section
 

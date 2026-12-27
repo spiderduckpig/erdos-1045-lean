@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallRow
+import Diameter.BuildGroup0402
 
 @[expose] public section
 

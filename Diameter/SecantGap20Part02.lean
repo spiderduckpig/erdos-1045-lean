@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantGap20Part01
+import Diameter.BuildGroup0096
 
 @[expose] public section
 

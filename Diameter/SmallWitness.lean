@@ -3,6 +3,7 @@ module
 public import Diameter.SmallFourBound
 public import Diameter.Base
 public import Mathlib.Data.Fin.VecNotation
+import Diameter.BuildGroup0193
 
 @[expose] public section
 

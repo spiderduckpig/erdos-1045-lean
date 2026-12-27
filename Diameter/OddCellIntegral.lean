@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.OddCellDefs
 public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+import Diameter.BuildGroup0296
 
 /-!
 # Integrals against the absolute third harmonic

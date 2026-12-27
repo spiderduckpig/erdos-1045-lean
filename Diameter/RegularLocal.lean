@@ -15,6 +15,7 @@ public import Diameter.IntervalPrice16
 public import Diameter.SecantRadius
 public import Diameter.IntervalProofA
 public import Diameter.IntervalCircles
+import Diameter.BuildGroup0401
 
 /-!
 # Localization at the nine even orders from sixteen to thirty-two

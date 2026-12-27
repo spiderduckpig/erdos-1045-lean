@@ -3,6 +3,7 @@ module
 public import Diameter.StationaryJacobian
 public import Diameter.StationaryLinear
 public import Diameter.StationaryDerivative
+import Diameter.BuildGroup0004
 
 /-! # Verification of a stationary root and its nonsingular Jacobian -/
 

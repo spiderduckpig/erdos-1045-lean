@@ -4,6 +4,7 @@ public import Diameter.WordTarget
 public import Diameter.WordPeriods
 public import Diameter.WordOrder
 public import Mathlib.SetTheory.Cardinal.Finite
+import Diameter.BuildGroup0067
 
 /-!
 # Full symmetry group of the balanced optimizer

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphSlotValue
+import Diameter.BuildGroup0350
 
 /-!
 # Finite checks for the ordering of the slots in a reference

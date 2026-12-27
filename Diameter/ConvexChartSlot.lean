@@ -3,6 +3,7 @@ module
 public import Diameter.EvenContactDefs
 public import Diameter.BoxChartRange
 public import Diameter.FrozenActual
+import Diameter.BuildGroup0312
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallCert10R23Group0
+import Diameter.BuildGroup0349
 
 @[expose] public section
 

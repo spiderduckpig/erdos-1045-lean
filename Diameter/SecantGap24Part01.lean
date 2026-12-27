@@ -5,7 +5,7 @@ public import Diameter.SecantBoxes24
 public import Diameter.StationaryLog
 public import Diameter.IntervalTrials
 public import Diameter.MatrixLoser24Data
-import Diameter.MatrixLoser24Group2
+import Diameter.BuildGroup0202
 
 /-!
 # Absolute comparison target for the order-24 exclusion tests

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Word
+import Diameter.BuildGroup0008
 
 /-!
 # Classification of balanced antiperiodic triples

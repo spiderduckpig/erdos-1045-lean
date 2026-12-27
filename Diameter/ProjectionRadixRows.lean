@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixCheck
 public import Diameter.MatrixFixed
+import Diameter.BuildGroup0178
 
 /-!
 # Integer residual test for a packed quadratic form

@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConeBootstrap
 public import Mathlib.Analysis.Real.Pi.Bounds
+import Diameter.BuildGroup0328
 
 @[expose] public section
 

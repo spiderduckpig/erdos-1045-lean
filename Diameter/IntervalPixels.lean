@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.IntervalComplex
 public import Diameter.IntervalSupport
 public import Mathlib.Tactic.LinearCombination
+import Diameter.BuildGroup0172
 
 @[expose] public section
 

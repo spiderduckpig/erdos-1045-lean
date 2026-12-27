@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.Box
 public import Mathlib.Tactic.ByContra
 public import Mathlib.Tactic.Positivity
+import Diameter.BuildGroup0013
 
 @[expose] public section
 

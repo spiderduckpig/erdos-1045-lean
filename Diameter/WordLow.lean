@@ -1,6 +1,7 @@
 module
 
 public import Diameter.WordSecant
+import Diameter.BuildGroup0411
 
 /-!
 # The matched comparisons for orders twelve and fourteen

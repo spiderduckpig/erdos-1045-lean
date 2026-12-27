@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixLoser16A
 public import Diameter.MatrixLoser16B
 public import Diameter.MatrixLoser16Word20
+import Diameter.BuildGroup0401
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierReplay
+import Diameter.BuildGroup0349
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.RegularSlope
 public import Diameter.FiltersPriced
+import Diameter.BuildGroup0312
 
 @[expose] public section
 

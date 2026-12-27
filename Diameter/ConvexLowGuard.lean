@@ -3,6 +3,7 @@ module
 public import Diameter.ConeField
 public import Diameter.ConeUnique
 public import Diameter.WordCorrelation
+import Diameter.BuildGroup0375
 
 /-!
 # A matching obstruction for twelve and fourteen vertices

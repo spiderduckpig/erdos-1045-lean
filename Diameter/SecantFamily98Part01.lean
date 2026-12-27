@@ -3,7 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantTicks98
-import Diameter.SecantFamily96
+import Diameter.BuildGroup0084
 
 /-!
 # Integer comparisons for order 98
@@ -18,8 +18,8 @@ def family : Price.Family 98 where
   Z := Z
   cosDigit := cDigit
   sinDigit := sDigit
-  lowDigit code i j := digit (Ldigits code) (pair i j)
-  highDigit code i j := digit (Kdigits code) (pair i j)
+  lowDigit code i j := priceLowEntry code (pair i j)
+  highDigit code i j := priceHighEntry code (pair i j)
 
 noncomputable def priceL (code : ℕ) (i j : Fin 98) : ℝ := L code i j
 noncomputable def priceK (code : ℕ) (i j : Fin 98) : ℝ := K code i j

@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphCycle
 public import Diameter.GraphWord
+import Diameter.BuildGroup0064
 
 /-! # Leaves and vertices of degree at least three in even order -/
 

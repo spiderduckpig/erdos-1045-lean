@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierSpectrum
+import Diameter.BuildGroup0033
 
 /-!
 # Energy of a tangent displacement

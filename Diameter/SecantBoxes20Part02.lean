@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantBoxes20Part01
+import Diameter.BuildGroup0018
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphCorners
+import Diameter.BuildGroup0365
 
 /-! # A quantitative pair of independent closure directions -/
 

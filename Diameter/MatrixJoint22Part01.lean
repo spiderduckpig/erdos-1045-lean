@@ -3,7 +3,7 @@ module
 public import Diameter.MatrixJointCheck
 public import Diameter.MatrixJointGram22
 public import Diameter.MatrixFrame22
-import Diameter.SecantBoxes22
+import Diameter.BuildGroup0189
 
 @[expose] public section
 

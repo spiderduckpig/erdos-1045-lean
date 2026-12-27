@@ -4,6 +4,7 @@ public import Diameter.FourierFilterLog
 public import Diameter.FiltersPriced
 public import Diameter.FiltersRates
 public import Diameter.FiltersEven
+import Diameter.BuildGroup0367
 
 /-!
 # Rescaled sector bound on a band of reference amplitudes

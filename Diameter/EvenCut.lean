@@ -5,6 +5,7 @@ public import Mathlib.Analysis.Analytic.Uniqueness
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Analysis.Complex.AbsMax
 public import Mathlib.Tactic.Ring
+import Diameter.BuildGroup0195
 
 /-!
 # Moving a block of sites

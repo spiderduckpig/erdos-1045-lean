@@ -1,6 +1,7 @@
 module
 
 public import Diameter.PerimeterSine
+import Diameter.BuildGroup0026
 
 @[expose] public section
 

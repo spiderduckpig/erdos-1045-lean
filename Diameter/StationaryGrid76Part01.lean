@@ -1,7 +1,7 @@
 module
 
 public import Diameter.TailBulkScaled
-import Diameter.StationarySamples74
+import Diameter.BuildGroup0107
 
 @[expose] public section
 

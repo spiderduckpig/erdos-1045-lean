@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConvexLowData
 public import Diameter.IntervalFast
+import Diameter.BuildGroup0382
 
 /-!
 # Exact prices of the short chains

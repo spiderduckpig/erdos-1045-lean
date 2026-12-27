@@ -4,6 +4,7 @@ public import Diameter.WordDirect
 public import Diameter.WordFinal12
 public import Diameter.WordFinal14
 public import Diameter.WordGraphs16
+import Diameter.BuildGroup0440
 
 /-!
 # The two short lists and the classification at higher even orders

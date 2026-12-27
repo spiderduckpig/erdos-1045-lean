@@ -1,8 +1,8 @@
 module
 
-public import Diameter.SmallBound
-public import Diameter.StationarySine8
-import Diameter.SmallCert8R10
+public import Diameter.SaturationSlice
+public import Diameter.SmallCert8R8Data
+import Diameter.BuildGroup0379
 
 @[expose] public section
 
@@ -12,157 +12,49 @@ namespace Erdos1045.Small.Cert8R8
 
 open Sine
 
-open Stationary.Order8
-
-def ref (i : ℕ) : Box :=
-  if hi : i < 8 then
-    ⟨seed.t i,QI.around ((angleNum i:ℚ)/100000000000000) (1/10^9),true,
-      fun _ => QI.holds_around.mpr (by
-        push_cast
-        exact t_near i hi)⟩
-  else Box.pi
-
-theorem ref_eq (i : ℕ) (hi : i ≤ 8) : (ref i).x = seed.t i := by
-  rcases hi.eq_or_lt with he|he
-  · subst i
-    simp [ref,seed.t_end]
-  · simp [ref,he]
-
-def coord : ℕ → Option (Fin 7)
-  | 1 => some 0
-  | 2 => some 1
-  | 3 => some 2
-  | 4 => some 3
-  | 5 => some 4
-  | 6 => some 5
-  | 7 => some 6
-  | _ => none
-
-def keys (i : Fin 25) : Key :=
-  match i.val with
-  | 0 => ⟨[0],true,false⟩
-  | 1 => ⟨[0,2],false,false⟩
-  | 2 => ⟨[2],true,false⟩
-  | 3 => ⟨[1],true,false⟩
-  | 4 => ⟨[2,3],true,false⟩
-  | 5 => ⟨[3],true,false⟩
-  | 6 => ⟨[3,6],false,false⟩
-  | 7 => ⟨[6],true,false⟩
-  | 8 => ⟨[4,5],true,false⟩
-  | 9 => ⟨[3,6,7],false,false⟩
-  | 10 => ⟨[6,7],true,false⟩
-  | 11 => ⟨[7],true,false⟩
-  | 12 => ⟨[1,7],false,false⟩
-  | 13 => ⟨[1,4],false,false⟩
-  | 14 => ⟨[4],true,false⟩
-  | 15 => ⟨[5],true,false⟩
-  | 16 => ⟨[0,5],false,false⟩
-  | 17 => ⟨[1,6,7],false,false⟩
-  | 18 => ⟨[1,4,5],false,false⟩
-  | 19 => ⟨[0,4,5],false,false⟩
-  | 20 => ⟨[2,3,6],false,false⟩
-  | 21 => ⟨[1,4,7],false,false⟩
-  | 22 => ⟨[0,2,5],false,false⟩
-  | 23 => ⟨[0,2,3],false,false⟩
-  | 24 => ⟨[2,3,6,7],false,false⟩
-  | _ => ⟨[],false,false⟩
-
-def f : Frame 7 25 := ⟨ref,fun i => i.val+1,coord,keys⟩
-
-def rows : List (Row 25) := [
-  ⟨2,0,100000000000000,100,.arc [0] [] 0 []⟩,
-  ⟨3,0,92979777683170,100,.arc [0,2] [1] 1 [⟨0,2,3,[(0,1),(2,1),(3,1)],3,[]⟩]⟩,
-  ⟨3,2,100000000000000,100,.arc [2] [] 2 []⟩,
-  ⟨6,2,100000000000000,100,.arc [2,3] [] 4 []⟩,
-  ⟨6,3,100000000000000,100,.arc [3] [] 5 []⟩,
-  ⟨7,3,100000000000000,100,.arc [3,6] [1] 6 [⟨5,7,8,[(5,1),(7,1),(8,1)],3,[]⟩]⟩,
-  ⟨3,1,1183421085306,100,.arc [3,6,7] [1] 9 [⟨5,10,8,[(5,1),(10,1),(8,1)],3,[]⟩]⟩,
-  ⟨7,6,100000000000000,100,.arc [6] [] 7 []⟩,
-  ⟨6,1,100000000000000,100,.arc [6,7] [] 10 []⟩,
-  ⟨7,1,100000000000000,100,.arc [7] [] 11 []⟩,
-  ⟨7,4,100000000000000,100,.arc [7,9] [1] 12 [⟨11,3,0,[(11,1),(3,1),(0,1)],3,[]⟩]⟩,
-  ⟨4,1,100000000000000,100,.arc [1] [] 3 []⟩,
-  ⟨5,1,100000000000000,100,.arc [1,4] [1] 13 [⟨3,14,4,[(3,1),(14,1),(4,1)],3,[]⟩]⟩,
-  ⟨5,4,100000000000000,100,.arc [4] [] 14 []⟩,
-  ⟨4,0,100000000000000,100,.arc [4,5] [] 8 []⟩,
-  ⟨5,0,100000000000000,100,.arc [5] [] 15 []⟩,
-  ⟨5,2,100000000000000,100,.arc [5,8] [1] 16 [⟨15,0,10,[(15,1),(0,1),(10,1)],3,[]⟩]⟩,
-  ⟨6,4,864294577,100,.arc [6,7,9] [2] 17 [⟨10,3,0,[(10,1),(3,1),(0,1)],3,[]⟩]⟩,
-  ⟨1,0,711407455,100,.arc [1,4,5] [1] 18 [⟨3,8,4,[(3,1),(8,1),(4,1)],3,[]⟩]⟩,
-  ⟨4,2,57414282549136,100,.arc [4,5,8] [2] 19 [⟨8,0,10,[(8,1),(0,1),(10,1)],3,[]⟩]⟩,
-  ⟨3,0,7020222316830,100,.cross 3 4 6 5 8⟩,
-  ⟨7,2,100000000000000,100,.cross 7 8 9 11 0⟩,
-  ⟨3,1,98816578914694,100,.cross 1 2 3 3 2⟩,
-  ⟨7,5,100000000000000,100,.cross 5 6 7 15 7⟩,
-  ⟨5,3,100000000000000,100,.cross 3 4 5 5 14⟩]
-
-def extras : List (Bonus 25) := [
-  ⟨96571587789090,.transfer 4 5 2⟩,
-  ⟨1000000000,.transfer 20 6 2⟩,
-  ⟨1000000000,.transfer 21 13 11⟩,
-  ⟨1000000000,.transfer 22 16 2⟩,
-  ⟨1000000000,.transfer 23 5 1⟩,
-  ⟨1000000000,.transfer 24 9 2⟩]
-
-def pivots : List (Pivot) := [
-  ⟨30983505771629,3,6⟩]
-
-def book : Plan 25 := ⟨[1,1,2,2,2],100000000000000,rows,extras,pivots⟩
-
-def factor : ℕ → ℕ → ℤ
-  | 0,0 => 18400401455
-  | 1,0 => -12206166865
-  | 1,1 => 14955111471
-  | 2,0 => 2792390263
-  | 2,1 => -3998959086
-  | 2,2 => 11049989114
-  | 3,0 => 1385241347
-  | 3,1 => -10223960847
-  | 3,2 => -10653587463
-  | 3,3 => 12102353947
-  | 4,0 => -6068259911
-  | 4,1 => -1155047451
-  | 4,2 => 1485520711
-  | 4,3 => -10480774329
-  | 4,4 => 10363379565
-  | 5,0 => 4255804227
-  | 5,1 => 3473543925
-  | 5,2 => 6663497010
-  | 5,3 => -2298436869
-  | 5,4 => -13838703467
-  | 5,5 => 11040530997
-  | 6,0 => 2990609856
-  | 6,1 => -969498749
-  | 6,2 => -7349197179
-  | 6,3 => -1829920404
-  | 6,4 => 1240464839
-  | 6,5 => -10013661163
-  | 6,6 => 12389268558
-  | _,_ => 0
-
-def Z (i j : Fin 7) := factor i.val j.val
-
-set_option Elab.async false
 set_option maxHeartbeats 12000000
 set_option maxRecDepth 14000
+set_option Elab.async false
 
-theorem passed : f.verified book = true := by decide +kernel
+def approxR0 : Slice.Spec := Slice.witness 0x8000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000dc26b507fffffffaed872fd7fffffffbcc661dd7fffffffc96a876d7fffffffc4a3d1e97ffffffffef04328800000001532432d7fffffffd50e8b697fffffffa94397797fffffffd54491787fffffffd43978b77fffffffdbc48eb97fffffffc9104bfc7fffffffc17e89247fffffffce41b6ba7fffffff0b7b9f8c8000000076ec8a7980000000000000007fffffffd627c7e180000000291da69e800000001e66573b7fffffffe16833778000000076ec8a797fffffff682fad078000000000000000800000001d367e077fffffffd5d3db4980000000000000008000000000000000800000000000000080000000000000007ffffffff29820e8800000000dfb681780000000000000007fffffffde259984800000002146dd7d7fffffffd627c7e1800000001d367e07800000000dfb68177fffffff6652e2078000000076e002e08000000043a1c02e7fffffffde25998480000000291da69e7fffffffd5d3db4980000000000000008000000076e002e07fffffff0d0f8306800000007cfba18b7fffffffe38e02c0800000001e66573b80000000000000007fffffffde2599848000000043a1c02e800000007cfba18b7ffffffee6529daa80000000978dd9a77fffffffe16833778000000000000000800000002146dd7d7fffffffde2599847fffffffe38e02c080000000978dd9a77fffffff18adef048000000002efdd867ffffffeb5613ca6800000003dd7d49580000000f92ead5d7ffffffff7d58b177ffffffff0ba79067fffffffbe9e103c7ffffffe1e39ab97
 
-theorem tight : book.tight = true := by decide +kernel
-
-theorem gradientLeft : ((f.budget book).g 0).abs.hi (1/100000) = true := by decide +kernel
-
-theorem gradientRight : ((f.budget book).g 1).abs.hi (1/100000) = true := by decide +kernel
-
-theorem negative : (f.budget book).winning (correction 7 25 (1/10000)) Z 10000000000 = true := by
+theorem partR0 : Slice.Covers (Slice.total (f.arcSlice book) (book.R.take 13)) approxR0 := by
+  apply Slice.verify
   decide +kernel
 
-theorem fit : ∀ t : ℕ → ℝ, t 0 = 0 → t 8 = Real.pi → f.Fits t 8 := by
-  intro t ht hn
-  apply f.fits_of
-  intro i hi
-  have h₀ : (ref 0).x = 0 := (ref_eq 0 (by decide)).trans seed.t_zero
-  have h₁ : (ref 8).x = Real.pi := (ref_eq 8 le_rfl).trans seed.t_end
-  interval_cases i <;> simp [f,coord,ht,hn,h₀,h₁]
+def approxR13 : Slice.Spec := Slice.witness 0x800000000000000080000000000000008000000000000000800000000000000080000000000000007fffffffcfe55d097fffffffffffd8f07fffffffffffd8f07fffffffaed872fd7fffffffde42a5757fffffffd0803a2580000000000000008000000000000000800000000b180b50800000001951f4c280000000000000007fffffffd06f2d33800000000c1b04258000000000000000800000000e311fed80000000000007b5800000000af67955800000000af66f3c80000000000000008000000020ed384b800000002dd241007fffffffea4ed64a7ffffffffd90074e8000000000000000800000000000000080000000000000007ffffffffdcb29f37fffffffea4ed64a7fffffffab934b398000000053022874800000002aba10987fffffffff7b03ef80000000000001237fffffffd15310f97ffffffffd90074e80000000530228747fffffff6d6a9192800000004506c05e7ffffffffd90074e8000000000000000800000002146dd7d8000000000000000800000002aba1098800000004506c05e7fffffffaa1362c87fffffffe691c3088000000000000497800000000c6c8b9680000000000000007fffffffff7b03ef7ffffffffd90074e7fffffffe691c3088000000031d298d37fffffffecbebfc07ffffffffdd1d92780000000000000008000000000000123800000000000000080000000000004977fffffffecbebfc08000000024f029137fffffffee511d247ffffffffdcb29f37fffffffd15310f9800000002146dd7d800000000c6c8b967ffffffffdd1d9277fffffffee511d24800000001d4f3ce17ffffffffd10227a800000013e360e647fffffffc2282b6b7fffffff1945eebd80000000082a74e980000000020d699680000000488e26037fffffff53664600
+
+theorem partR13 : Slice.Covers (Slice.total (f.arcSlice book) (book.R.drop 13)) approxR13 := by
+  apply Slice.verify
+  decide +kernel
+
+def approxA0 : Slice.Spec := Slice.witness 0x7fffffffffffd8f07fffffffffffd8f07fffffffffffd8f07fffffffffffd8f07fffffffffffd8f08000000000000000800000000000000080000000000000008000000000001b06800000000000000080000000000000008000000000001b0680000000000000008000000000000c0a80000000000000008000000000001d378000000000000000800000000000000080000000000019e5800000001c8a278b7fffffffc670585a8000000000000000800000001d05afb98000000000001a7f80000000000000008000000000000caa7ffffffffffffed580000000000009257ffffffffffff8057ffffffffffff49680000000000013657ffffffffffff6db7ffffffffffffed580000000000002e87fffffffffffff007ffffffffffffe188000000000000a137ffffffffffff7d5800000000000010080000000000009257fffffffffffff0080000000000002017fffffffffffff0080000000000009257ffffffffffff7db7ffffffffffffdff7ffffffffffff8057ffffffffffffe187fffffffffffff0080000000084c5a3b7fffffffce0c5d8b8000000029a7483a7ffffffffffff7237ffffffffffff4968000000000000a1380000000000009257fffffffce0c5d8b8000000063b7a6847fffffffce3bfbf180000000000001cf80000000000013657ffffffffffff7d57ffffffffffff7db8000000029a7483a7fffffffce3bfbf180000000081cbbd5800000000000070e7ffffffffffff6db80000000000001007ffffffffffffdff7ffffffffffff72380000000000001cf800000000000070e800000000000031780000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000
+
+theorem partA0 : Slice.Covers (Slice.total (f.bonusSlice book) book.A) approxA0 := by
+  apply Slice.verify
+  decide +kernel
+
+def approxC0 : Slice.Spec := Slice.witness 0x8000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000007ffffffffb647ea5800000000000000080000000049b815b8000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000049b815b800000000000000080000000067607df80000000000000007ffffffff7edbd8d80000000063c93d280000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000008000000000000000800000000000000080000000000000007ffffffff7edbd8d80000000000000008000000008124273800000000000000080000000000000008000000000000000800000000000000080000000063c93d2800000000000000080000000000000007ffffffff9c36c2e8000000000000000800000000c68b4f680000000000000007fffffffed8b63e68000000000000000800000000d381d647ffffffff8d3c9c08000000000000000
+
+theorem partC0 : Slice.Covers (Slice.total (f.pivotSlice book) book.C) approxC0 := by
+  apply Slice.verify
+  decide +kernel
+
+def spec : Slice.Spec := (approxR0+approxR13)+approxA0+approxC0
+
+theorem certified : Slice.Covers (f.directBudget book) spec :=
+  f.directCover book (partR0.append partR13) partA0 partC0
+
+theorem verified_anchor :
+    (certified.form.g 0).abs.hi (1/100000) = true ∧
+    (certified.form.g 1).abs.hi (1/100000) = true ∧
+    certified.form.winning_lower (correction 7 25 (1/10000)) Z 10000000000 100000000000000000 = true := by
+  decide +kernel
+
+theorem gradientLeft : (certified.form.g 0).abs.hi (1/100000) = true := verified_anchor.1
+
+theorem gradientRight : (certified.form.g 1).abs.hi (1/100000) = true := verified_anchor.2.1
+
+theorem negative : certified.form.winning_lower (correction 7 25 (1/10000)) Z 10000000000 100000000000000000 = true := verified_anchor.2.2
 
 end Erdos1045.Small.Cert8R8

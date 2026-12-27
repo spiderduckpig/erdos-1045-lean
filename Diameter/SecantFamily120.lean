@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantFamily120Part01
+import Diameter.BuildGroup0082
 
 @[expose] public section
 

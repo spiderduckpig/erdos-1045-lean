@@ -3,7 +3,7 @@ module
 public import Diameter.MatrixReuseTable
 public import Diameter.MatrixFrame12
 public import Diameter.SecantPrices12
-import Diameter.MatrixRoot12
+import Diameter.BuildGroup0319
 
 @[expose] public section
 
@@ -115,8 +115,18 @@ set_option maxHeartbeats 30000000
 set_option maxRecDepth 16000
 
 theorem checked : table.scan 0 24 = true := by
-  have r0 : table.scan 0 16 = true := by decide +kernel
-  have r16 : table.scan 16 8 = true := by decide +kernel
+  have r0 : table.scan 0 16 = true := by
+    have u0 : table.scan 0 12 = true := by decide +kernel
+    have u12 : table.scan 12 4 = true := by decide +kernel
+    have v16 : table.scan 0 16 = true :=
+      Fixed.Reuse.join (a := 0) (b := 12) (c := 4) u0 u12
+    exact v16
+  have r16 : table.scan 16 8 = true := by
+    have u16 : table.scan 16 4 = true := by decide +kernel
+    have u20 : table.scan 20 4 = true := by decide +kernel
+    have v8 : table.scan 16 8 = true :=
+      Fixed.Reuse.join (a := 16) (b := 4) (c := 4) u16 u20
+    exact v8
   have h24 : table.scan 0 24 = true :=
     Fixed.Reuse.join (a := 0) (b := 16) (c := 8) r0 r16
   exact h24

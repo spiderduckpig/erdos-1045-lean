@@ -1,6 +1,7 @@
 module
 
 public import Diameter.IntervalTurn
+import Diameter.BuildGroup0406
 
 /-!
 # Chord and rotation parameters at orders twelve and fourteen

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphTransitions
+import Diameter.BuildGroup0043
 
 /-! # Source or target starts on opposite open arcs -/
 

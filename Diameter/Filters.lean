@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Mathlib.Data.Nat.Bitwise
 public import Mathlib.Data.Set.Finite.Lemmas
+import Diameter.BuildGroup0004
 
 @[expose] public section
 

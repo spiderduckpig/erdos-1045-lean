@@ -1,7 +1,7 @@
 module
 
 public import Diameter.MatrixRoot16Input
-import Diameter.MatrixLoser16B
+import Diameter.BuildGroup0344
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.ProjectionCholeskyProof
 public import Diameter.MatrixPackedCheck
 public import Mathlib.Data.Nat.Bitwise
+import Diameter.BuildGroup0027
 
 /-!
 # Unsigned Cholesky updates on the unprocessed columns

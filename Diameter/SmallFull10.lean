@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallSymmetry10
 public import Diameter.SmallClass10
+import Diameter.BuildGroup0441
 
 @[expose] public section
 

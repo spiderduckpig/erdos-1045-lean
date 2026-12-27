@@ -1,6 +1,7 @@
 module
 
 public import Diameter.TailCenter
+import Diameter.BuildGroup0256
 
 @[expose] public section
 

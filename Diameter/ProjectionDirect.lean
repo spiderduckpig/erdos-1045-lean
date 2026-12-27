@@ -2,6 +2,7 @@ module
 
 public import Diameter.ProjectionCholeskySlim
 public import Diameter.MatrixFixedScan
+import Diameter.BuildGroup0056
 
 /-!
 # Direct fixed-grid negative definiteness

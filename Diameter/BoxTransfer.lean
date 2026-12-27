@@ -5,6 +5,7 @@ public import Diameter.BoxTriple
 public import Mathlib.Analysis.Real.Pi.Bounds
 public import Mathlib.Tactic.LinearCombination
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+import Diameter.BuildGroup0070
 
 @[expose] public section
 

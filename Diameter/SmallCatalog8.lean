@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallConclusion
 public import Diameter.StationarySine8
+import Diameter.BuildGroup0410
 
 @[expose] public section
 

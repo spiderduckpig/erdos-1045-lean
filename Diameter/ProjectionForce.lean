@@ -3,6 +3,7 @@ module
 public import Diameter.ProjectionMatching
 public import Mathlib.Tactic.FieldSimp
 public import Mathlib.Tactic.Ring
+import Diameter.BuildGroup0279
 
 /-!
 # Radial forces at a contact equilibrium

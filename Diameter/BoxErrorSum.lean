@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.BoxResponse
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 public import Mathlib.Analysis.Real.Pi.Bounds
+import Diameter.BuildGroup0343
 
 @[expose] public section
 

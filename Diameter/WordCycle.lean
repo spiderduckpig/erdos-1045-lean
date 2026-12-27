@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordContacts
 public import Mathlib.Data.Fintype.Card
+import Diameter.BuildGroup0049
 
 /-!
 # A cycle with three pendant edges

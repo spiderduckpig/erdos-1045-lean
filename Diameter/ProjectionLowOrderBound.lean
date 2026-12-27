@@ -3,6 +3,7 @@ module
 public import Diameter.ProjectionLowOrderGrid
 public import Diameter.ProjectionPSDCompare
 public import Diameter.ProjectionPSDEntries
+import Diameter.BuildGroup0384
 
 /-!
 # Box-free harmonic matrix test

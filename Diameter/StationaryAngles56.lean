@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryOrder56
 public import Diameter.StationaryAngles
+import Diameter.BuildGroup0407
 
 @[expose] public section
 

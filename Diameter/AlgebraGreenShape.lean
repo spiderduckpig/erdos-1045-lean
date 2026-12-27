@@ -4,6 +4,7 @@ public import Diameter.AlgebraGreenEndpoints
 public import Diameter.PerimeterGreen
 public import Mathlib.Analysis.Calculus.Deriv.MeanValue
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+import Diameter.BuildGroup0297
 
 /-!
 # Monotonicity of the continuous Green function

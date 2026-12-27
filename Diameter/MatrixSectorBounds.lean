@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixPairBounds
+import Diameter.BuildGroup0012
 
 @[expose] public section
 

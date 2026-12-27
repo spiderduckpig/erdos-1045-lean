@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Mathlib.Algebra.Group.Fin.Basic
 public import Mathlib.Tactic.Abel
+import Diameter.BuildGroup0006
 
 /-!
 # Antiperiodic crossing words

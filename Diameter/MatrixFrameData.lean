@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixSparse
 public import Diameter.MatrixRegular
+import Diameter.BuildGroup0016
 
 @[expose] public section
 

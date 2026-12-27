@@ -55,10 +55,10 @@ def checkPrices (code : ℕ) : Bool :=
 
 def checkAngles : Bool :=
   (List.range (n / 2)).all fun j ↦
-    trigCheck 10000000000000000 (f.cosDigit j) (f.sinDigit j) (angleCap n (j+1)) 32
+    trigCheck 10000000000000000 (f.cosDigit j) (f.sinDigit j) (angleCap n (j+1)) 14
 
 def checkGrid : Bool :=
-  (List.finRange n).all fun i ↦ withinVertex scale (f.W i) (CQI.cisPi (Grid.q i) 48)
+  (List.finRange n).all fun i ↦ withinVertex scale (f.W i) (CQI.cisPi (Grid.q i) 33)
 
 def checkRoot (code : ℕ) (y : Grid.Input n) : Bool :=
   (List.finRange n).all fun i ↦ withinVertex scale (f.Z code i) (Grid.vertexBox y i)
@@ -83,7 +83,7 @@ theorem regular_near (ht : f.checkBasis = true) (i : Fin n) :
   rw [grid_eq_regular]
   have hw := ((Bool.and_eq_true _ _).mp ht).2
   exact withinVertex_sound (List.all_eq_true.mp hw i (List.mem_finRange _))
-    (Grid.holds_regular i 48)
+    (Grid.holds_regular i 33)
 
 theorem prices {z : Fin n → ℂ} (ht : f.checkBasis = true) (hp : f.checkPrices code = true)
     (hz : ∀ i, (f.Z code i).Near (scale * z i) 1) :

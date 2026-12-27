@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.BoxModel
 public import Diameter.FourierBounds
 public import Mathlib.Tactic.GCongr
+import Diameter.BuildGroup0108
 
 /-!
 # Scalar estimates for a trial with prescribed opposite pairs

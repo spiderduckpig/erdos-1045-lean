@@ -3,6 +3,7 @@ module
 public import Diameter.ProjectionConeSum
 public import Diameter.ConeKernel
 public import Diameter.FourierWeighted
+import Diameter.BuildGroup0305
 
 /-!
 # Concrete Fourier kernel for the cone estimate

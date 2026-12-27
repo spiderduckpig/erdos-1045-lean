@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConeEntropy
 public import Mathlib.Tactic.GCongr
+import Diameter.BuildGroup0024
 
 @[expose] public section
 

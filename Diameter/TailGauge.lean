@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.TailRotation
+import Diameter.BuildGroup0312
 
 @[expose] public section
 

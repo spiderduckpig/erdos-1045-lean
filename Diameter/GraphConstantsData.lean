@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildGroup0167
 
 /-!
 # Upper bounds for the two squared box constants

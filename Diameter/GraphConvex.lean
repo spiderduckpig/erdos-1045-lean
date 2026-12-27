@@ -2,6 +2,7 @@ module
 
 public import Diameter.Graph
 public import Diameter.Convex
+import Diameter.BuildGroup0049
 
 /-! # Crossing and counting contacts on an ordered configuration -/
 

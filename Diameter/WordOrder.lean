@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordAction
 public import Mathlib.Order.WellFounded
+import Diameter.BuildGroup0065
 
 /-!
 # Uniqueness of the oriented cyclic indexing

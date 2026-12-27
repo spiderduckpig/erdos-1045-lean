@@ -5,7 +5,9 @@ public import Diameter.MatrixRoot18Gram
 public import Diameter.MatrixFrame18
 public import Diameter.SecantPrices18
 public import Diameter.StationaryOrder18
-import Diameter.SecantBoxes18
+public import Diameter.ProjectionBalancedPacked
+public import Diameter.SecantFamily18
+import Diameter.BuildGroup0379
 
 @[expose] public section
 
@@ -28,23 +30,37 @@ set_option maxRecDepth 16000
 
 theorem ready : data.Ready := by decide +kernel
 
-theorem checked : data.scan 0 36 = true := by
-  have r0 : data.scan 0 20 = true := by decide +kernel
-  have r20 : data.scan 20 8 = true := by decide +kernel
-  have h28 : data.scan 0 28 = true :=
-    Winning.join (a := 0) (b := 20) (c := 8) r0 r20
-  have r28 : data.scan 28 6 = true := by decide +kernel
-  have h34 : data.scan 0 34 = true :=
-    Winning.join (a := 0) (b := 28) (c := 6) h28 r28
-  have r34 : data.scan 34 2 = true := by decide +kernel
-  have h36 : data.scan 0 36 = true :=
-    Winning.join (a := 0) (b := 34) (c := 2) h34 r34
+def packedInput : Balanced.Input 9 where
+  F := data.frame
+  center := data.center
+  family := Secant.Order18.family
+  code := 56
+  tau := data.tau
+  delta := data.delta
+
+def packedBlock (start count : ℕ) : Bool :=
+  Fixed.scan (Fixed.plain packedInput.packedEntries) data.grid start count
+
+set_option Elab.async false
+
+private theorem packedReady : packedInput.Ready := by decide +kernel
+
+private theorem packedMild : packedInput.Mild := by decide +kernel
+
+private theorem r0 : packedBlock 0 24 = true := by decide +kernel
+
+private theorem r24 : packedBlock 24 12 = true := by decide +kernel
+
+private theorem packedChecked : packedBlock 0 36 = true := by
+  have h36 : packedBlock 0 36 = true :=
+    Fixed.scan_join (a := 0) (b := 24) (c := 12) r0 r24
   exact h36
 
 theorem negative :
     NegDef (Secant.winningMatrix (Word.canonical 9) root
       (fun i j => Secant.Order18.L 56 i j) (fun i j => Secant.Order18.K 56 i j)
       tau delta 0.02 0.10) :=
-  Winning.negative (X := data) (@Order18Root.negative) Frame18.checked ready root_mem checked
+  Balanced.packed_negative (X := packedInput) (C := data.grid)
+    (@Order18Root.negative) Frame18.checked packedReady packedMild packedChecked root_mem
 
 end Erdos1045.SecantMatrix.Root18

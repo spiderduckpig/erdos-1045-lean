@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallClosure
+import Diameter.BuildGroup0169
 
 /-!
 # Second-order remainder of a closed list of unit directions

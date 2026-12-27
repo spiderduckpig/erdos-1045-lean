@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixSector
 public import Diameter.SecantJointDefs
+import Diameter.BuildGroup0040
 
 @[expose] public section
 

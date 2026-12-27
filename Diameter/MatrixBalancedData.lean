@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixBalancedFast
+import Diameter.BuildGroup0065
 
 @[expose] public section
 

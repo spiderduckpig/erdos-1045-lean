@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationarySparse
 public import Diameter.MatrixPackedCheck
+import Diameter.BuildGroup0023
 
 /-! # Composable segments for independent integer checks -/
 

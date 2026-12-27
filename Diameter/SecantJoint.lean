@@ -7,6 +7,7 @@ public import Diameter.SecantJointSector
 public import Diameter.SecantJointBound
 public import Diameter.FourierJoint
 public import Diameter.IntervalTrials
+import Diameter.BuildGroup0402
 
 /-!
 # Shared exclusion for the finite sign families

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalPixels
 public import Diameter.IntervalDirection
+import Diameter.BuildGroup0174
 
 @[expose] public section
 

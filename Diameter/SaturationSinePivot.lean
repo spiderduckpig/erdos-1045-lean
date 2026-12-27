@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallFrame
+import Diameter.BuildGroup0161
 
 @[expose] public section
 

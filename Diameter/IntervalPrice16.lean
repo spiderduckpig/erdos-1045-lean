@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalPriceCalc
 public import Diameter.IntervalScoresSmall
+import Diameter.BuildGroup0372
 
 @[expose] public section
 

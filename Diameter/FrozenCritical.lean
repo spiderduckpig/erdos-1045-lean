@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.FrozenAlong
 public import Diameter.RegularLine
 public import Mathlib.Analysis.Calculus.Deriv.Shift
+import Diameter.BuildGroup0394
 
 @[expose] public section
 

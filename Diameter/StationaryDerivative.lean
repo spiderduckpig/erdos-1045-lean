@@ -3,6 +3,7 @@ module
 public import Diameter.Stationary
 public import Mathlib.Analysis.Calculus.MeanValue
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Diameter.BuildGroup0003
 
 /-! # Derivative tests for roots in a closed coordinate cube -/
 

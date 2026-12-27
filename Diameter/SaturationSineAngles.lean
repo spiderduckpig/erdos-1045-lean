@@ -2,6 +2,7 @@ module
 
 public import Diameter.SaturationBlocks
 public import Diameter.ConvexForce
+import Diameter.BuildGroup0380
 
 @[expose] public section
 

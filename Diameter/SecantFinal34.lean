@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantClose34
 public import Diameter.RegularMedium
 public import Diameter.StationaryValue34
+import Diameter.BuildGroup0389
 
 /-!
 # Classification from the balanced orbit at order 34

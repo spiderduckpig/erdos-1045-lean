@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallSpans
+import Diameter.BuildGroup0375
 
 /-! # Gradient of a sine majorant at the reference configuration -/
 

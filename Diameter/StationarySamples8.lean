@@ -15,27 +15,59 @@ def center : Input 8 := fun i =>
 def directions : Directions 8 := fun i b =>
   SecantMatrix.signedDigit 170 0x7fe1090f0f4deee11efca592d71eee9a7a6e08249a2007bdbc3c2c8447b840d69b4a38445961647df6d987fd4359cbebc6f1a8a5a63d3b5202fc0000000000020000000000000000000000000000000000000000007fe1090f0f4deee11efca592d71eee9a7a6e08249a1ff84243c3d37bb847bf2964b5c7bba69e9b82092688000000000000000000000000000000000000000001ff50d672faf1bc6a29698f4ed480bf000000000000801ef6f0f0b2111ee1035a6d28e111658591f7db661ff84243c3d37bb847bf2964b5c7bba69e9b8209268802bca63414390e575a59c2c4adfd04000000000002000000000000000000000000000000000000000000801ef6f0f0b2111ee1035a6d28e111658591f7db662007bdbc3c2c8447b840d69b4a38445961647df6d98800000000000000000000000000000000000000000200af298d050e4395d69670b12b7f41000000000000 (2*i.val + if b then 1 else 0)
 
-def edges : Edges 8 := fun i => match i.val with
-  | 0 => (0,4)
-  | 1 => (1,5)
-  | 2 => (2,6)
-  | 3 => (3,7)
-  | 4 => (1,4)
-  | 5 => (1,6)
-  | 6 => (2,7)
-  | 7 => (4,7)
-  | _ => (0,0)
+def edges : Edges 8 := fun i =>
+  if i.val < 4 then
+    if i.val < 2 then
+      if i.val < 1 then
+        (0,4)
+      else
+        (1,5)
+    else
+      if i.val < 3 then
+        (2,6)
+      else
+        (3,7)
+  else
+    if i.val < 6 then
+      if i.val < 5 then
+        (1,4)
+      else
+        (1,6)
+    else
+      if i.val < 7 then
+        (2,7)
+      else
+        if i.val < 8 then
+          (4,7)
+        else
+          (0,0)
 
-def localRows : Rows 8 := fun i => match i.val with
-  | 0 => [0]
-  | 1 => [1, 4, 5]
-  | 2 => [2, 6]
-  | 3 => [3]
-  | 4 => [0, 4, 7]
-  | 5 => [1]
-  | 6 => [2, 5]
-  | 7 => [3, 6, 7]
-  | _ => []
+def localRows : Rows 8 := fun i =>
+  if i.val < 4 then
+    if i.val < 2 then
+      if i.val < 1 then
+        [0]
+      else
+        [1, 4, 5]
+    else
+      if i.val < 3 then
+        [2, 6]
+      else
+        [3]
+  else
+    if i.val < 6 then
+      if i.val < 5 then
+        [0, 4, 7]
+      else
+        [1]
+    else
+      if i.val < 7 then
+        [2, 5]
+      else
+        if i.val < 8 then
+          [3, 6, 7]
+        else
+          []
 
 set_option maxHeartbeats 3000000 in
 theorem rows_checked : checkRows edges localRows = true := by decide +kernel

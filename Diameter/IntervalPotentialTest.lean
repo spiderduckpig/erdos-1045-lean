@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalPotentialGrid
+import Diameter.BuildGroup0245
 
 @[expose] public section
 

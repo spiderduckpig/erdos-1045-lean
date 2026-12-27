@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphConstantsSound
 public import Diameter.RegularGridSpectral
+import Diameter.BuildGroup0373
 
 /-!
 # Certified box constants for each even order from 16 to 126

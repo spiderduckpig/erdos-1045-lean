@@ -1,6 +1,7 @@
 module
 
 public import Diameter.RegularGridFold
+import Diameter.BuildGroup0369
 
 /-!
 # Enclosing spectral layer factors using every second point of a finer circle

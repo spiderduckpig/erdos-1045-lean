@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConvexLowAngles
 public import Diameter.ConvexLowData
+import Diameter.BuildGroup0370
 
 /-!
 # Certified changes of direction at the short-chain stages

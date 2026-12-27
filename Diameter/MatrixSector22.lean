@@ -3,7 +3,7 @@ module
 public import Diameter.MatrixReuseTable
 public import Diameter.MatrixFrame22
 public import Diameter.SecantPrices22
-import Diameter.MatrixRoot22
+import Diameter.BuildGroup0149
 
 @[expose] public section
 
@@ -195,23 +195,58 @@ set_option maxHeartbeats 30000000
 set_option maxRecDepth 16000
 
 theorem checked : table.scan 0 44 = true := by
-  have r0 : table.scan 0 16 = true := by decide +kernel
-  have r16 : table.scan 16 7 = true := by decide +kernel
+  have r0 : table.scan 0 16 = true := by
+    have u0 : table.scan 0 12 = true := by decide +kernel
+    have u12 : table.scan 12 4 = true := by decide +kernel
+    have v16 : table.scan 0 16 = true :=
+      Fixed.Reuse.join (a := 0) (b := 12) (c := 4) u0 u12
+    exact v16
+  have r16 : table.scan 16 7 = true := by
+    have u16 : table.scan 16 4 = true := by decide +kernel
+    have u20 : table.scan 20 3 = true := by decide +kernel
+    have v7 : table.scan 16 7 = true :=
+      Fixed.Reuse.join (a := 16) (b := 4) (c := 3) u16 u20
+    exact v7
   have h23 : table.scan 0 23 = true :=
     Fixed.Reuse.join (a := 0) (b := 16) (c := 7) r0 r16
-  have r23 : table.scan 23 5 = true := by decide +kernel
+  have r23 : table.scan 23 5 = true := by
+    have u23 : table.scan 23 3 = true := by decide +kernel
+    have u26 : table.scan 26 2 = true := by decide +kernel
+    have v5 : table.scan 23 5 = true :=
+      Fixed.Reuse.join (a := 23) (b := 3) (c := 2) u23 u26
+    exact v5
   have h28 : table.scan 0 28 = true :=
     Fixed.Reuse.join (a := 0) (b := 23) (c := 5) h23 r23
-  have r28 : table.scan 28 4 = true := by decide +kernel
+  have r28 : table.scan 28 4 = true := by
+    have u28 : table.scan 28 2 = true := by decide +kernel
+    have u30 : table.scan 30 2 = true := by decide +kernel
+    have v4 : table.scan 28 4 = true :=
+      Fixed.Reuse.join (a := 28) (b := 2) (c := 2) u28 u30
+    exact v4
   have h32 : table.scan 0 32 = true :=
     Fixed.Reuse.join (a := 0) (b := 28) (c := 4) h28 r28
-  have r32 : table.scan 32 4 = true := by decide +kernel
+  have r32 : table.scan 32 4 = true := by
+    have u32 : table.scan 32 2 = true := by decide +kernel
+    have u34 : table.scan 34 2 = true := by decide +kernel
+    have v4 : table.scan 32 4 = true :=
+      Fixed.Reuse.join (a := 32) (b := 2) (c := 2) u32 u34
+    exact v4
   have h36 : table.scan 0 36 = true :=
     Fixed.Reuse.join (a := 0) (b := 32) (c := 4) h32 r32
-  have r36 : table.scan 36 3 = true := by decide +kernel
+  have r36 : table.scan 36 3 = true := by
+    have u36 : table.scan 36 2 = true := by decide +kernel
+    have u38 : table.scan 38 1 = true := by decide +kernel
+    have v3 : table.scan 36 3 = true :=
+      Fixed.Reuse.join (a := 36) (b := 2) (c := 1) u36 u38
+    exact v3
   have h39 : table.scan 0 39 = true :=
     Fixed.Reuse.join (a := 0) (b := 36) (c := 3) h36 r36
-  have r39 : table.scan 39 3 = true := by decide +kernel
+  have r39 : table.scan 39 3 = true := by
+    have u39 : table.scan 39 1 = true := by decide +kernel
+    have u40 : table.scan 40 2 = true := by decide +kernel
+    have v3 : table.scan 39 3 = true :=
+      Fixed.Reuse.join (a := 39) (b := 1) (c := 2) u39 u40
+    exact v3
   have h42 : table.scan 0 42 = true :=
     Fixed.Reuse.join (a := 0) (b := 39) (c := 3) h39 r39
   have r42 : table.scan 42 2 = true := by decide +kernel

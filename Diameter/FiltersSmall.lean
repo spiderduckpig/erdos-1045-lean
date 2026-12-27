@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersBits
+import Diameter.BuildGroup0045
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalTurn
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildGroup0049
 
 @[expose] public section
 

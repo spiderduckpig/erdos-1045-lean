@@ -6,6 +6,7 @@ public import Diameter.GraphConstants
 public import Diameter.RegularGrid
 public import Diameter.FourierPlain
 public import Diameter.ProjectionPSD
+import Diameter.BuildGroup0386
 
 /-!
 # Certified localization at order sixteen and common checks for the finite range

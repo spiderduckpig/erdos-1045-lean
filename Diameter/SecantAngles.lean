@@ -6,6 +6,7 @@ public import Mathlib.Tactic.FieldSimp
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Positivity
 public import Mathlib.Tactic.Ring
+import Diameter.BuildGroup0001
 
 /-!
 # Secants between two unit directions

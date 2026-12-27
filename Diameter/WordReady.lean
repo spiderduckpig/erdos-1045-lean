@@ -6,6 +6,7 @@ public import Diameter.FiltersEvent
 public import Diameter.AlgebraFilter
 public import Diameter.BoxWord
 public import Diameter.EvenPairs
+import Diameter.BuildGroup0376
 
 /-!
 # Passing the localized contact geometry to the finite spectral filter

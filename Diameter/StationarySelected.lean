@@ -5,6 +5,7 @@ public import Diameter.StationaryTight
 public import Diameter.SecantComparison
 public import Diameter.SecantLift
 public import Diameter.IntervalWitness
+import Diameter.BuildGroup0363
 
 /-! # Stationary selection and its value in a fixed gauge -/
 

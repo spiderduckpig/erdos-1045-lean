@@ -5,7 +5,9 @@ public import Diameter.MatrixRoot22Gram
 public import Diameter.MatrixFrame22
 public import Diameter.SecantPrices22
 public import Diameter.StationaryOrder22
-import Diameter.MatrixJoint22
+public import Diameter.ProjectionBalancedPacked
+public import Diameter.SecantFamily22
+import Diameter.BuildGroup0364
 
 @[expose] public section
 
@@ -28,26 +30,41 @@ set_option maxRecDepth 16000
 
 theorem ready : data.Ready := by decide +kernel
 
-theorem checked : data.scan 0 44 = true := by
-  have r0 : data.scan 0 20 = true := by decide +kernel
-  have r20 : data.scan 20 8 = true := by decide +kernel
-  have h28 : data.scan 0 28 = true :=
-    Winning.join (a := 0) (b := 20) (c := 8) r0 r20
-  have r28 : data.scan 28 6 = true := by decide +kernel
-  have h34 : data.scan 0 34 = true :=
-    Winning.join (a := 0) (b := 28) (c := 6) h28 r28
-  have r34 : data.scan 34 5 = true := by decide +kernel
-  have h39 : data.scan 0 39 = true :=
-    Winning.join (a := 0) (b := 34) (c := 5) h34 r34
-  have r39 : data.scan 39 5 = true := by decide +kernel
-  have h44 : data.scan 0 44 = true :=
-    Winning.join (a := 0) (b := 39) (c := 5) h39 r39
+def packedInput : Balanced.Input 11 where
+  F := data.frame
+  center := data.center
+  family := Secant.Order22.family
+  code := 112
+  tau := data.tau
+  delta := data.delta
+
+def packedBlock (start count : ℕ) : Bool :=
+  Fixed.scan (Fixed.plain packedInput.packedEntries) data.grid start count
+
+set_option Elab.async false
+
+private theorem packedReady : packedInput.Ready := by decide +kernel
+
+private theorem packedMild : packedInput.Mild := by decide +kernel
+
+private theorem r0 : packedBlock 0 22 = true := by decide +kernel
+
+private theorem r22 : packedBlock 22 12 = true := by decide +kernel
+
+private theorem r34 : packedBlock 34 10 = true := by decide +kernel
+
+private theorem packedChecked : packedBlock 0 44 = true := by
+  have h34 : packedBlock 0 34 = true :=
+    Fixed.scan_join (a := 0) (b := 22) (c := 12) r0 r22
+  have h44 : packedBlock 0 44 = true :=
+    Fixed.scan_join (a := 0) (b := 34) (c := 10) h34 r34
   exact h44
 
 theorem negative :
     NegDef (Secant.winningMatrix (Word.canonical 11) root
       (fun i j => Secant.Order22.L 112 i j) (fun i j => Secant.Order22.K 112 i j)
       tau delta 0.02 0.10) :=
-  Winning.negative (X := data) (@Order22Root.negative) Frame22.checked ready root_mem checked
+  Balanced.packed_negative (X := packedInput) (C := data.grid)
+    (@Order22Root.negative) Frame22.checked packedReady packedMild packedChecked root_mem
 
 end Erdos1045.SecantMatrix.Root22

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersScale
+import Diameter.BuildGroup0371
 
 @[expose] public section
 

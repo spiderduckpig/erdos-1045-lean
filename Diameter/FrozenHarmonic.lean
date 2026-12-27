@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.FrozenStep
 public import Diameter.SecantHarmonic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+import Diameter.BuildGroup0117
 
 @[expose] public section
 

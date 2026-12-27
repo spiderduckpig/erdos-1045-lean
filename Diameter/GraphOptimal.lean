@@ -5,6 +5,7 @@ public import Diameter.GraphHub
 public import Diameter.GraphSteps
 public import Diameter.SaturationFull
 public import Diameter.WordEdges
+import Diameter.BuildGroup0066
 
 /-! # Diameter graph theorem for local and global maxima -/
 

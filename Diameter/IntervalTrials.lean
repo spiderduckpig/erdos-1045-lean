@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalWitness
+import Diameter.BuildGroup0070
 
 @[expose] public section
 

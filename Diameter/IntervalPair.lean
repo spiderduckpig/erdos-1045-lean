@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalPairError
+import Diameter.BuildGroup0024
 
 @[expose] public section
 

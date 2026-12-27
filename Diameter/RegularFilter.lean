@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.FiltersRates
 public import Diameter.FiltersInput
 public import Diameter.TailTransverse
+import Diameter.BuildGroup0270
 
 /-!
 # Spectral estimates for the sign-field filter

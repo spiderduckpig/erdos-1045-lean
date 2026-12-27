@@ -2,6 +2,7 @@ module
 
 public import Diameter.ProjectionRadixRows
 public import Diameter.SaturationPackForm
+import Diameter.BuildGroup0252
 
 /-!
 # Reading the packed quadratic budget on an integer grid

@@ -3,6 +3,7 @@ module
 public import Diameter.BoxGreen
 public import Diameter.PerimeterPrice
 public import Mathlib.Analysis.Real.Pi.Bounds
+import Diameter.BuildGroup0295
 
 @[expose] public section
 

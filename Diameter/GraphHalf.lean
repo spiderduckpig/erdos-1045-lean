@@ -3,6 +3,7 @@ module
 public import Diameter.GraphWalk
 public import Diameter.Word
 public import Mathlib.Data.Finset.Sort
+import Diameter.BuildGroup0028
 
 /-!
 # Sorting a half-turn of contacts

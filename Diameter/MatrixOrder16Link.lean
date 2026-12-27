@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixOrder16
 public import Diameter.MatrixComparison
 public import Diameter.FiltersSmall
+import Diameter.BuildGroup0069
 
 @[expose] public section
 

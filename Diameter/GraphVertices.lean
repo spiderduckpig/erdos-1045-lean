@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SaturationSineChart
+import Diameter.BuildGroup0385
 
 /-!
 # Cycle vertices of a sine chart

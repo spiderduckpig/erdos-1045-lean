@@ -2,6 +2,7 @@ module
 
 public import Diameter.FiltersGap
 public import Diameter.IntervalScoresSmall
+import Diameter.BuildGroup0155
 
 @[expose] public section
 

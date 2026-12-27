@@ -5,7 +5,6 @@ public import Diameter.MatrixFrame38
 public import Diameter.MatrixRoot38Gram
 public import Diameter.SecantFamily38
 public import Diameter.StationaryOrder38
-import Diameter.MatrixRoot36
 
 @[expose] public section
 
@@ -33,17 +32,33 @@ theorem ready : data.Ready := by decide +kernel
 
 theorem mild : data.Mild := by decide +kernel
 
-private theorem r0 : block 0 44 = true := by decide +kernel
+private theorem r0 : block 0 22 = true := by decide +kernel
 
-private theorem r44 : block 44 18 = true := by decide +kernel
+private theorem r22 : block 22 14 = true := by decide +kernel
 
-private theorem r62 : block 62 14 = true := by decide +kernel
+private theorem r36 : block 36 10 = true := by decide +kernel
+
+private theorem r46 : block 46 8 = true := by decide +kernel
+
+private theorem r54 : block 54 8 = true := by decide +kernel
+
+private theorem r62 : block 62 7 = true := by decide +kernel
+
+private theorem r69 : block 69 7 = true := by decide +kernel
 
 theorem checked : block 0 76 = true := by
+  have h36 : block 0 36 = true :=
+    Fixed.scan_join (a := 0) (b := 22) (c := 14) r0 r22
+  have h46 : block 0 46 = true :=
+    Fixed.scan_join (a := 0) (b := 36) (c := 10) h36 r36
+  have h54 : block 0 54 = true :=
+    Fixed.scan_join (a := 0) (b := 46) (c := 8) h46 r46
   have h62 : block 0 62 = true :=
-    Fixed.scan_join (a := 0) (b := 44) (c := 18) r0 r44
+    Fixed.scan_join (a := 0) (b := 54) (c := 8) h54 r54
+  have h69 : block 0 69 = true :=
+    Fixed.scan_join (a := 0) (b := 62) (c := 7) h62 r62
   have h76 : block 0 76 = true :=
-    Fixed.scan_join (a := 0) (b := 62) (c := 14) h62 r62
+    Fixed.scan_join (a := 0) (b := 69) (c := 7) h69 r69
   exact h76
 
 theorem negative :

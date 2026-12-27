@@ -2,6 +2,7 @@ module
 
 public import Diameter.FiltersPrices
 public import Diameter.FiltersBoundary
+import Diameter.BuildGroup0060
 
 @[expose] public section
 

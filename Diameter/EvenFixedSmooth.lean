@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.EvenFixed
 public import Mathlib.Analysis.Calculus.ImplicitContDiff
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Diameter.BuildGroup0297
 
 @[expose] public section
 

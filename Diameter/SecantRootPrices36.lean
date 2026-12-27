@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantFamily36
 public import Diameter.SecantComparison
 public import Diameter.StationaryAngles36
+import Diameter.BuildGroup0378
 
 /-!
 # Stationary price tests for order 36

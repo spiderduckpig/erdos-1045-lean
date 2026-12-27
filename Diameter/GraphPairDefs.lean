@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildGroup0191
 
 /-!
 # Integer tests for contact and three-segment identities

@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.RegularLineCore
+import Diameter.BuildGroup0378
 
 @[expose] public section
 

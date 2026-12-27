@@ -1,6 +1,7 @@
 module
 
 public import Diameter.WordClass
+import Diameter.BuildGroup0011
 
 /-!
 # The contacts of an antiperiodic word

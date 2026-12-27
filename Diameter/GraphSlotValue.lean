@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphSeed
 public import Diameter.GraphContact
+import Diameter.BuildGroup0342
 
 /-!
 # Sites reconstructed from a block word and lifted angles

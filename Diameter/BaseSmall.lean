@@ -2,6 +2,7 @@ module
 
 public import Diameter.Base
 public import Mathlib.Tactic.FinCases
+import Diameter.BuildGroup0405
 
 @[expose] public section
 

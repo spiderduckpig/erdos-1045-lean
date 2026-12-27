@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalFourthDefs
+import Diameter.BuildGroup0342
 
 @[expose] public section
 

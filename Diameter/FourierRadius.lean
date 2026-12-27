@@ -3,6 +3,7 @@ module
 public import Diameter.FourierPrices
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Data.Nat.Sqrt
+import Diameter.BuildGroup0208
 
 /-!
 # Integer enclosures of diameter and entropy radius caps

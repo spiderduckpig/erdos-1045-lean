@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.RegularGridTests
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildGroup0137
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.Matrix
 public import Mathlib.Data.Fintype.BigOperators
+import Diameter.BuildGroup0003
 
 @[expose] public section
 

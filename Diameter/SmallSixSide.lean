@@ -3,6 +3,7 @@ module
 public import Diameter.SmallSixTriangle
 public import Diameter.OddVariation
 public import Mathlib.Tactic.GCongr
+import Diameter.BuildGroup0215
 
 @[expose] public section
 

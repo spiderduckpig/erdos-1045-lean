@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalScore
 public import Diameter.FiltersProofMedium
+import Diameter.BuildGroup0371
 
 @[expose] public section
 

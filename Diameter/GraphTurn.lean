@@ -3,6 +3,7 @@ module
 public import Diameter.GraphVertices
 public import Diameter.SaturationSineBounds
 public import Diameter.SaturationSineSites
+import Diameter.BuildGroup0387
 
 /-!
 # The oriented pair of cycle neighbors at a block center

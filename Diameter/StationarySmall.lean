@@ -6,6 +6,7 @@ public import Diameter.StationaryValue8
 public import Diameter.StationaryValue10
 public import Diameter.StationaryValue12
 public import Diameter.StationaryValue14
+import Diameter.BuildGroup0377
 
 /-! # Unrestricted first variations at the small stationary roots -/
 

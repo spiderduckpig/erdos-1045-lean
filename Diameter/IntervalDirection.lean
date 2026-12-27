@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.IntervalSupport
 public import Diameter.IntervalEndpoints
 public import Diameter.OddScale
+import Diameter.BuildGroup0172
 
 @[expose] public section
 

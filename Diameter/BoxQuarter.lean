@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.BoxGreen
 public import Diameter.BoxFourier
 public import Mathlib.Algebra.BigOperators.Intervals
+import Diameter.BuildGroup0301
 
 @[expose] public section
 

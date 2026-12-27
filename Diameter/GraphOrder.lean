@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphHalf
+import Diameter.BuildGroup0030
 
 /-! # An antipodal ordering of all directed contacts, with consecutive source runs -/
 

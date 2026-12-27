@@ -4,6 +4,7 @@ public import Diameter.ProjectionForce
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Analysis.Real.Pi.Bounds
 public import Mathlib.Tactic.Positivity
+import Diameter.BuildGroup0334
 
 /-!
 # Normalized force estimate

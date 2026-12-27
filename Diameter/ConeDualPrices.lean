@@ -3,6 +3,7 @@ module
 public import Diameter.ConeDualDefs
 public import Diameter.FourierLayer
 public import Diameter.PerimeterFlow
+import Diameter.BuildGroup0170
 
 @[expose] public section
 

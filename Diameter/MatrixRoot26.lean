@@ -5,7 +5,8 @@ public import Diameter.MatrixRoot26Gram
 public import Diameter.MatrixFrame26
 public import Diameter.SecantPrices26
 public import Diameter.StationaryOrder26
-import Diameter.MatrixJoint26
+public import Diameter.ProjectionBalancedPacked
+public import Diameter.SecantFamily26
 
 @[expose] public section
 
@@ -28,32 +29,49 @@ set_option maxRecDepth 16000
 
 theorem ready : data.Ready := by decide +kernel
 
-theorem checked : data.scan 0 52 = true := by
-  have r0 : data.scan 0 20 = true := by decide +kernel
-  have r20 : data.scan 20 8 = true := by decide +kernel
-  have h28 : data.scan 0 28 = true :=
-    Winning.join (a := 0) (b := 20) (c := 8) r0 r20
-  have r28 : data.scan 28 6 = true := by decide +kernel
-  have h34 : data.scan 0 34 = true :=
-    Winning.join (a := 0) (b := 28) (c := 6) h28 r28
-  have r34 : data.scan 34 5 = true := by decide +kernel
-  have h39 : data.scan 0 39 = true :=
-    Winning.join (a := 0) (b := 34) (c := 5) h34 r34
-  have r39 : data.scan 39 5 = true := by decide +kernel
-  have h44 : data.scan 0 44 = true :=
-    Winning.join (a := 0) (b := 39) (c := 5) h39 r39
-  have r44 : data.scan 44 4 = true := by decide +kernel
-  have h48 : data.scan 0 48 = true :=
-    Winning.join (a := 0) (b := 44) (c := 4) h44 r44
-  have r48 : data.scan 48 4 = true := by decide +kernel
-  have h52 : data.scan 0 52 = true :=
-    Winning.join (a := 0) (b := 48) (c := 4) h48 r48
+def packedInput : Balanced.Input 13 where
+  F := data.frame
+  center := data.center
+  family := Secant.Order26.family
+  code := 240
+  tau := data.tau
+  delta := data.delta
+
+def packedBlock (start count : ℕ) : Bool :=
+  Fixed.scan (Fixed.plain packedInput.packedEntries) data.grid start count
+
+set_option Elab.async false
+
+private theorem packedReady : packedInput.Ready := by decide +kernel
+
+private theorem packedMild : packedInput.Mild := by decide +kernel
+
+private theorem r0 : packedBlock 0 20 = true := by decide +kernel
+
+private theorem r20 : packedBlock 20 10 = true := by decide +kernel
+
+private theorem r30 : packedBlock 30 8 = true := by decide +kernel
+
+private theorem r38 : packedBlock 38 8 = true := by decide +kernel
+
+private theorem r46 : packedBlock 46 6 = true := by decide +kernel
+
+private theorem packedChecked : packedBlock 0 52 = true := by
+  have h30 : packedBlock 0 30 = true :=
+    Fixed.scan_join (a := 0) (b := 20) (c := 10) r0 r20
+  have h38 : packedBlock 0 38 = true :=
+    Fixed.scan_join (a := 0) (b := 30) (c := 8) h30 r30
+  have h46 : packedBlock 0 46 = true :=
+    Fixed.scan_join (a := 0) (b := 38) (c := 8) h38 r38
+  have h52 : packedBlock 0 52 = true :=
+    Fixed.scan_join (a := 0) (b := 46) (c := 6) h46 r46
   exact h52
 
 theorem negative :
     NegDef (Secant.winningMatrix (Word.canonical 13) root
       (fun i j => Secant.Order26.L 240 i j) (fun i j => Secant.Order26.K 240 i j)
       tau delta 0.02 0.10) :=
-  Winning.negative (X := data) (@Order26Root.negative) Frame26.checked ready root_mem checked
+  Balanced.packed_negative (X := packedInput) (C := data.grid)
+    (@Order26Root.negative) Frame26.checked packedReady packedMild packedChecked root_mem
 
 end Erdos1045.SecantMatrix.Root26

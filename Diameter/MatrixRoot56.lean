@@ -5,7 +5,7 @@ public import Diameter.MatrixFrame56
 public import Diameter.MatrixRoot56Gram
 public import Diameter.SecantFamily56
 public import Diameter.StationaryCenter56
-import Diameter.MatrixRoot54
+import Diameter.BuildGroup0262
 
 @[expose] public section
 
@@ -33,33 +33,65 @@ theorem ready : data.Ready := by decide +kernel
 
 theorem mild : data.Mild := by decide +kernel
 
-private theorem r0 : block 0 44 = true := by decide +kernel
+private theorem r0 : block 0 19 = true := by decide +kernel
 
-private theorem r44 : block 44 18 = true := by decide +kernel
+private theorem r19 : block 19 13 = true := by decide +kernel
 
-private theorem r62 : block 62 14 = true := by decide +kernel
+private theorem r32 : block 32 10 = true := by decide +kernel
 
-private theorem r76 : block 76 12 = true := by decide +kernel
+private theorem r42 : block 42 9 = true := by decide +kernel
 
-private theorem r88 : block 88 10 = true := by decide +kernel
+private theorem r51 : block 51 8 = true := by decide +kernel
 
-private theorem r98 : block 98 9 = true := by decide +kernel
+private theorem r59 : block 59 7 = true := by decide +kernel
 
-private theorem r107 : block 107 5 = true := by decide +kernel
+private theorem r66 : block 66 6 = true := by decide +kernel
+
+private theorem r72 : block 72 6 = true := by decide +kernel
+
+private theorem r78 : block 78 6 = true := by decide +kernel
+
+private theorem r84 : block 84 5 = true := by decide +kernel
+
+private theorem r89 : block 89 5 = true := by decide +kernel
+
+private theorem r94 : block 94 5 = true := by decide +kernel
+
+private theorem r99 : block 99 5 = true := by decide +kernel
+
+private theorem r104 : block 104 4 = true := by decide +kernel
+
+private theorem r108 : block 108 4 = true := by decide +kernel
 
 theorem checked : block 0 112 = true := by
-  have h62 : block 0 62 = true :=
-    Fixed.scan_join (a := 0) (b := 44) (c := 18) r0 r44
-  have h76 : block 0 76 = true :=
-    Fixed.scan_join (a := 0) (b := 62) (c := 14) h62 r62
-  have h88 : block 0 88 = true :=
-    Fixed.scan_join (a := 0) (b := 76) (c := 12) h76 r76
-  have h98 : block 0 98 = true :=
-    Fixed.scan_join (a := 0) (b := 88) (c := 10) h88 r88
-  have h107 : block 0 107 = true :=
-    Fixed.scan_join (a := 0) (b := 98) (c := 9) h98 r98
+  have h32 : block 0 32 = true :=
+    Fixed.scan_join (a := 0) (b := 19) (c := 13) r0 r19
+  have h42 : block 0 42 = true :=
+    Fixed.scan_join (a := 0) (b := 32) (c := 10) h32 r32
+  have h51 : block 0 51 = true :=
+    Fixed.scan_join (a := 0) (b := 42) (c := 9) h42 r42
+  have h59 : block 0 59 = true :=
+    Fixed.scan_join (a := 0) (b := 51) (c := 8) h51 r51
+  have h66 : block 0 66 = true :=
+    Fixed.scan_join (a := 0) (b := 59) (c := 7) h59 r59
+  have h72 : block 0 72 = true :=
+    Fixed.scan_join (a := 0) (b := 66) (c := 6) h66 r66
+  have h78 : block 0 78 = true :=
+    Fixed.scan_join (a := 0) (b := 72) (c := 6) h72 r72
+  have h84 : block 0 84 = true :=
+    Fixed.scan_join (a := 0) (b := 78) (c := 6) h78 r78
+  have h89 : block 0 89 = true :=
+    Fixed.scan_join (a := 0) (b := 84) (c := 5) h84 r84
+  have h94 : block 0 94 = true :=
+    Fixed.scan_join (a := 0) (b := 89) (c := 5) h89 r89
+  have h99 : block 0 99 = true :=
+    Fixed.scan_join (a := 0) (b := 94) (c := 5) h94 r94
+  have h104 : block 0 104 = true :=
+    Fixed.scan_join (a := 0) (b := 99) (c := 5) h99 r99
+  have h108 : block 0 108 = true :=
+    Fixed.scan_join (a := 0) (b := 104) (c := 4) h104 r104
   have h112 : block 0 112 = true :=
-    Fixed.scan_join (a := 0) (b := 107) (c := 5) h107 r107
+    Fixed.scan_join (a := 0) (b := 108) (c := 4) h108 r108
   exact h112
 
 theorem negative {y : Stationary.State 56}

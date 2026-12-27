@@ -3,6 +3,7 @@ module
 public import Diameter.Convex
 public import Mathlib.Data.Finset.Max
 public import Mathlib.Tactic.FieldSimp
+import Diameter.BuildGroup0042
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.GraphPairDefs
 public import Diameter.StationarySlots
 public import Diameter.StationaryBoxes
+import Diameter.BuildGroup0380
 
 /-! # Boundary order and strict noncontact bounds -/
 

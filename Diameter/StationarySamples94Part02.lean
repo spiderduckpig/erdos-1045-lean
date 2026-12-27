@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples94Part01
+import Diameter.BuildGroup0110
 
 @[expose] public section
 

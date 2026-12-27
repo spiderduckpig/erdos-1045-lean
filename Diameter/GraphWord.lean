@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphMatching
 public import Diameter.Word
+import Diameter.BuildGroup0051
 
 /-! # Encoding all contacts by an antiperiodic crossing word -/
 

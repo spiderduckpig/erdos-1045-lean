@@ -4,6 +4,7 @@ public import Diameter.StationaryDeformScore
 public import Diameter.StationaryForm
 public import Diameter.GraphCorners
 public import Mathlib.Analysis.Calculus.LocalExtr.Basic
+import Diameter.BuildGroup0388
 
 /-! # Tangent cancellation for a touching sine majorant -/
 

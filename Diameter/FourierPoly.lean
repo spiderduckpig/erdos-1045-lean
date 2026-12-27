@@ -2,6 +2,7 @@ module
 
 public import Diameter.FourierSpeeds
 public import Diameter.FourierPairEstimates
+import Diameter.BuildGroup0358
 
 /-!
 # Differentiating the quadratic Taylor polynomial

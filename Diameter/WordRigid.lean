@@ -1,6 +1,7 @@
 module
 
 public import Diameter.RegularRigidity
+import Diameter.BuildGroup0052
 
 /-!
 # Labeled distances and rigid motions of the plane

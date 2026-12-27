@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.BoxSelection
+import Diameter.BuildGroup0260
 
 @[expose] public section
 

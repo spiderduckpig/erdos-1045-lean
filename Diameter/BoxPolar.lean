@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.BoxSpectral
 public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+import Diameter.BuildGroup0295
 
 @[expose] public section
 

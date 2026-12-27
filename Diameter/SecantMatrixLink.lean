@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantDirections
 public import Diameter.MatrixComparison
+import Diameter.BuildGroup0012
 
 /-!
 # Geometric rows of the secant matrices

@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordAction
 public import Diameter.FiltersWord
+import Diameter.BuildGroup0070
 
 /-!
 # From orbit representatives to balanced geometry

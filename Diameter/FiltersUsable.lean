@@ -2,6 +2,7 @@ module
 
 public import Diameter.FiltersPriced
 public import Diameter.TailComplete
+import Diameter.BuildGroup0291
 
 @[expose] public section
 

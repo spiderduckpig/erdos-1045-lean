@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordRegion
 public import Diameter.SecantWinner16
+import Diameter.BuildGroup0382
 
 /-!
 # The explicit sixteen-point comparison region

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.RegularNegative20
 public import Diameter.WordGridRegion
+import Diameter.BuildGroup0420
 
 @[expose] public section
 

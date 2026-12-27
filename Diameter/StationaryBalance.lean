@@ -3,6 +3,7 @@ module
 public import Diameter.StationaryLinear
 public import Diameter.Secant
 public import Mathlib.Algebra.BigOperators.Intervals
+import Diameter.BuildGroup0372
 
 /-! # Exact force and multiplier identities at a stationary configuration -/
 

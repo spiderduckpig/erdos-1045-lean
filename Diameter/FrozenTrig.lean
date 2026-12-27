@@ -10,6 +10,7 @@ public import Mathlib.Tactic.GCongr
 public import Mathlib.Tactic.NormNum
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Ring
+import Diameter.BuildGroup0115
 
 @[expose] public section
 

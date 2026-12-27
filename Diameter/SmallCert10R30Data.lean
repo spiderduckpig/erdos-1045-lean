@@ -4,7 +4,7 @@ public import Diameter.SmallFastFrame
 
 public import Diameter.GraphMatrixLower
 public import Diameter.SmallNear10
-import Diameter.SmallCert10R9
+import Diameter.BuildGroup0254
 
 @[expose] public section
 

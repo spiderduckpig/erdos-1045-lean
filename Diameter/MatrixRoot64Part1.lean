@@ -10,25 +10,41 @@ set_option maxHeartbeats 48000000
 set_option maxRecDepth 32000
 set_option Elab.async false
 
-private theorem r92 : block 92 9 = true := by decide +kernel
+private theorem r92 : block 92 4 = true := by decide +kernel
 
-private theorem r101 : block 101 8 = true := by decide +kernel
+private theorem r96 : block 96 4 = true := by decide +kernel
 
-private theorem r109 : block 109 7 = true := by decide +kernel
+private theorem r100 : block 100 4 = true := by decide +kernel
 
-private theorem r116 : block 116 7 = true := by decide +kernel
+private theorem r104 : block 104 4 = true := by decide +kernel
 
-private theorem r123 : block 123 5 = true := by decide +kernel
+private theorem r108 : block 108 4 = true := by decide +kernel
+
+private theorem r112 : block 112 4 = true := by decide +kernel
+
+private theorem r116 : block 116 4 = true := by decide +kernel
+
+private theorem r120 : block 120 4 = true := by decide +kernel
+
+private theorem r124 : block 124 4 = true := by decide +kernel
 
 theorem part1 : block 92 36 = true := by
-  have h17 : block 92 17 = true :=
-    Fixed.scan_join (a := 92) (b := 9) (c := 8) r92 r101
+  have h8 : block 92 8 = true :=
+    Fixed.scan_join (a := 92) (b := 4) (c := 4) r92 r96
+  have h12 : block 92 12 = true :=
+    Fixed.scan_join (a := 92) (b := 8) (c := 4) h8 r100
+  have h16 : block 92 16 = true :=
+    Fixed.scan_join (a := 92) (b := 12) (c := 4) h12 r104
+  have h20 : block 92 20 = true :=
+    Fixed.scan_join (a := 92) (b := 16) (c := 4) h16 r108
   have h24 : block 92 24 = true :=
-    Fixed.scan_join (a := 92) (b := 17) (c := 7) h17 r109
-  have h31 : block 92 31 = true :=
-    Fixed.scan_join (a := 92) (b := 24) (c := 7) h24 r116
+    Fixed.scan_join (a := 92) (b := 20) (c := 4) h20 r112
+  have h28 : block 92 28 = true :=
+    Fixed.scan_join (a := 92) (b := 24) (c := 4) h24 r116
+  have h32 : block 92 32 = true :=
+    Fixed.scan_join (a := 92) (b := 28) (c := 4) h28 r120
   have h36 : block 92 36 = true :=
-    Fixed.scan_join (a := 92) (b := 31) (c := 5) h31 r123
+    Fixed.scan_join (a := 92) (b := 32) (c := 4) h32 r124
   exact h36
 
 end Erdos1045.SecantMatrix.Root64

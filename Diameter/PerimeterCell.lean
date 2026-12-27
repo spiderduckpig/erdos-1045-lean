@@ -1,6 +1,7 @@
 module
 
 public import Diameter.PerimeterPrimitive
+import Diameter.BuildGroup0331
 
 @[expose] public section
 

@@ -5,6 +5,7 @@ public import Mathlib.Analysis.LocallyConvex.Separation
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.FieldSimp
 public import Mathlib.Tactic.Ring
+import Diameter.BuildGroup0040
 
 @[expose] public section
 

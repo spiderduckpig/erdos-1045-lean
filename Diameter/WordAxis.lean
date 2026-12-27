@@ -1,6 +1,7 @@
 module
 
 public import Diameter.WordTarget
+import Diameter.BuildGroup0231
 
 /-!
 # The sign of a horizontal opposite chord

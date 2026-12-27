@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersCost
+import Diameter.BuildGroup0006
 
 @[expose] public section
 

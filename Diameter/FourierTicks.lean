@@ -4,6 +4,7 @@ public import Diameter.Interval
 public import Diameter.ConeDualDefs
 public import Mathlib.Tactic.FieldSimp
 public import Mathlib.Tactic.Ring
+import Diameter.BuildGroup0181
 
 /-!
 # Outward rounding for split coefficients

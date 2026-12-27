@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.BoxModel
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Cotangent
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Diameter.BuildGroup0256
 
 @[expose] public section
 

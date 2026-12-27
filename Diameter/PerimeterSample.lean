@@ -3,6 +3,7 @@ module
 public import Diameter.PerimeterGreen
 public import Diameter.IntervalPi
 public import Diameter.IntervalLog
+import Diameter.BuildGroup0302
 
 @[expose] public section
 

@@ -7,7 +7,6 @@ public import Diameter.SecantPrices16
 public import Diameter.SecantComparison
 public import Diameter.StationaryOrder16
 public import Diameter.StationaryBoxes
-import Diameter.SecantBoxes16
 
 @[expose] public section
 

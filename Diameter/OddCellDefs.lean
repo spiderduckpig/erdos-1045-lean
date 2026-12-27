@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.BoxGreen
 public import Diameter.BoxSpectral
+import Diameter.BuildGroup0261
 
 @[expose] public section
 

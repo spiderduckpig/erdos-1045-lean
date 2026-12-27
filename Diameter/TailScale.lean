@@ -7,6 +7,7 @@ public import Mathlib.Analysis.Real.Pi.Bounds
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.FieldSimp
+import Diameter.BuildGroup0064
 
 /-!
 # Uniform scale estimates for orders at least 10000

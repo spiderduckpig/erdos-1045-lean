@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalNodeData
+import Diameter.BuildGroup0351
 
 @[expose] public section
 

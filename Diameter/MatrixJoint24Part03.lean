@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixJoint24Part02
+import Diameter.BuildGroup0235
 
 @[expose] public section
 
@@ -12,13 +13,37 @@ set_option Elab.async false
 
 theorem enclosedThrough71 : test Frame24.values 12 centers 0 71 = true := by
   have h50 : test Frame24.values 12 centers 0 50 = true := enclosedThrough50
-  have r50 : test Frame24.values 12 centers 50 8 = true := by decide +kernel
+  have r50 : test Frame24.values 12 centers 50 8 = true := by
+    have u50 : test Frame24.values 12 centers 50 3 = true := by decide +kernel
+    have u53 : test Frame24.values 12 centers 53 3 = true := by decide +kernel
+    have u56 : test Frame24.values 12 centers 56 2 = true := by decide +kernel
+    have v6 : test Frame24.values 12 centers 50 6 = true :=
+      join (a := 50) (b := 3) (c := 3) u50 u53
+    have v8 : test Frame24.values 12 centers 50 8 = true :=
+      join (a := 50) (b := 6) (c := 2) v6 u56
+    exact v8
   have h58 : test Frame24.values 12 centers 0 58 = true :=
     join (a := 0) (b := 50) (c := 8) h50 r50
-  have r58 : test Frame24.values 12 centers 58 7 = true := by decide +kernel
+  have r58 : test Frame24.values 12 centers 58 7 = true := by
+    have u58 : test Frame24.values 12 centers 58 3 = true := by decide +kernel
+    have u61 : test Frame24.values 12 centers 61 2 = true := by decide +kernel
+    have u63 : test Frame24.values 12 centers 63 2 = true := by decide +kernel
+    have v5 : test Frame24.values 12 centers 58 5 = true :=
+      join (a := 58) (b := 3) (c := 2) u58 u61
+    have v7 : test Frame24.values 12 centers 58 7 = true :=
+      join (a := 58) (b := 5) (c := 2) v5 u63
+    exact v7
   have h65 : test Frame24.values 12 centers 0 65 = true :=
     join (a := 0) (b := 58) (c := 7) h58 r58
-  have r65 : test Frame24.values 12 centers 65 6 = true := by decide +kernel
+  have r65 : test Frame24.values 12 centers 65 6 = true := by
+    have u65 : test Frame24.values 12 centers 65 2 = true := by decide +kernel
+    have u67 : test Frame24.values 12 centers 67 2 = true := by decide +kernel
+    have u69 : test Frame24.values 12 centers 69 2 = true := by decide +kernel
+    have v4 : test Frame24.values 12 centers 65 4 = true :=
+      join (a := 65) (b := 2) (c := 2) u65 u67
+    have v6 : test Frame24.values 12 centers 65 6 = true :=
+      join (a := 65) (b := 4) (c := 2) v4 u69
+    exact v6
   have h71 : test Frame24.values 12 centers 0 71 = true :=
     join (a := 0) (b := 65) (c := 6) h65 r65
   exact h71

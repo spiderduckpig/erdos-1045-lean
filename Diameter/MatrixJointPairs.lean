@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixJointMix
 public import Diameter.SecantJointData
+import Diameter.BuildGroup0080
 
 @[expose] public section
 

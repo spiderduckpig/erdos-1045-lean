@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphWords
+import Diameter.BuildGroup0346
 
 /-!
 # Canonical block lists for the four small even orders

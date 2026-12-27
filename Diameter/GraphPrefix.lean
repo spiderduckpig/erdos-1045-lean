@@ -2,6 +2,7 @@ module
 
 public import Diameter.SaturationBlocks
 public import Mathlib.Algebra.BigOperators.Fin
+import Diameter.BuildGroup0140
 
 /-!
 # Reading block boundaries from the list of lengths

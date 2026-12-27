@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallBound
+import Diameter.BuildGroup0197
 
 @[expose] public section
 

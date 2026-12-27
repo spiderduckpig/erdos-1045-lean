@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixDirectSector
+import Diameter.BuildGroup0054
 
 /-!
 # The weighted Laplacian on measurements supported at a single slot

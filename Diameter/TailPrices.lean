@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.TailConcentration
+import Diameter.BuildGroup0305
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.AlgebraGeometry
 public import Mathlib.Data.Fintype.Perm
+import Diameter.BuildGroup0383
 
 /-!
 # Counting canonical boundary labelings

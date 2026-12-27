@@ -3,6 +3,7 @@ module
 public import Diameter.FourierBend
 public import Diameter.FourierSpinList
 public import Diameter.TailLine
+import Diameter.BuildGroup0366
 
 /-!
 # The angular curvature and chord norms on the localized chart

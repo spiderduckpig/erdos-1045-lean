@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalArc
 public import Diameter.IntervalLayers
+import Diameter.BuildGroup0230
 
 /-!
 # Chord length caps at even orders from 16 to 126

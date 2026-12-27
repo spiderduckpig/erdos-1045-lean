@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallFour
 public import Diameter.WordGauge
+import Diameter.BuildGroup0413
 
 /-!
 # Equality in the four-point diameter bound

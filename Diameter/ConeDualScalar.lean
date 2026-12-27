@@ -3,6 +3,7 @@ module
 public import Diameter.ConeDualVerified
 public import Diameter.ConeRadius
 public import Diameter.OddBridgePrice
+import Diameter.BuildGroup0361
 
 @[expose] public section
 

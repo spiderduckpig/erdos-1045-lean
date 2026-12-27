@@ -5,6 +5,7 @@ public import Diameter.StationaryDelta
 public import Diameter.StationaryDirections
 public import Diameter.StationaryCenter122
 public import Diameter.StationaryGrid122
+import Diameter.BuildGroup0032
 
 @[expose] public section
 

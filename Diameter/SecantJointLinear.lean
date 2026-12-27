@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.SecantJointDefs
+import Diameter.BuildGroup0396
 
 /-!
 # First variation about the regular vertices

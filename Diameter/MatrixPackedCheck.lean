@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixPacked
+import Diameter.BuildGroup0007
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordSecant
 public import Diameter.FiltersBest
+import Diameter.BuildGroup0391
 
 /-!
 # The candidate lists and exact score gap at all finite orders

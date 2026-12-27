@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallFrame
+import Diameter.BuildGroup0386
 
 /-!
 # Bounding a linear functional that vanishes on the closure tangent space

@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConvexSmallCheck
 public import Diameter.FourierSine
+import Diameter.BuildGroup0190
 
 @[expose] public section
 

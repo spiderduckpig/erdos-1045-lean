@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierProjection
+import Diameter.BuildGroup0151
 
 /-!
 # Fourier multipliers of the linearized radial force

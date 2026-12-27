@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.TailVariance
 public import Diameter.FourierEdge
+import Diameter.BuildGroup0100
 
 /-!
 # The angular pairing on the cyclic grid

@@ -3,6 +3,7 @@ module
 public import Diameter.WordGridRegion
 public import Diameter.WordLocalized
 public import Diameter.SecantAllRegions
+import Diameter.BuildGroup0409
 
 /-!
 # Geometric hypotheses for the finite grid

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.EvenContactSmooth
 public import Diameter.TailParity
+import Diameter.BuildGroup0353
 
 @[expose] public section
 

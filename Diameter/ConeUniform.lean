@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConeBridge
 public import Diameter.PerimeterUniform
+import Diameter.BuildGroup0279
 
 @[expose] public section
 

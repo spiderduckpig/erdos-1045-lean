@@ -3,6 +3,7 @@ module
 public import Diameter.StationaryFast
 public import Diameter.StationaryAuto
 public import Diameter.StationaryGrid36
+import Diameter.BuildGroup0160
 
 @[expose] public section
 
@@ -16,83 +17,227 @@ def center : Input 36 := fun i =>
 def directions : Directions 36 := fun i b =>
   SecantMatrix.signedDigit 170 0x7ff865562b9382997cb891f19146359a4df89037c0200ac804e93c7940e93cae8c7badd1b4d2d4a713a087ff105d25388850270a0d021cb977f991f64af06e9a00a49946421baa0b5be75c6fb5ed5079704a4040787fea1ace5f5e378d452d31e9da9017e0000000000020097b1ec148b01bd5d3695518339e7fc68708baf597fe3da1a078595f9ea6c75ac45b139939548b4aa94a00862e9ef069b4714ec9a435fb0626e2a82c811f787fde745843e592e3ac4d96f2813e764755f4dfb822200709797e1e9a818564e294ee93b19b1aadd2d55ae7fda1384fadd3f90a8b25aab9f318600e5e3dd1429e005794c6828721caeb4b385895bfa08000000000007fd6d9ae6f79157d290628e41284abe1a3ed6fefe22003be8b6b1ddebf63d7cbf78d1a2019b826d43e45a7fd4dfec5b0e1afc5b0d45ce1148b92cb4ad63b17e2001e6aa751b1f59a0d1db839bae72996c81dbf21007fd4359cbebc6f1a8a5a63d3b5202fc0000000000020000000000000000000000000000000000000000007fd4dfec5b0e1afc5b0d45ce1148b92cb4ad63b17e1ffe19558ae4e0a65f2e247c64518d66937e240df007fd6d9ae6f79157d290628e41284abe1a3ed6fefe21ffc417494e221409c28340872e5dfe647d92bc1ba67fda1384fadd3f90a8b25aab9f318600e5e3dd1429dffa86b397d78de3514b4c7a76a405f8000000000007fde745843e592e3ac4d96f2813e764755f4dfb8221ff8f68681e1657e7a9b1d6b116c4e64e5522d2aa527fe3da1a078595f9ea6c75ac45b139939548b4aa949ff79d1610f964b8eb1365bca04f9d91d57d37ee0887fea1ace5f5e378d452d31e9da9017e000000000001ff684e13eb74fe42a2c96aae7cc61803978f7450a77ff105d25388850270a0d021cb977f991f64af06e99ff5b66b9bde455f4a418a3904a12af868fb5bfbf887ff865562b9382997cb891f19146359a4df89037c01ff537fb16c386bf16c3517384522e4b2d2b58ec5f88000000000000000000000000000000000000000001ff50d672faf1bc6a29698f4ed480bf00000000000080079aa9d46c7d6683476e0e6eb9ca65b2076fc8401ff537fb16c386bf16c3517384522e4b2d2b58ec5f8800efa2dac777afd8f5f2fde34688066e09b50f9169ff5b66b9bde455f4a418a3904a12af868fb5bfbf888015e531a0a1c872bad2ce16256fe82000000000001ff684e13eb74fe42a2c96aae7cc61803978f7450a7801c25e5f87a6a0615938a53ba4ec66c6ab74b556b9ff79d1610f964b8eb1365bca04f9d91d57d37ee08880218ba7bc1a6d1c53b2690d7ec189b8aa0b2047de1ff8f68681e1657e7a9b1d6b116c4e64e5522d2aa528025ec7b0522c06f574da55460ce79ff1a1c22ebd65ffa86b397d78de3514b4c7a76a405f800000000000802926519086ea82d6f9d71bed7b541e5c1290101e1ffc417494e221409c28340872e5dfe647d92bc1ba6802b2013a4f1e503a4f2ba31eeb746d34b529c4e821ffe19558ae4e0a65f2e247c64518d66937e240df00802bca63414390e575a59c2c4adfd04000000000002000000000000000000000000000000000000000000802b2013a4f1e503a4f2ba31eeb746d34b529c4e822001e6aa751b1f59a0d1db839bae72996c81dbf2100802926519086ea82d6f9d71bed7b541e5c1290101e2003be8b6b1ddebf63d7cbf78d1a2019b826d43e45a8025ec7b0522c06f574da55460ce79ff1a1c22ebd66005794c6828721caeb4b385895bfa080000000000080218ba7bc1a6d1c53b2690d7ec189b8aa0b2047de200709797e1e9a818564e294ee93b19b1aadd2d55ae801c25e5f87a6a0615938a53ba4ec66c6ab74b556ba00862e9ef069b4714ec9a435fb0626e2a82c811f788015e531a0a1c872bad2ce16256fe820000000000020097b1ec148b01bd5d3695518339e7fc68708baf59800efa2dac777afd8f5f2fde34688066e09b50f916a00a49946421baa0b5be75c6fb5ed5079704a40407880079aa9d46c7d6683476e0e6eb9ca65b2076fc840200ac804e93c7940e93cae8c7badd1b4d2d4a713a08800000000000000000000000000000000000000000200af298d050e4395d69670b12b7f41000000000000 (2*i.val + if b then 1 else 0)
 
-def edges : Edges 36 := fun i => match i.val with
-  | 0 => (0,18)
-  | 1 => (1,19)
-  | 2 => (2,20)
-  | 3 => (3,21)
-  | 4 => (4,22)
-  | 5 => (5,23)
-  | 6 => (6,24)
-  | 7 => (7,25)
-  | 8 => (8,26)
-  | 9 => (9,27)
-  | 10 => (10,28)
-  | 11 => (11,29)
-  | 12 => (12,30)
-  | 13 => (13,31)
-  | 14 => (14,32)
-  | 15 => (15,33)
-  | 16 => (16,34)
-  | 17 => (17,35)
-  | 18 => (1,18)
-  | 19 => (2,19)
-  | 20 => (3,20)
-  | 21 => (4,21)
-  | 22 => (5,22)
-  | 23 => (6,23)
-  | 24 => (6,25)
-  | 25 => (7,26)
-  | 26 => (8,27)
-  | 27 => (9,28)
-  | 28 => (10,29)
-  | 29 => (11,30)
-  | 30 => (13,30)
-  | 31 => (14,31)
-  | 32 => (15,32)
-  | 33 => (16,33)
-  | 34 => (17,34)
-  | 35 => (18,35)
-  | _ => (0,0)
+def edges : Edges 36 := fun i =>
+  if i.val < 18 then
+    if i.val < 9 then
+      if i.val < 4 then
+        if i.val < 2 then
+          if i.val < 1 then
+            (0,18)
+          else
+            (1,19)
+        else
+          if i.val < 3 then
+            (2,20)
+          else
+            (3,21)
+      else
+        if i.val < 6 then
+          if i.val < 5 then
+            (4,22)
+          else
+            (5,23)
+        else
+          if i.val < 7 then
+            (6,24)
+          else
+            if i.val < 8 then
+              (7,25)
+            else
+              (8,26)
+    else
+      if i.val < 13 then
+        if i.val < 11 then
+          if i.val < 10 then
+            (9,27)
+          else
+            (10,28)
+        else
+          if i.val < 12 then
+            (11,29)
+          else
+            (12,30)
+      else
+        if i.val < 15 then
+          if i.val < 14 then
+            (13,31)
+          else
+            (14,32)
+        else
+          if i.val < 16 then
+            (15,33)
+          else
+            if i.val < 17 then
+              (16,34)
+            else
+              (17,35)
+  else
+    if i.val < 27 then
+      if i.val < 22 then
+        if i.val < 20 then
+          if i.val < 19 then
+            (1,18)
+          else
+            (2,19)
+        else
+          if i.val < 21 then
+            (3,20)
+          else
+            (4,21)
+      else
+        if i.val < 24 then
+          if i.val < 23 then
+            (5,22)
+          else
+            (6,23)
+        else
+          if i.val < 25 then
+            (6,25)
+          else
+            if i.val < 26 then
+              (7,26)
+            else
+              (8,27)
+    else
+      if i.val < 32 then
+        if i.val < 29 then
+          if i.val < 28 then
+            (9,28)
+          else
+            (10,29)
+        else
+          if i.val < 30 then
+            (11,30)
+          else
+            if i.val < 31 then
+              (13,30)
+            else
+              (14,31)
+      else
+        if i.val < 34 then
+          if i.val < 33 then
+            (15,32)
+          else
+            (16,33)
+        else
+          if i.val < 35 then
+            (17,34)
+          else
+            if i.val < 36 then
+              (18,35)
+            else
+              (0,0)
 
-def localRows : Rows 36 := fun i => match i.val with
-  | 0 => [0]
-  | 1 => [1, 18]
-  | 2 => [2, 19]
-  | 3 => [3, 20]
-  | 4 => [4, 21]
-  | 5 => [5, 22]
-  | 6 => [6, 23, 24]
-  | 7 => [7, 25]
-  | 8 => [8, 26]
-  | 9 => [9, 27]
-  | 10 => [10, 28]
-  | 11 => [11, 29]
-  | 12 => [12]
-  | 13 => [13, 30]
-  | 14 => [14, 31]
-  | 15 => [15, 32]
-  | 16 => [16, 33]
-  | 17 => [17, 34]
-  | 18 => [0, 18, 35]
-  | 19 => [1, 19]
-  | 20 => [2, 20]
-  | 21 => [3, 21]
-  | 22 => [4, 22]
-  | 23 => [5, 23]
-  | 24 => [6]
-  | 25 => [7, 24]
-  | 26 => [8, 25]
-  | 27 => [9, 26]
-  | 28 => [10, 27]
-  | 29 => [11, 28]
-  | 30 => [12, 29, 30]
-  | 31 => [13, 31]
-  | 32 => [14, 32]
-  | 33 => [15, 33]
-  | 34 => [16, 34]
-  | 35 => [17, 35]
-  | _ => []
+def localRows : Rows 36 := fun i =>
+  if i.val < 18 then
+    if i.val < 9 then
+      if i.val < 4 then
+        if i.val < 2 then
+          if i.val < 1 then
+            [0]
+          else
+            [1, 18]
+        else
+          if i.val < 3 then
+            [2, 19]
+          else
+            [3, 20]
+      else
+        if i.val < 6 then
+          if i.val < 5 then
+            [4, 21]
+          else
+            [5, 22]
+        else
+          if i.val < 7 then
+            [6, 23, 24]
+          else
+            if i.val < 8 then
+              [7, 25]
+            else
+              [8, 26]
+    else
+      if i.val < 13 then
+        if i.val < 11 then
+          if i.val < 10 then
+            [9, 27]
+          else
+            [10, 28]
+        else
+          if i.val < 12 then
+            [11, 29]
+          else
+            [12]
+      else
+        if i.val < 15 then
+          if i.val < 14 then
+            [13, 30]
+          else
+            [14, 31]
+        else
+          if i.val < 16 then
+            [15, 32]
+          else
+            if i.val < 17 then
+              [16, 33]
+            else
+              [17, 34]
+  else
+    if i.val < 27 then
+      if i.val < 22 then
+        if i.val < 20 then
+          if i.val < 19 then
+            [0, 18, 35]
+          else
+            [1, 19]
+        else
+          if i.val < 21 then
+            [2, 20]
+          else
+            [3, 21]
+      else
+        if i.val < 24 then
+          if i.val < 23 then
+            [4, 22]
+          else
+            [5, 23]
+        else
+          if i.val < 25 then
+            [6]
+          else
+            if i.val < 26 then
+              [7, 24]
+            else
+              [8, 25]
+    else
+      if i.val < 32 then
+        if i.val < 29 then
+          if i.val < 28 then
+            [9, 26]
+          else
+            [10, 27]
+        else
+          if i.val < 30 then
+            [11, 28]
+          else
+            if i.val < 31 then
+              [12, 29, 30]
+            else
+              [13, 31]
+      else
+        if i.val < 34 then
+          if i.val < 33 then
+            [14, 32]
+          else
+            [15, 33]
+        else
+          if i.val < 35 then
+            [16, 34]
+          else
+            if i.val < 36 then
+              [17, 35]
+            else
+              []
 
 set_option maxHeartbeats 3000000 in
 theorem rows_checked : checkRows edges localRows = true := by decide +kernel

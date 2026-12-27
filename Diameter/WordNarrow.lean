@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordFiltered
 public import Diameter.FiltersCanonical
+import Diameter.BuildGroup0408
 
 /-!
 # Balanced words after the finite spectral comparisons

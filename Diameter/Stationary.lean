@@ -8,6 +8,7 @@ public import Mathlib.Analysis.Normed.Group.Constructions
 public import Mathlib.Tactic.Abel
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Ring
+import Diameter.BuildGroup0001
 
 /-! # Verification of isolated roots in a closed coordinate cube -/
 

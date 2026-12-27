@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildGroup0250
 
 /-!
 # Rational secant coefficients at order 44

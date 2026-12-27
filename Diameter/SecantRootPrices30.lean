@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantFamily30
 public import Diameter.SecantComparison
 public import Diameter.StationaryAngles30
+import Diameter.BuildGroup0407
 
 /-!
 # Stationary price tests for order 30

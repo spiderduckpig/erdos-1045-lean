@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.TailLine
 public import Diameter.FrozenAngle
+import Diameter.BuildGroup0376
 
 @[expose] public section
 

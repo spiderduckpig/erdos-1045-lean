@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphNearby
 public import Diameter.StationaryBoundary8
+import Diameter.BuildGroup0417
 
 /-!
 # Closed perturbations at the order-8 stationary root

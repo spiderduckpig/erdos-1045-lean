@@ -2,6 +2,7 @@ module
 
 public import Diameter.FiltersFast
 public import Diameter.FiltersTablesD
+import Diameter.BuildGroup0074
 
 @[expose] public section
 

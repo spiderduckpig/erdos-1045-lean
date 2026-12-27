@@ -11,6 +11,7 @@ public import Diameter.FiltersDecisionF
 public import Diameter.FiltersDecisionG
 public import Diameter.FiltersDecisionH
 public import Diameter.FiltersDecisionI
+import Diameter.BuildGroup0105
 
 @[expose] public section
 

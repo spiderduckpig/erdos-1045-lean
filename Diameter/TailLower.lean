@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.BoxMonotone
 public import Diameter.TailScale
+import Diameter.BuildGroup0111
 
 @[expose] public section
 

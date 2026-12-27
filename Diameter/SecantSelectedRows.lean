@@ -42,6 +42,7 @@ public import Diameter.StationarySelected120
 public import Diameter.StationarySelected122
 public import Diameter.StationarySelected124
 public import Diameter.StationarySelected126
+import Diameter.BuildGroup0443
 
 /-!
 # Stationary roots at every proposed center

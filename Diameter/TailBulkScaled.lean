@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.TailBulk
+import Diameter.BuildGroup0010
 
 @[expose] public section
 

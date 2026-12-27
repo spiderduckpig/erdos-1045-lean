@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixAssembly
 public import Diameter.MatrixIndex
 public import Diameter.SecantSector
+import Diameter.BuildGroup0007
 
 @[expose] public section
 

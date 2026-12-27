@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionConeJ
+import Diameter.BuildGroup0248
 
 /-!
 # Lower bounds on the mixed multiplier

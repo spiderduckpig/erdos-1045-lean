@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenLarge
 public import Diameter.FrozenRigidity
+import Diameter.BuildGroup0386
 
 @[expose] public section
 

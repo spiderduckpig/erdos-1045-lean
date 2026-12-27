@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConeCap
 public import Diameter.ConeUpper
+import Diameter.BuildGroup0238
 
 @[expose] public section
 

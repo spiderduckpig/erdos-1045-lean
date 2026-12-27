@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordGlobal
 public import Diameter.WordSpacing
+import Diameter.BuildGroup0318
 
 /-!
 # Geometric consequences of selecting the balanced orbit

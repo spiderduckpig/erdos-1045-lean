@@ -2,6 +2,7 @@ module
 
 public import Diameter.ProjectionPSDCheck
 public import Diameter.ConeDualPrices
+import Diameter.BuildGroup0238
 
 /-!
 # Error bounds for the integer cone matrix test

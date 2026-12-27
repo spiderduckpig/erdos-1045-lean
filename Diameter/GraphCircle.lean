@@ -6,6 +6,7 @@ public import Diameter.SaturationHinges
 public import Diameter.SaturationMotions
 public import Diameter.SaturationWeights
 public import Mathlib.Tactic.LinearCombination
+import Diameter.BuildGroup0062
 
 /-! # Contact degrees and equilibrium on a circle -/
 

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenSlot
 public import Diameter.FrozenStep
+import Diameter.BuildGroup0271
 
 @[expose] public section
 

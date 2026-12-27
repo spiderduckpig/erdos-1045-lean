@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixComparison
 public import Diameter.MatrixInterval
 public import Diameter.IntervalComplex
+import Diameter.BuildGroup0009
 
 @[expose] public section
 

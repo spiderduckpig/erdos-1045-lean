@@ -3,6 +3,7 @@ module
 public import Diameter.AlgebraGreenShape
 public import Diameter.BoxTransfer
 public import Diameter.Word
+import Diameter.BuildGroup0353
 
 /-!
 # Corrections on the near and far arcs
