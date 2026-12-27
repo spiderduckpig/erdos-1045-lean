@@ -6,6 +6,7 @@ public import Diameter.MatrixFrame22
 public import Diameter.SecantPrices22
 public import Diameter.StationaryOrder22
 import Diameter.MatrixJoint22
+import Diameter.BuildAfterIntervalProofJ
 
 @[expose] public section
 

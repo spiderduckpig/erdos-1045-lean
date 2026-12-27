@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.BoxSampleV
 public import Diameter.BoxFourier
+import Diameter.BuildAfterRegularEffective
 
 @[expose] public section
 

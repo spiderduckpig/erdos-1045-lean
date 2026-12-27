@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixOrder16
 public import Diameter.MatrixComparison
 public import Diameter.FiltersSmall
+import Diameter.BuildAfterWordCone
 
 @[expose] public section
 

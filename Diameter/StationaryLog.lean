@@ -4,6 +4,7 @@ public import Diameter.IntervalComplex
 public import Diameter.IntervalFinite
 public import Diameter.IntervalInverse
 public import Diameter.Secant
+import Diameter.BuildAfterSecantTicks14
 
 /-! # Normalized log product from rectangles for the complex coordinates -/
 

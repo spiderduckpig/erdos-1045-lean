@@ -3,6 +3,7 @@ module
 public import Diameter.StationaryValue
 public import Diameter.StationaryOrder116
 public import Diameter.IntervalWitness
+import Diameter.BuildAfterStationaryAngles116
 
 @[expose] public section
 

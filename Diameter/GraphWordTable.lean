@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphWords
+import Diameter.BuildAfterBoxSamplesI
 
 /-!
 # Canonical block lists for the four small even orders

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionCholeskySlim
+import Diameter.BuildAfterStationarySamples34Part01
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.TailBulkScaled
 import Diameter.StationarySamples70
+import Diameter.BuildAfterSecantFamily118Part01
 
 @[expose] public section
 

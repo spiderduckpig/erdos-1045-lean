@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantPriceTable
 public import Diameter.SecantReference
 public import Diameter.MatrixRegular
+import Diameter.BuildAfterFiltersWord
 
 /-!
 # Interval evaluation of the closed auxiliary polygon

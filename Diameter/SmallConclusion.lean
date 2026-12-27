@@ -4,6 +4,7 @@ public import Diameter.GraphCanonical
 public import Diameter.GraphWordTable
 public import Diameter.GraphSeed
 public import Diameter.SmallLower
+import Diameter.BuildAfterMatrixLoser26Proof
 
 @[expose] public section
 

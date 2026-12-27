@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallRow
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildAfterMatrixPackedCheck
 
 @[expose] public section
 

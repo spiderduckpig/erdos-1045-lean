@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples58Part01
+import Diameter.BuildAfterMatrixFrame110
 
 @[expose] public section
 

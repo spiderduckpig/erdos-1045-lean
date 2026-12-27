@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixGrid
+import Diameter.BuildAfterStationarySamples14
 
 @[expose] public section
 

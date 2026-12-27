@@ -3,6 +3,7 @@ module
 public import Diameter.FrozenFrame
 public import Diameter.SecantCaps
 public import Mathlib.Analysis.Real.Pi.Bounds
+import Diameter.BuildAfterEvenPairs
 
 @[expose] public section
 

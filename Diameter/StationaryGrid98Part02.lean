@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryGrid98Part01
+import Diameter.BuildAfterMatrixLoser20Input
 
 @[expose] public section
 

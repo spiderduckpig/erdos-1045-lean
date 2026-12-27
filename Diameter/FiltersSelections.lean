@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersRange
+import Diameter.BuildAfterBoxSamplesMedium
 
 @[expose] public section
 

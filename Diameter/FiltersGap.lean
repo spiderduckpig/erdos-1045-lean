@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersComplete
+import Diameter.BuildAfterStationarySelected100
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ConeField
+import Diameter.BuildAfterEvenTrialScore
 
 @[expose] public section
 

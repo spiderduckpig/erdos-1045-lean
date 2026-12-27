@@ -3,6 +3,7 @@ module
 public import Diameter.SmallScore
 public import Diameter.GraphPrefix
 public import Diameter.SaturationSinePath
+import Diameter.BuildAfterSaturationSineSkip
 
 @[expose] public section
 

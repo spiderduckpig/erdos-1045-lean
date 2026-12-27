@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.RegularNegative22
 public import Diameter.WordGridRegion
 public import Diameter.WordJointConclusion
+import Diameter.BuildAfterSecantClose106
 
 @[expose] public section
 

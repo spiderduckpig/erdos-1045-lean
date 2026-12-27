@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryTight
 public import Diameter.IntervalGrid
+import Diameter.BuildAfterBoxCriterion
 
 /-! # Two-sided integer bounds for the value at a stationary root -/
 

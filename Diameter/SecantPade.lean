@@ -5,6 +5,7 @@ public import Diameter.ConeDualDefs
 public import Mathlib.Tactic.Ring
 public import Mathlib.Tactic.FieldSimp
 public import Mathlib.Tactic.Linarith
+import Diameter.BuildAfterFourierRadius
 
 /-!
 # A rational minorant for the entropy of a radius

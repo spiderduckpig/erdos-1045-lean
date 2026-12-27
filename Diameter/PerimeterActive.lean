@@ -2,6 +2,7 @@ module
 
 public import Diameter.PerimeterCell
 public import Diameter.AlgebraActive
+import Diameter.BuildAfterEvenGreen
 
 @[expose] public section
 

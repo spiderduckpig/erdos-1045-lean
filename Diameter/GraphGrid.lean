@@ -3,6 +3,7 @@ module
 public import Diameter.GraphSpecial
 public import Diameter.ProjectionForce
 public import Diameter.FourierCov
+import Diameter.BuildAfterFourierBend
 
 /-!
 # Radial force on a polygon measured from the regular one

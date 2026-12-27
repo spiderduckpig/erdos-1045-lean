@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantAngles
 public import Mathlib.Tactic.LinearCombination
+import Diameter.BuildAfterStationarySineCheck
 
 /-!
 # Crossing-angle constraint

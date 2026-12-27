@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantBoxes20Part01
+import Diameter.BuildAfterStationarySamples94
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixFrameData
+import Diameter.BuildAfterMatrixFrame36
 
 @[expose] public section
 

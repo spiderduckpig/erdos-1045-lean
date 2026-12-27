@@ -3,6 +3,7 @@ module
 public import Diameter.SaturationEquilibrium
 public import Diameter.GraphTree
 public import Diameter.Convex
+import Diameter.BuildAfterSaturationSecond
 
 @[expose] public section
 

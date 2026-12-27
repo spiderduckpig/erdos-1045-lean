@@ -7,6 +7,7 @@ public import Diameter.ConeSubsetBest
 public import Diameter.SecantJoint
 public import Diameter.MatrixJoint22
 public import Diameter.StationaryValue22
+import Diameter.BuildAfterSecantRange44
 
 /-!
 # The maximum and all optimizers at order 22

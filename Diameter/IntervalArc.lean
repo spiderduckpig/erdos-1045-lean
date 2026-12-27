@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalRotations
 public import Diameter.ConeField
+import Diameter.BuildAfterStationaryGrid58Part01
 
 @[expose] public section
 

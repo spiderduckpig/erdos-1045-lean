@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryKKT
+import Diameter.BuildAfterSaturationSineDecode
 
 /-! # Two-point remainders for the reciprocal chord and the diameter constraint -/
 

@@ -4,6 +4,7 @@ public import Diameter.MatrixReuseTable
 public import Diameter.MatrixFrame30
 public import Diameter.SecantPrices30
 import Diameter.MatrixRoot30
+import Diameter.BuildAfterMatrixRoot122Part1
 
 @[expose] public section
 

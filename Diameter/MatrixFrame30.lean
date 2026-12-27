@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixFrameData
+import Diameter.BuildAfterMatrixJointGram30
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixRoot90Input
+import Diameter.BuildAfterProjectionPSDRowsH
 
 @[expose] public section
 

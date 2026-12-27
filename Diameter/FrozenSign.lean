@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenStart
 public import Diameter.FrozenTable
+import Diameter.BuildAfterFrozenAngularProof
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.RegularMediumGrid
 public import Diameter.ConeMedium
+import Diameter.BuildAfterMatrixRoot118Mid
 
 /-!
 # From the stationary comparison to the optimizer at orders 34 through 46

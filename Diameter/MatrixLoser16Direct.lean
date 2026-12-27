@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixLoser16Fast
 public import Diameter.MatrixDirect
+import Diameter.BuildAfterSecantExclusion16
 
 @[expose] public section
 

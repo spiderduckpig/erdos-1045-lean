@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionCholeskySlim
+import Diameter.BuildAfterSecantFamily22
 
 @[expose] public section
 

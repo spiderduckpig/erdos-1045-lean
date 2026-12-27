@@ -6,6 +6,7 @@ public import Diameter.MatrixRoot84Gram
 public import Diameter.SecantFamily84
 public import Diameter.StationaryCenter84
 import Diameter.MatrixRoot82
+import Diameter.BuildAfterSecantClose50
 
 @[expose] public section
 

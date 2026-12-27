@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ConvexDirectionMoments
+import Diameter.BuildAfterMatrixRoot50
 
 @[expose] public section
 

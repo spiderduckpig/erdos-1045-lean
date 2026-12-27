@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixRoot50Input
+import Diameter.BuildAfterMatrixRoot112Gram
 
 @[expose] public section
 

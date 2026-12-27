@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationarySparse
 public import Diameter.StationaryGrid28
+import Diameter.BuildAfterMatrixRoot86Gram
 
 @[expose] public section
 

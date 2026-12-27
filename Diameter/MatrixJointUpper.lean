@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixJointLayout
 public import Diameter.SecantJointData
+import Diameter.BuildAfterMatrixRoot64
 
 @[expose] public section
 

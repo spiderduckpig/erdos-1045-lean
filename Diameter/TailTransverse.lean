@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.TailCross
 public import Diameter.FrozenRMS
+import Diameter.BuildAfterRegularSample
 
 @[expose] public section
 

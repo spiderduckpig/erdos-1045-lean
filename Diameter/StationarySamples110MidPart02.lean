@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples110MidPart01
+import Diameter.BuildAfterFourierReplay92
 
 @[expose] public section
 

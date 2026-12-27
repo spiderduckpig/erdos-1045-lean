@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallCert10R16Group2
+import Diameter.BuildAfterMatrixRoot62Gram
 
 @[expose] public section
 

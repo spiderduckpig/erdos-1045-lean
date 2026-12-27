@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixCheck
+import Diameter.BuildAfterSecantTicks82
 
 @[expose] public section
 

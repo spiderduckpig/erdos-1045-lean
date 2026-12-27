@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryOrder46
 public import Diameter.StationaryAngles
+import Diameter.BuildAfterMatrixLoser14Input
 
 @[expose] public section
 

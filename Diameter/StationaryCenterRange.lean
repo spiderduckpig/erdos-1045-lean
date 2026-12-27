@@ -41,6 +41,7 @@ public import Diameter.StationaryCenter120
 public import Diameter.StationaryCenter122
 public import Diameter.StationaryCenter124
 public import Diameter.StationaryCenter126
+import Diameter.BuildAfterGraphCanonical
 
 /-! # The grid proposals used by the larger finite orders -/
 

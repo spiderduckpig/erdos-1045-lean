@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordAngles
 public import Diameter.WordSecant
+import Diameter.BuildAfterMatrixJointGram22
 
 /-!
 # From layer estimates to the secant comparison region

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ConeCapCell
+import Diameter.BuildAfterFrozenZero
 
 @[expose] public section
 

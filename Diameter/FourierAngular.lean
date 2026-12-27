@@ -4,6 +4,7 @@ public import Diameter.FourierTangent
 public import Diameter.FourierBounds
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Diameter.BuildAfterTailLog
 
 /-!
 # Angular displacements and chord energies

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalPrice16
 public import Diameter.IntervalComparison
+import Diameter.BuildAfterWordFiltered
 
 @[expose] public section
 

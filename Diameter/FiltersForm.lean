@@ -3,6 +3,7 @@ module
 public import Diameter.Frozen
 public import Mathlib.Tactic.GCongr
 public import Mathlib.Data.Rat.Cast.Lemmas
+import Diameter.BuildAfterFourierJointCheck
 
 @[expose] public section
 

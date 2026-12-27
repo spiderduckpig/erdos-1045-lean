@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.BoxSampleP
 public import Diameter.FiltersSamples
 public import Diameter.FiltersProofMedium
+import Diameter.BuildAfterIntervalMiddle16
 
 @[expose] public section
 

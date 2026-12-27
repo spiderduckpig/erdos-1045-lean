@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixPacked
 public import Diameter.MatrixIndex
 public import Diameter.MatrixGrid
+import Diameter.BuildAfterMatrixDigits
 
 /-!
 # Columnwise reconstruction of an integer Cholesky factor

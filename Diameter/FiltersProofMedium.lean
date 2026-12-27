@@ -2,6 +2,7 @@ module
 
 public import Diameter.FiltersPrices
 public import Diameter.FiltersMedium
+import Diameter.BuildAfterMatrixRoot64Input
 
 @[expose] public section
 

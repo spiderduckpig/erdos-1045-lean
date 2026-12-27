@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantCaps
 public import Mathlib.Tactic.LinearCombination
+import Diameter.BuildAfterMatrixReuseCheck
 
 /-!
 # Squared tests for the secant prices

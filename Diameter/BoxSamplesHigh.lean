@@ -11,6 +11,7 @@ public import Diameter.BoxSamplesF
 public import Diameter.BoxSamplesG
 public import Diameter.BoxSamplesH
 public import Diameter.BoxSamplesI
+import Diameter.BuildAfterIntervalCircles
 
 @[expose] public section
 

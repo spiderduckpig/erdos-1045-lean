@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenHarmonic
 public import Diameter.TailFree
+import Diameter.BuildAfterFourierMultiplier
 
 @[expose] public section
 

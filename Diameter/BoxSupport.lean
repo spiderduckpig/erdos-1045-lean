@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.BoxPolar
 public import Diameter.BoxWord
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Diameter.BuildAfterGraphNearby
 
 @[expose] public section
 

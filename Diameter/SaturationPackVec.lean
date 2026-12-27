@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SaturationPackForm
+import Diameter.BuildAfterGraphSlice
 
 @[expose] public section
 

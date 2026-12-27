@@ -5,6 +5,7 @@ public import Diameter.SecantClose24
 public import Diameter.BoxGridJoint
 public import Diameter.MatrixJoint24
 public import Diameter.StationaryValue24
+import Diameter.BuildAfterRegularClose20
 
 /-!
 # The maximum and all optimizers at order 24

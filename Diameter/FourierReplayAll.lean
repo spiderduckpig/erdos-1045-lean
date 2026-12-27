@@ -12,6 +12,7 @@ public import Diameter.FourierReplay110
 public import Diameter.FourierReplay118
 public import Diameter.FourierReplay126
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildAfterMatrixLoser24
 
 @[expose] public section
 

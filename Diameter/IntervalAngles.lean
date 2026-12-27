@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalTurn
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildAfterFiltersMedium
 
 @[expose] public section
 

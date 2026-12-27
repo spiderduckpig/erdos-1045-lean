@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryGrid
+import Diameter.BuildAfterGraphMatrixLower
 
 /-! # Certified sampling of the Jacobian columns from values on an integer grid -/
 

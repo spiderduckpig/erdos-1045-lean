@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.TailMean
+import Diameter.BuildAfterConeCapSmall
 
 /-!
 # Angular mass estimates for the absolute potential

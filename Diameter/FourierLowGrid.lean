@@ -1,6 +1,7 @@
 module
 
 public import Diameter.RegularGrid
+import Diameter.BuildAfterFourierJointSine
 
 /-!
 # Chord data at orders twelve and fourteen

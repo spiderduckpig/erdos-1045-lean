@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ConeDualPrices
+import Diameter.BuildAfterFiltersGeo
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.GraphPrefix
 public import Diameter.SmallScore
 public import Diameter.StationarySine
+import Diameter.BuildAfterConeLower
 
 /-!
 # Recovering an optimizer from its block word and angles

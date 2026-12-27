@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphMatrixLower
 import Diameter.SmallCert10R0
+import Diameter.BuildAfterMatrixOrder20
 
 @[expose] public section
 

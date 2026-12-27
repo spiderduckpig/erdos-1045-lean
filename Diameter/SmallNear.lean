@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySineCheck
+import Diameter.BuildAfterMatrixBalancedFast
 
 @[expose] public section
 

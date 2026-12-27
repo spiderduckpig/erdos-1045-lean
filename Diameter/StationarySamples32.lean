@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples32Part01
+import Diameter.BuildAfterSecantLosing12
 
 @[expose] public section
 

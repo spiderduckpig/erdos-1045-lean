@@ -5,6 +5,7 @@ public import Diameter.GraphMatching
 public import Diameter.SaturationEquilibrium
 public import Mathlib.Order.Interval.Finset.Fin
 public import Mathlib.Tactic.Linarith
+import Diameter.BuildAfterFrozenCone
 
 /-!
 # The signed cut identity for contact multipliers

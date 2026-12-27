@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallNear
 public import Diameter.StationarySine10
+import Diameter.BuildAfterStationaryGrid30
 
 @[expose] public section
 

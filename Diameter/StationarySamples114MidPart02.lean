@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples114MidPart01
+import Diameter.BuildAfterMatrixJoint24
 
 @[expose] public section
 

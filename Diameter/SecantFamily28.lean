@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantTicks28
+import Diameter.BuildAfterMatrixOrder26
 
 /-!
 # Integer comparisons for order 28

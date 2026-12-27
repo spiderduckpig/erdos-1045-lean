@@ -6,6 +6,7 @@ public import Diameter.FrozenLogBound
 public import Diameter.EvenContactAnti
 public import Diameter.TailCurveFinal
 public import Diameter.RegularLineCore
+import Diameter.BuildAfterGraphCornerNorm
 
 @[expose] public section
 

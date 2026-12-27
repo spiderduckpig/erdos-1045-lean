@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixCertificate
 public import Diameter.Interval
 public import Mathlib.Data.Rat.Floor
+import Diameter.BuildAfterMatrixComparison
 
 @[expose] public section
 

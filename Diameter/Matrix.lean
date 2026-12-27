@@ -6,6 +6,7 @@ public import Mathlib.Algebra.BigOperators.Ring.Finset
 public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Ring
+import Diameter.BuildAfterSecant
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixFrameData
+import Diameter.BuildAfterStationaryGrid64Part01
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConvexLowData
 public import Diameter.ProjectionLowOrderBound
+import Diameter.BuildAfterStationaryAngles60
 
 /-!
 # Harmonic checks for the two short chains

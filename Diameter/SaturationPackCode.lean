@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SaturationPackScalar
+import Diameter.BuildAfterStationaryChunks
 
 @[expose] public section
 

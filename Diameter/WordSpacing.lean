@@ -1,6 +1,7 @@
 module
 
 public import Diameter.WordPeriods
+import Diameter.BuildAfterWordDescriptions
 
 /-!
 # Recovering the contact word from its leaves

@@ -6,6 +6,7 @@ public import Diameter.StationaryLog
 public import Diameter.IntervalTrials
 public import Diameter.MatrixLoser24Data
 import Diameter.MatrixLoser24Group2
+import Diameter.BuildAfterFourierReplay18
 
 /-!
 # Absolute comparison target for the order-24 exclusion tests

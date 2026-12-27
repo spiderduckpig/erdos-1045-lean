@@ -2,6 +2,7 @@ module
 
 public import Diameter.Convex
 public import Diameter.SaturationEquilibrium
+import Diameter.BuildAfterConeAngleTest
 
 /-! # The positive pairs of a boundary equilibrium cannot all share a site -/
 

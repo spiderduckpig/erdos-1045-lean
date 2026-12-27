@@ -7,6 +7,7 @@ public import Mathlib.Data.Fintype.BigOperators
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Positivity
 public import Mathlib.Tactic.Ring
+import Diameter.BuildAfterMatrixRoot58
 
 @[expose] public section
 

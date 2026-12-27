@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot66Part0
 public import Diameter.MatrixRoot66Part1
+import Diameter.BuildAfterConvexChartPath
 
 @[expose] public section
 

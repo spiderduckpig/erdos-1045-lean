@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenTransfer
 public import Diameter.BoxConsequences
+import Diameter.BuildAfterConvexSmall
 
 @[expose] public section
 

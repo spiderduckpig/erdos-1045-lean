@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierReplay
+import Diameter.BuildAfterStationaryGrid104MidPart01
 
 @[expose] public section
 

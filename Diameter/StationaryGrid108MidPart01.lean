@@ -2,6 +2,7 @@ module
 
 public import Diameter.TailBulkSlice
 import Diameter.StationarySamples106
+import Diameter.BuildAfterMatrixJoint22
 
 @[expose] public section
 

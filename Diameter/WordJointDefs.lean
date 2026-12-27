@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildAfterWordFilter
 
 /-!
 # Integer evaluation of a negacyclic quadratic form

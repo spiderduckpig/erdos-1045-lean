@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenState
 public import Diameter.ConeControl
+import Diameter.BuildAfterConeMatchLarge
 
 @[expose] public section
 

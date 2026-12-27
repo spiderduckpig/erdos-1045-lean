@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionCholeskySlim
+import Diameter.BuildAfterMatrixRoot36Gram
 
 @[expose] public section
 

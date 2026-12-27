@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryCertificate
+import Diameter.BuildAfterSaturationSlice
 
 /-! # A sharper enclosure from the center residual -/
 

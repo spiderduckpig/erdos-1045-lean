@@ -2,6 +2,7 @@ module
 
 public import Diameter.TailBulkScaled
 import Diameter.StationarySamples62
+import Diameter.BuildAfterStationaryOrder32
 
 @[expose] public section
 

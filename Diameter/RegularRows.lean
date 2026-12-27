@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.SmallRow
+import Diameter.BuildAfterSecantDispatchBase
 
 /-!
 # Exact constant terms for the reference configuration

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersRates
+import Diameter.BuildAfterMatrixRoot64Part1
 
 @[expose] public section
 

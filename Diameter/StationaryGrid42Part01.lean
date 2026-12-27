@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryPacked
 import Diameter.StationarySamples40
+import Diameter.BuildAfterMatrixFrame62
 
 @[expose] public section
 

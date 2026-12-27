@@ -4,6 +4,7 @@ public import Diameter.Convex
 public import Diameter.Word
 public import Mathlib.Algebra.BigOperators.Intervals
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Diameter.BuildAfterConePolygon
 
 @[expose] public section
 

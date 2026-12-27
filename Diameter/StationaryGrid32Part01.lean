@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryPacked
 import Diameter.StationarySamples30
+import Diameter.BuildAfterSecantFamily52
 
 @[expose] public section
 

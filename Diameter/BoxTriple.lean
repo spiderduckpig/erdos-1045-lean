@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.BoxCycle
+import Diameter.BuildAfterBoxPrices
 
 @[expose] public section
 

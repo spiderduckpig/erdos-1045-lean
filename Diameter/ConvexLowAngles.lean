@@ -1,6 +1,7 @@
 module
 
 public import Diameter.IntervalFast
+import Diameter.BuildAfterFourierLowCheck
 
 /-!
 # Support angles for the two short circles

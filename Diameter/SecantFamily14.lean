@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantLosing14
+import Diameter.BuildAfterGraphPositive
 
 /-!
 # Integer comparisons for order 14

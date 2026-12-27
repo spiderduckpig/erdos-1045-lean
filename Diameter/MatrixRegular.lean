@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixParameters
 public import Diameter.SecantRegular
+import Diameter.BuildAfterMatrixFastPoly
 
 @[expose] public section
 

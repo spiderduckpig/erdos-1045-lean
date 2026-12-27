@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalPi
 public import Mathlib.Basic.Complex.BigOperators
+import Diameter.BuildAfterConeCut
 
 @[expose] public section
 

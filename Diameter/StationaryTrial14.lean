@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.StationaryAngles14
+import Diameter.BuildAfterSecantWinner12
 
 /-! # A feasible strict trial at order 14 -/
 

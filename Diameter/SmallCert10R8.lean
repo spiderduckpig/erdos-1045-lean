@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallCert10R8Group2
+import Diameter.BuildAfterStationaryAngles38
 
 @[expose] public section
 

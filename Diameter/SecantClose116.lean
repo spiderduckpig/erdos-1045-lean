@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantRootPrices116
 public import Diameter.MatrixRoot116
 public import Diameter.WordGridRegion
+import Diameter.BuildAfterSecantClose26
 
 /-!
 # The stationary comparison in the grid region at order 116

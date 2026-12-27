@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantPrices98
 public import Diameter.SecantTicks
+import Diameter.BuildAfterSecantTicks96
 
 /-!
 # Integer enclosures for the secant checks at order 98

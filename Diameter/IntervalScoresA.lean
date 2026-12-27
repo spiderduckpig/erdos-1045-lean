@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalScore
 public import Diameter.FiltersTablesA
+import Diameter.BuildAfterWordJointRefined
 
 @[expose] public section
 

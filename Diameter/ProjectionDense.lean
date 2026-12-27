@@ -2,6 +2,7 @@ module
 
 public import Diameter.ProjectionCached
 public import Diameter.ProjectionFrameBounds
+import Diameter.BuildAfterMatrixRoot34Gram
 
 @[expose] public section
 

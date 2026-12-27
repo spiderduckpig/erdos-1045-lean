@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordJointRefined
 public import Diameter.WordGridRegion
+import Diameter.BuildAfterFourierLow
 
 /-!
 # Combining a common quadratic comparison with individual exclusions

@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallEightFirst
 public import Diameter.SmallExtra
+import Diameter.BuildAfterStationaryGrid8
 
 @[expose] public section
 

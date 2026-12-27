@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.TailSplit
+import Diameter.BuildAfterTailAngularFilter
 
 @[expose] public section
 

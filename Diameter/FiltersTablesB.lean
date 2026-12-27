@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersPrices
+import Diameter.BuildAfterStationaryCenter126
 
 @[expose] public section
 

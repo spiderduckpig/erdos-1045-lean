@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantGap24Part01
+import Diameter.BuildAfterMatrixRoot112Part1
 
 @[expose] public section
 

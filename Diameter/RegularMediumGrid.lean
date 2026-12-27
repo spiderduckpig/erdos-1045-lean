@@ -18,6 +18,7 @@ public import Diameter.IntervalProofB
 public import Diameter.FiltersProofMedium
 public import Diameter.FiltersTablesA
 public import Diameter.IntervalCircles
+import Diameter.BuildAfterStationaryGrid122
 
 /-!
 # Localization at the seven even orders from 34 to 46

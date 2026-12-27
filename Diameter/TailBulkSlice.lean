@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.TailBulkScaled
+import Diameter.BuildAfterMatrixJointLayout
 
 @[expose] public section
 

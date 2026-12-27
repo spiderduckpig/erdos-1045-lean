@@ -5,6 +5,7 @@ public import Diameter.IntervalLog
 public import Diameter.IntervalPi
 public import Diameter.ConeEntropy
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
+import Diameter.BuildAfterSaturationHessian
 
 @[expose] public section
 

@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.ConeAngleTest
 public import Diameter.IntervalComplex
 public import Diameter.IntervalFinite
+import Diameter.BuildAfterFourierTicks
 
 @[expose] public section
 

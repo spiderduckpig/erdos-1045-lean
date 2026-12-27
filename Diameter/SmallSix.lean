@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallSixBands
 public import Diameter.SmallSixFull
+import Diameter.BuildAfterConvexLowChain
 
 @[expose] public section
 

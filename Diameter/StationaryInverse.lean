@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryPacked
+import Diameter.BuildAfterWordLowData
 
 /-! # A fixed-point proposal for a stationary preconditioner -/
 

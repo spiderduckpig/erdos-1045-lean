@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConeBudget
 public import Diameter.OddBridgeEven
+import Diameter.BuildAfterFourierQuadratic
 
 @[expose] public section
 

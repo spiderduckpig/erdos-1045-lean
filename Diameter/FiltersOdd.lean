@@ -1,6 +1,7 @@
 module
 
 public import Diameter.TailCenter
+import Diameter.BuildAfterFiltersForm
 
 @[expose] public section
 

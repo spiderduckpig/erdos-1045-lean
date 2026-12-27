@@ -5,6 +5,7 @@ public import Diameter.SecantPriceTable
 public import Diameter.SecantLift
 public import Diameter.StationaryBoxes
 public import Diameter.IntervalLayers
+import Diameter.BuildAfterStationaryGrid26
 
 /-!
 # A common scalar certificate for the regular layers and a finite family of references

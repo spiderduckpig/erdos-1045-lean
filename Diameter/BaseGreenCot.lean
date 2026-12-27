@@ -6,6 +6,7 @@ public import Mathlib.Analysis.SpecialFunctions.Integrals.LogTrigonometric
 public import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Sinc
 public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Diameter.BuildAfterProjectionCross
 
 /-!
 # The removable endpoint in the normalization sum

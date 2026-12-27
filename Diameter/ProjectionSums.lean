@@ -4,6 +4,7 @@ public import Diameter.ProjectionEntropy
 public import Mathlib.Algebra.BigOperators.Intervals
 public import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.Data.ZMod.Basic
+import Diameter.BuildAfterConeUniform
 
 /-!
 # Symmetric sums of multipliers on the cyclic grid

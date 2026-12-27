@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalRotations
 public import Diameter.WordLowData
+import Diameter.BuildAfterStationaryValue42
 
 /-! # Edge and rotation bounds at orders twelve and fourteen
 

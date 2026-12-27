@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationarySparse
 public import Diameter.StationaryGrid30
+import Diameter.BuildAfterSmallCert10R0
 
 @[expose] public section
 

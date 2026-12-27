@@ -4,6 +4,7 @@ public import Diameter.GraphConstantsTests
 public import Diameter.BoxFourier
 public import Diameter.PerimeterFlow
 public import Mathlib.Analysis.Real.Pi.Bounds
+import Diameter.BuildAfterWordDirect
 
 /-!
 # From fixed-point bounds on the half grid to full-grid box inequalities

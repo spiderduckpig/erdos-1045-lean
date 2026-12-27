@@ -4,6 +4,7 @@ public import Diameter.Base
 public import Diameter.Secant
 public import Diameter.SmallClosure
 public import Diameter.Matrix
+import Diameter.BuildAfterStationarySine
 
 @[expose] public section
 

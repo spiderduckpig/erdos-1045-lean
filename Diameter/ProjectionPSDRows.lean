@@ -10,6 +10,7 @@ public import Diameter.ProjectionPSDRowsG
 public import Diameter.ProjectionPSDRowsH
 public import Diameter.ProjectionPSDRowsI
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildAfterMatrixRoot112Mid
 
 @[expose] public section
 

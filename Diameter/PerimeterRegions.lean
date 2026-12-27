@@ -1,6 +1,7 @@
 module
 
 public import Diameter.PerimeterPrimitive
+import Diameter.BuildAfterIntervalProofA
 
 /-!
 # Upper bounds for the three absolute integrals away from the origin

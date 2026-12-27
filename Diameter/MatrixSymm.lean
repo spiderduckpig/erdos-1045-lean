@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixSector
+import Diameter.BuildAfterMatrixFixedSector
 
 @[expose] public section
 

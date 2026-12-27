@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallCert10R27Group1
+import Diameter.BuildAfterFiltersNumbers
 
 @[expose] public section
 

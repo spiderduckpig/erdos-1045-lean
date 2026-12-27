@@ -3,6 +3,7 @@ module
 public import Diameter.FiltersCut
 public import Diameter.FiltersCover
 public import Diameter.FiltersRows
+import Diameter.BuildAfterStationaryGrid124
 
 @[expose] public section
 

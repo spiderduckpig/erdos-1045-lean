@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantClose40
 public import Diameter.RegularMedium
 public import Diameter.StationaryValue40
+import Diameter.BuildAfterSecantRange38
 
 /-!
 # Classification from the balanced orbit at order 40

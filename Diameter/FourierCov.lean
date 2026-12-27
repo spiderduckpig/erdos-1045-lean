@@ -3,6 +3,7 @@ module
 public import Diameter.FourierLayer
 public import Diameter.ConeLayers
 public import Diameter.OddBridgeEnergy
+import Diameter.BuildAfterProjectionConeG
 
 /-!
 # Covariance of the cyclic edge field

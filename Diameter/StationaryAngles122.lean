@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryAngles122Part01
+import Diameter.BuildAfterStationaryValue122
 
 @[expose] public section
 

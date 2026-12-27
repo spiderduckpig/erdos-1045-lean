@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantTicks98
 import Diameter.SecantFamily96
+import Diameter.BuildAfterMatrixRoot58Part1
 
 /-!
 # Integer comparisons for order 98

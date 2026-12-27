@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalScore
 public import Diameter.FiltersTablesF
+import Diameter.BuildAfterIntervalPotentialProofI
 
 @[expose] public section
 

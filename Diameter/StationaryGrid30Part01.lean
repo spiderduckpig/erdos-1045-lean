@@ -3,6 +3,7 @@ module
 public import Diameter.StationaryGrid
 public import Diameter.MatrixPackedCheck
 import Diameter.StationarySamples28
+import Diameter.BuildAfterMatrixRoot42Gram
 
 @[expose] public section
 

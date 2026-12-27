@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.RegularGridTests
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildAfterSecantFamily76
 
 @[expose] public section
 

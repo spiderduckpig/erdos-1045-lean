@@ -5,6 +5,7 @@ public import Mathlib.Data.Finset.Card
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Positivity
 public import Mathlib.Tactic.Ring
+import Diameter.BuildAfterBoxPower
 
 /-!
 # Localization for the even diameter problem

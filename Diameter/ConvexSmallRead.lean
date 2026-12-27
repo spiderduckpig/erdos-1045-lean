@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ConvexSmallTable
+import Diameter.BuildAfterOddCellIntegral
 
 @[expose] public section
 

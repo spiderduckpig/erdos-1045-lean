@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot60Part0
 public import Diameter.MatrixRoot60Part1
+import Diameter.BuildAfterBaseGreenGrid
 
 @[expose] public section
 

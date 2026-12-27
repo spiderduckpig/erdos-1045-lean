@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryDet
 public import Diameter.StationarySine8
+import Diameter.BuildAfterStationaryDet10
 
 @[expose] public section
 

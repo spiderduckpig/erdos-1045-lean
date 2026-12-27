@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildAfterBoxSpectral
 
 /-!
 # Rational secant coefficients at order 12

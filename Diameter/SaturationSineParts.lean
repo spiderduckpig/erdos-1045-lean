@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SaturationSineChords
+import Diameter.BuildAfterRegularGridData
 
 @[expose] public section
 

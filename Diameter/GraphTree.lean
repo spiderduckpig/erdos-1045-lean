@@ -2,6 +2,7 @@ module
 
 public import Diameter.Graph
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+import Diameter.BuildAfterGraphAcross
 
 /-! # Cuts and discrete primitives on the contact forest -/
 

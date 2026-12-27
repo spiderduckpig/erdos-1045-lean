@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordBranch
 public import Diameter.ConvexChartPath
+import Diameter.BuildAfterSaturationSine
 
 /-!
 # Endpoint maximality on the implicitly solved chart

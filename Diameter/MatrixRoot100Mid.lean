@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot100Part0
 public import Diameter.MatrixRoot100Part1
+import Diameter.BuildAfterRegularNegative20
 
 @[expose] public section
 

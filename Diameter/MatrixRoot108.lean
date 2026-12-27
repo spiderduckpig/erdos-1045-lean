@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot108Part2
 public import Diameter.MatrixRoot108Part3
+import Diameter.BuildAfterStationarySelected112
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixCheck
 public import Mathlib.Tactic.NormNum
+import Diameter.BuildAfterMatrixSector
 
 @[expose] public section
 

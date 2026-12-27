@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryLinear
 public import Diameter.StationaryJacobian
+import Diameter.BuildAfterStationaryWide
 
 /-! # Symmetry of the stationary Jacobian -/
 

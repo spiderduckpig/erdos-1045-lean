@@ -1,6 +1,7 @@
 module
 
 public import Diameter.WordRegion
+import Diameter.BuildAfterFrozenLogBound
 
 /-!
 # The angle, radius and rotation bounds of the finite grid

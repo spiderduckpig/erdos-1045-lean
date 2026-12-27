@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.TailMass
+import Diameter.BuildAfterFrozenDeviation
 
 /-!
 # Three uniform angular slopes on actual cosine-kernel fields

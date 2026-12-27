@@ -9,6 +9,7 @@ public import Diameter.IntervalFourth
 public import Diameter.IntervalScoresA
 public import Diameter.IntervalScoresMedium
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildAfterWordJointConclusion
 
 /-!
 # Score, potential and moment tests for orders 34 through 46

@@ -3,6 +3,7 @@ module
 public import Diameter.StationarySamples114
 public import Diameter.StationaryDirections
 public import Diameter.WordEdges
+import Diameter.BuildAfterMatrixLoser24Input
 
 /-! # The certified balanced stationary root at order 114 -/
 

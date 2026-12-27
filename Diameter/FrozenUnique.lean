@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenLarge
 public import Diameter.FrozenRigidity
+import Diameter.BuildAfterSecantDispatch
 
 @[expose] public section
 

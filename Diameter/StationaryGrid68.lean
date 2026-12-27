@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryGrid68Part01
+import Diameter.BuildAfterSmallCert10R31
 
 @[expose] public section
 

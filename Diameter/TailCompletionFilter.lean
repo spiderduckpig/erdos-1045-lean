@@ -5,6 +5,7 @@ public import Diameter.TailFilter
 public import Diameter.FiltersPeak
 public import Diameter.FiltersPriced
 public import Diameter.FiltersRates
+import Diameter.BuildAfterBoxAngle
 
 @[expose] public section
 

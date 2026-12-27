@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.BoxSpectral
 public import Diameter.Word
 public import Diameter.FourierSpectrum
+import Diameter.BuildAfterFiltersFast
 
 @[expose] public section
 

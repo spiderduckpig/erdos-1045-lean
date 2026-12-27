@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryGrid
 import Diameter.StationarySamples14
+import Diameter.BuildAfterStationaryCenter52
 
 @[expose] public section
 

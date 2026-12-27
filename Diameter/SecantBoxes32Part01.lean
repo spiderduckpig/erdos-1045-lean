@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantFamily32
 public import Diameter.SecantFamilyReference
 import Diameter.SecantGap30
+import Diameter.BuildAfterStationarySamples126Part02
 
 /-!
 # Exact geometric and scalar inputs for the order-32 exclusions

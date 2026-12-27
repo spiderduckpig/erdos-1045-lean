@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryGrid
 public import Diameter.MatrixPackedCheck
+import Diameter.BuildAfterSmallEightFirst
 
 @[expose] public section
 

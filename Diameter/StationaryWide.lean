@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryAuto
 public import Diameter.StationaryFast
+import Diameter.BuildAfterSecantTicks44
 
 /-! # Center checks allowing larger contact multipliers -/
 

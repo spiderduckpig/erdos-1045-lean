@@ -4,6 +4,7 @@ public import Diameter.ConeCapSmall
 public import Diameter.ConeCapRough
 public import Diameter.ConeCapFine
 public import Diameter.ConeTwelve
+import Diameter.BuildAfterSmallSixFull
 
 @[expose] public section
 

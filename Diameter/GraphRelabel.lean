@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphCycle
 public import Diameter.GraphConvex
+import Diameter.BuildAfterWordPeriods
 
 /-!
 # Diameter graphs under arbitrary labeling

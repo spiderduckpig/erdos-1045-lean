@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FiltersPrices
 public import Diameter.IntervalTrials
+import Diameter.BuildAfterFiltersImprovement
 
 @[expose] public section
 

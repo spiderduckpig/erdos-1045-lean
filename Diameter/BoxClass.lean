@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.BoxTransfer
+import Diameter.BuildAfterEvenTrialLog
 
 @[expose] public section
 

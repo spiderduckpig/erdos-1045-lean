@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalPotentialGrid
+import Diameter.BuildAfterIntervalPotentialValue
 
 @[expose] public section
 

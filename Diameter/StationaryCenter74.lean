@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryBoxes
 public import Diameter.WordEdges
+import Diameter.BuildAfterStationaryCenter72
 
 /-! # Cartesian grid data at order 74 -/
 

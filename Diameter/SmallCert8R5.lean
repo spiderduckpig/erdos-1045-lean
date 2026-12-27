@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallBound
 import Diameter.SmallCert8R4
+import Diameter.BuildAfterMatrixOrder16
 
 @[expose] public section
 

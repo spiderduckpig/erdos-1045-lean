@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierReplay
+import Diameter.BuildAfterProjectionPSDRowsB
 
 @[expose] public section
 

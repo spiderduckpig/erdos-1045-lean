@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersPrices
+import Diameter.BuildAfterFiltersTablesI
 
 @[expose] public section
 

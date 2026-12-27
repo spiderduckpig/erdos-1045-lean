@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SaturationSineChords
+import Diameter.BuildAfterSecantPrices24
 
 /-! # A closed reference in the sine coordinates -/
 

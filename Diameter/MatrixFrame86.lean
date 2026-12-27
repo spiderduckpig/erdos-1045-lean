@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixFrameData
+import Diameter.BuildAfterSmallCert10R23Group1
 
 @[expose] public section
 

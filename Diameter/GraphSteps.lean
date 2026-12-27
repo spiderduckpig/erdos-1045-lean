@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphAcross
 public import Diameter.GraphCore
+import Diameter.BuildAfterGraphSums
 
 /-! # The endpoint walk of a full set of contacts -/
 

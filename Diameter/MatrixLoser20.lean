@@ -12,6 +12,7 @@ public import Diameter.MatrixLoser20Group7
 public import Diameter.MatrixLoser20Group8
 public import Diameter.MatrixLoser20Group9
 public import Diameter.MatrixLoser20Group10
+import Diameter.BuildAfterStationarySelected102
 
 @[expose] public section
 

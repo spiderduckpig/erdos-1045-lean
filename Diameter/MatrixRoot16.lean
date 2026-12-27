@@ -5,6 +5,7 @@ public import Diameter.MatrixRoot16Rows08
 public import Diameter.MatrixRoot16Rows16
 public import Diameter.MatrixRoot16Rows22
 public import Diameter.MatrixRoot16Rows27
+import Diameter.BuildAfterWordFinal12
 
 @[expose] public section
 

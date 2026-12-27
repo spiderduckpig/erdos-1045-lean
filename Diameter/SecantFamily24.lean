@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantTicks24
+import Diameter.BuildAfterStationaryCenter108
 
 /-!
 # Integer comparisons for order 24

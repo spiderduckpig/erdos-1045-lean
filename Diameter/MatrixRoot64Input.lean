@@ -6,6 +6,7 @@ public import Diameter.MatrixRoot64Gram
 public import Diameter.SecantFamily64
 public import Diameter.StationaryCenter64
 import Diameter.MatrixRoot62
+import Diameter.BuildAfterIntervalRotations
 
 @[expose] public section
 

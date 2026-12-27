@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierFilterFrame
+import Diameter.BuildAfterBoxSupportStarred
 
 /-!
 # The sector estimate summed about a prescribed reference

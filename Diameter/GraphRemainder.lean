@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallClosure
+import Diameter.BuildAfterRegularLine
 
 /-!
 # Second-order remainder of a closed list of unit directions

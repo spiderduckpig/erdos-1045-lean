@@ -9,6 +9,7 @@ public import Mathlib.Tactic.LinearCombination
 public import Mathlib.Tactic.NormNum
 public import Mathlib.Tactic.Positivity
 public import Mathlib.Tactic.Ring
+import Diameter.BuildAfterIntervalPotentialDigits
 
 @[expose] public section
 

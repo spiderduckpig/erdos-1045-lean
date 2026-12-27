@@ -5,6 +5,7 @@ public import Diameter.Base
 public import Diameter.Regular
 public import Diameter.OddLayers
 public import Diameter.BoxFourier
+import Diameter.BuildAfterEvenCut
 
 /-!
 # The ordered logarithmic objective in cyclic coordinates

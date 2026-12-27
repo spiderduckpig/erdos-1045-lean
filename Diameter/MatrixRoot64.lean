@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot64Part0
 public import Diameter.MatrixRoot64Part1
+import Diameter.BuildAfterMatrixJointPairs
 
 @[expose] public section
 

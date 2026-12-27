@@ -5,6 +5,7 @@ public import Diameter.RegularComparison20
 public import Diameter.RegularLocal
 public import Diameter.ConeSubsetBest
 public import Diameter.StationaryValue20
+import Diameter.BuildAfterSecantFinal26
 
 /-!
 # The maximum and all optimizers at order 20

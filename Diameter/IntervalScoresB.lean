@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalScore
 public import Diameter.FiltersTablesB
+import Diameter.BuildAfterSecantClose34
 
 @[expose] public section
 

@@ -4,6 +4,7 @@ public import Diameter.StationarySine
 public import Diameter.StationaryBoxes
 public import Diameter.IntervalInverse
 public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+import Diameter.BuildAfterMatrixAssembly
 
 /-! # Verification of a stationary reference in sine coordinates -/
 

@@ -3,6 +3,7 @@ module
 public import Diameter.StationarySelected
 public import Diameter.StationaryAngles36
 public import Diameter.StationaryValue36
+import Diameter.BuildAfterMatrixLoser14
 
 @[expose] public section
 

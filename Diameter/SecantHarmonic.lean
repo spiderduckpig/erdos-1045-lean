@@ -5,6 +5,7 @@ public import Diameter.SecantSector
 public import Diameter.Fourier
 public import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+import Diameter.BuildAfterStationarySine10
 
 /-!
 # Point evaluation for the half-period chord energy

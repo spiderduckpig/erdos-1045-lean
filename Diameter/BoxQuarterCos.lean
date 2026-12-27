@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.BoxQuarter
+import Diameter.BuildAfterFrozenAccelRMS
 
 @[expose] public section
 

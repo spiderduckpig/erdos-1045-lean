@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.FrozenZero
 public import Diameter.TailOmega
 public import Diameter.EvenContactDefs
+import Diameter.BuildAfterBaseMidpoint
 
 @[expose] public section
 

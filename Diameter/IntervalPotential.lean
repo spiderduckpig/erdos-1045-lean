@@ -11,6 +11,7 @@ public import Diameter.IntervalPotentialProofF
 public import Diameter.IntervalPotentialProofG
 public import Diameter.IntervalPotentialProofH
 public import Diameter.IntervalPotentialProofI
+import Diameter.BuildAfterMatrixLoser28
 
 @[expose] public section
 

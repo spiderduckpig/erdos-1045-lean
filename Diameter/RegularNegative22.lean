@@ -5,6 +5,7 @@ public import Diameter.MatrixLoser22
 public import Diameter.MatrixRoot22
 public import Diameter.SecantGap22
 public import Diameter.SecantRootPrices22
+import Diameter.BuildAfterMatrixRoot106
 
 /-!
 # Exact quadratic comparison tests at order 22

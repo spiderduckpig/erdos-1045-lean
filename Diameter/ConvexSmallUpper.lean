@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConvexSmallBounds
 public import Diameter.ConvexSmallTrig
+import Diameter.BuildAfterTailGreen
 
 @[expose] public section
 

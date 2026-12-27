@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionPSDError
+import Diameter.BuildAfterIntervalFast
 
 /-!
 # Certification of a real two-dimensional quadratic form from rounded entries

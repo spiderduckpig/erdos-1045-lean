@@ -3,6 +3,7 @@ module
 public import Diameter.StationarySamples88
 public import Diameter.StationaryDirections
 public import Diameter.WordEdges
+import Diameter.BuildAfterSecantClose86
 
 /-! # The certified balanced stationary root at order 88 -/
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixRoot72Input
+import Diameter.BuildAfterStationaryGrid66
 
 @[expose] public section
 

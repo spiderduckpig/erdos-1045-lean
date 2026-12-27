@@ -1,6 +1,7 @@
 module
 
 public import Diameter.WordContacts
+import Diameter.BuildAfterSmallEightFirstBound
 
 /-!
 # Exactness of the indexed list of contacts

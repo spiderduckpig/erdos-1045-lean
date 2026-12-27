@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantBoxes22Part01
+import Diameter.BuildAfterFourierReplay82
 
 @[expose] public section
 

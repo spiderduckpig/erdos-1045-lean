@@ -3,6 +3,7 @@ module
 public import Diameter.StationarySelected
 public import Diameter.StationaryAngles34
 public import Diameter.StationaryValue34
+import Diameter.BuildAfterConvexLowLog
 
 @[expose] public section
 

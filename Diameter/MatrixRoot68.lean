@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot68Part0
 public import Diameter.MatrixRoot68Part1
+import Diameter.BuildAfterTailCurveFinal
 
 @[expose] public section
 

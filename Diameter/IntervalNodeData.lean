@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalNodes
+import Diameter.BuildAfterIntervalPrice16
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordEdges
 public import Diameter.GraphRelabel
+import Diameter.BuildAfterConvexLowStep
 
 /-!
 # Recovering all contacts from the prescribed equations

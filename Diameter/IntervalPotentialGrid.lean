@@ -6,6 +6,7 @@ public import Diameter.FiltersPrices
 public import Diameter.FiltersSamples
 public import Diameter.MatrixPackedCheck
 public import Mathlib.Data.Nat.Dist
+import Diameter.BuildAfterFourierExtract
 
 @[expose] public section
 

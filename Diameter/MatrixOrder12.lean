@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionCholeskyProof
+import Diameter.BuildAfterSmallCert10R11
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot122Part2
 public import Diameter.MatrixRoot122Part3
+import Diameter.BuildAfterMatrixLoser30Proof
 
 @[expose] public section
 

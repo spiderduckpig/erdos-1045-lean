@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixDirect
 public import Diameter.StationaryBoxes
+import Diameter.BuildAfterSecantTicks78
 
 @[expose] public section
 

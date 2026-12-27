@@ -1,6 +1,7 @@
 module
 
 public import Diameter.BaseGreenCot
+import Diameter.BuildAfterFiltersRange
 
 /-!
 # One-sided variation of the Green integrand

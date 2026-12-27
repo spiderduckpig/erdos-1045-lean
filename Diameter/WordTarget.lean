@@ -5,6 +5,7 @@ public import Diameter.WordEdges
 public import Diameter.ConvexOptimal
 public import Diameter.GraphConvex
 public import Diameter.GraphWord
+import Diameter.BuildAfterGraphOptimal
 
 /-!
 # Reduction of the even-order geometric statement to the canonical comparison

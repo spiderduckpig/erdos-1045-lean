@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantJointDefs
 public import Diameter.WordJointDefs
 public import Diameter.WordRegion
+import Diameter.BuildAfterWordRadial
 
 /-!
 # Fixed point data for the common quadratic comparison

@@ -3,6 +3,7 @@ module
 public import Diameter.StationaryFast
 public import Diameter.StationaryAuto
 public import Diameter.StationaryGrid36
+import Diameter.BuildAfterMatrixRoot100Gram
 
 @[expose] public section
 

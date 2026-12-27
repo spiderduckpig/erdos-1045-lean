@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.EvenContact
 public import Diameter.EvenFixedSmooth
 public import Diameter.TailDelta
+import Diameter.BuildAfterBoxSupportPair
 
 @[expose] public section
 

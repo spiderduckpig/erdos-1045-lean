@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryGrid42Part01
+import Diameter.BuildAfterSmallCert10R16Group2
 
 @[expose] public section
 

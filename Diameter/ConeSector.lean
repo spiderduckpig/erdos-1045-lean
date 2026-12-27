@@ -4,6 +4,7 @@ public import Diameter.ConeEntropy
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 public import Mathlib.Analysis.Real.Pi.Bounds
 public import Mathlib.Tactic.LinearCombination
+import Diameter.BuildAfterSmallFourBound
 
 @[expose] public section
 

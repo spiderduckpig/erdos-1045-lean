@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersInput
+import Diameter.BuildAfterFourierHeight
 
 @[expose] public section
 

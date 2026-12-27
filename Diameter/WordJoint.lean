@@ -3,6 +3,7 @@ module
 public import Diameter.WordJointPop
 public import Diameter.FiltersWord
 public import Diameter.SecantFrame
+import Diameter.BuildAfterPerimeterActive
 
 /-!
 # Negacyclic autocorrelation of a half-word

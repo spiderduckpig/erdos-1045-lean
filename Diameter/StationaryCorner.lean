@@ -4,6 +4,7 @@ public import Diameter.StationarySine
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
 public import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 public import Mathlib.Analysis.InnerProductSpace.Calculus
+import Diameter.BuildAfterFourierBand
 
 /-! # Inverting a two-angle chord on the open upper semicircle -/
 

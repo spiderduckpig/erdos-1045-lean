@@ -13,6 +13,7 @@ public import Diameter.IntervalProofH
 public import Diameter.IntervalProofI
 public import Diameter.IntervalProofJ
 public import Diameter.IntervalProofZ
+import Diameter.BuildAfterWordLocalized
 
 @[expose] public section
 

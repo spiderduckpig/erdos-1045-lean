@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixJoint32Part06
+import Diameter.BuildAfterSecantClose124
 
 @[expose] public section
 

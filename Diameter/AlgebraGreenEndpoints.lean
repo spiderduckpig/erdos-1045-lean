@@ -3,6 +3,7 @@ module
 public import Diameter.BoxGreen
 public import Diameter.IntervalInverse
 public import Mathlib.Analysis.Real.Pi.Bounds
+import Diameter.BuildAfterFiltersRows
 
 /-!
 # Endpoint values for the continuous Green function

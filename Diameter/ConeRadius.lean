@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ConeLayers
+import Diameter.BuildAfterFrozenEdges
 
 @[expose] public section
 

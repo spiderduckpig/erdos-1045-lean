@@ -1,6 +1,7 @@
 module
 
 public import Diameter.WordTarget
+import Diameter.BuildAfterFrozenRigidity
 
 /-!
 # The sign of a horizontal opposite chord

@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalAggregate
+import Diameter.BuildAfterIntervalMirror
 
 @[expose] public section
 

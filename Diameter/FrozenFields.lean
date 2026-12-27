@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.FrozenError
 public import Diameter.FrozenEstimate
 public import Diameter.FrozenRMS
+import Diameter.BuildAfterConeUpper
 
 @[expose] public section
 

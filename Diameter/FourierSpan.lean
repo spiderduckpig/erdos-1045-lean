@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierProjection
+import Diameter.BuildAfterConeSecond
 
 /-!
 # Point evaluation on the real chord offset spaces

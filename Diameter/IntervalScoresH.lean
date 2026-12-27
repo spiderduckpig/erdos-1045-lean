@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalScore
 public import Diameter.FiltersTablesH
+import Diameter.BuildAfterStationaryGrid120MidPart01
 
 @[expose] public section
 

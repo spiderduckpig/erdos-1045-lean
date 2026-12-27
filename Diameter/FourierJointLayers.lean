@@ -3,6 +3,7 @@ module
 public import Diameter.FourierJointSine
 public import Diameter.SecantJointData
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildAfterStationarySamples78Part01
 
 /-!
 # Common comparison coefficients for the 81 layers at orders 22 to 32

@@ -2,6 +2,7 @@ module
 
 public import Diameter.FiltersTree
 public import Diameter.FiltersTablesB
+import Diameter.BuildAfterStationaryGrid66Part01
 
 @[expose] public section
 

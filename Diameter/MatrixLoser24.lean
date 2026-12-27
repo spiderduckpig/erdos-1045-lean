@@ -4,6 +4,7 @@ public import Diameter.MatrixLoser24Proof
 public import Diameter.MatrixLoser24Group0
 public import Diameter.MatrixLoser24Group1
 public import Diameter.MatrixLoser24Group2
+import Diameter.BuildAfterMatrixRoot110
 
 @[expose] public section
 

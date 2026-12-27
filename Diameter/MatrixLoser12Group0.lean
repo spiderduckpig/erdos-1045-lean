@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixLoser12Input
+import Diameter.BuildAfterStationarySamples78
 
 @[expose] public section
 

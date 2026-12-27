@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryGrid82Part01
+import Diameter.BuildAfterFourierLowCaps
 
 @[expose] public section
 

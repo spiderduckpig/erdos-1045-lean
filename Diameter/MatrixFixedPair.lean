@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixFixed
+import Diameter.BuildAfterSecantComparison
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallCert10R21Group1
+import Diameter.BuildAfterMatrixOrder24
 
 @[expose] public section
 

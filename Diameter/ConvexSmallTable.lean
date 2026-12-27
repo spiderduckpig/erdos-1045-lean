@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConvexSmallCheck
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildAfterSmallCert10R24Group1
 
 @[expose] public section
 

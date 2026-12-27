@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallCert10R17Group1
+import Diameter.BuildAfterStationarySamples42Part01
 
 @[expose] public section
 

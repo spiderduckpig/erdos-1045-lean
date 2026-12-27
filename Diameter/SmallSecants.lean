@@ -1,6 +1,7 @@
 module
 
 public import Diameter.PerimeterPrice
+import Diameter.BuildAfterSmallPoles
 
 @[expose] public section
 

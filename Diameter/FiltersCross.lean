@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierAngular
+import Diameter.BuildAfterConvexSmallTest
 
 @[expose] public section
 

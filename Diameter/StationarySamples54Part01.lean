@@ -5,6 +5,7 @@ public import Diameter.StationaryDelta
 public import Diameter.StationaryDirections
 public import Diameter.StationaryCenter54
 public import Diameter.StationaryGrid54
+import Diameter.BuildAfterSecantFamily100Part01
 
 @[expose] public section
 

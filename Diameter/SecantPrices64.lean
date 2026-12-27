@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildAfterIntervalLayers
 
 /-!
 # Rational secant coefficients at order 64

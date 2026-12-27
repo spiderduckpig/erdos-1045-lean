@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixJointPairs
 public import Diameter.MatrixDigits
 public import Diameter.SecantPriceTable
+import Diameter.BuildAfterMatrixJointUpper
 
 @[expose] public section
 

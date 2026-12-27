@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersGrid
+import Diameter.BuildAfterMatrixRoot62
 
 @[expose] public section
 

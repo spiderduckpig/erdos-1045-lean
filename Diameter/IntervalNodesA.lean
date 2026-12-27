@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalNodeData
+import Diameter.BuildAfterBoxSamplesB
 
 @[expose] public section
 

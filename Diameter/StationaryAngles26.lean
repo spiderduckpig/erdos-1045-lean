@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryOrder26
 public import Diameter.StationaryAngles
+import Diameter.BuildAfterSecantRootPrices20
 
 @[expose] public section
 

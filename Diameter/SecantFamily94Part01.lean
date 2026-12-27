@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantTicks94
 import Diameter.SecantFamily92
+import Diameter.BuildAfterConvexSmallTable
 
 /-!
 # Integer comparisons for order 94

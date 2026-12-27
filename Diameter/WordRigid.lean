@@ -1,6 +1,7 @@
 module
 
 public import Diameter.RegularRigidity
+import Diameter.BuildAfterConvexForce
 
 /-!
 # Labeled distances and rigid motions of the plane

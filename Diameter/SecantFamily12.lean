@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantLosing12
+import Diameter.BuildAfterSecantTicks94
 
 /-!
 # Integer comparisons for order 12

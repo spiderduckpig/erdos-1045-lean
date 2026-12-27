@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallSixCost
 public import Diameter.SmallPositive
+import Diameter.BuildAfterStationaryAngles70
 
 @[expose] public section
 

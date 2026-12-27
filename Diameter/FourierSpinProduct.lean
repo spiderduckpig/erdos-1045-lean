@@ -3,6 +3,7 @@ module
 public import Diameter.FourierSpeeds
 public import Diameter.FourierPairEstimates
 public import Diameter.WordEdgePhase
+import Diameter.BuildAfterConeDualSums
 
 /-!
 # Product differences for rotating chords

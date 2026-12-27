@@ -7,6 +7,7 @@ public import Diameter.SecantGap14
 public import Diameter.SecantWinner14
 public import Diameter.StationaryTrial14
 public import Diameter.WordSecant
+import Diameter.BuildAfterStationarySelected36
 
 /-!
 # All secant comparisons for matched words of order 14

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples112MidPart01
+import Diameter.BuildAfterBoxSamplesH
 
 @[expose] public section
 

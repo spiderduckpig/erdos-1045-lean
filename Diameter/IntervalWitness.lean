@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalGrid
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildAfterSmallCert10R1
 
 @[expose] public section
 

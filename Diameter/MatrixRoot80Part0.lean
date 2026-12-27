@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixRoot80Input
+import Diameter.BuildAfterIntervalProofI
 
 @[expose] public section
 

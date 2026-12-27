@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantTicks
 public import Diameter.IntervalComplex
 public import Mathlib.Analysis.Real.Pi.Bounds
+import Diameter.BuildAfterProjectionCached
 
 /-!
 # Checking a table of secant prices

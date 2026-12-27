@@ -6,6 +6,7 @@ public import Diameter.IntervalFinite
 public import Diameter.FiltersGrid
 public import Diameter.TailComplete
 public import Diameter.TailPairs
+import Diameter.BuildAfterFrozenActualSlots
 
 @[expose] public section
 

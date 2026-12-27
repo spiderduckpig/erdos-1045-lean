@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.BoxMonotone
 public import Diameter.TailScale
+import Diameter.BuildAfterFiltersPeak
 
 @[expose] public section
 

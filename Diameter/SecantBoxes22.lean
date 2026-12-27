@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantBoxes22Part02
+import Diameter.BuildAfterMatrixRoot100Part3
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalFast
+import Diameter.BuildAfterIntervalScoresI
 
 @[expose] public section
 

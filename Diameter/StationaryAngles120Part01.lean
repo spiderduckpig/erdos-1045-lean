@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryOrder120
 public import Diameter.StationaryAngles
+import Diameter.BuildAfterRegularMediumGrid
 
 @[expose] public section
 

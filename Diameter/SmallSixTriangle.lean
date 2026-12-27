@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallFour
+import Diameter.BuildAfterMatrixRoot72
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenRoot
 public import Diameter.AlgebraLarge
+import Diameter.BuildAfterGraphConstants
 
 @[expose] public section
 

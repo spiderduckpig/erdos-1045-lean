@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixJointIndex
 public import Diameter.MatrixDirect
+import Diameter.BuildAfterWordJointDefs
 
 @[expose] public section
 

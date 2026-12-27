@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.ConeDualLegal
 public import Diameter.ConeLayers
 public import Diameter.PerimeterBoundary
+import Diameter.BuildAfterFiltersCalc
 
 @[expose] public section
 

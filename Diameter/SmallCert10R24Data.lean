@@ -4,6 +4,7 @@ public import Diameter.SmallFastFrame
 
 public import Diameter.GraphMatrixLower
 import Diameter.SmallCert10R23
+import Diameter.BuildAfterMatrixRoot124Gram
 
 @[expose] public section
 

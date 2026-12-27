@@ -6,6 +6,7 @@ public import Diameter.MatrixFrame30
 public import Diameter.SecantPrices30
 public import Diameter.StationaryOrder30
 import Diameter.MatrixJoint30
+import Diameter.BuildAfterStationarySamples124MidPart02
 
 @[expose] public section
 

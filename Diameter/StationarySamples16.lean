@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryEvaluator
 public import Diameter.StationaryGrid16
+import Diameter.BuildAfterSmallCert8R4
 
 @[expose] public section
 

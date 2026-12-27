@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.SecantJointDefs
+import Diameter.BuildAfterSecantJointPair
 
 /-!
 # Eliminating the sign of the angular increment

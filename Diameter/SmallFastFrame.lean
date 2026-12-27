@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallBound
+import Diameter.BuildAfterSaturationPackRadix
 
 @[expose] public section
 

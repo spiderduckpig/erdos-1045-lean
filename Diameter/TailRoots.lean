@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.FourierEdge
+import Diameter.BuildAfterFrozenEstimate
 
 @[expose] public section
 

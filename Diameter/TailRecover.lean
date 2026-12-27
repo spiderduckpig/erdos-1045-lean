@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.TailComplete
+import Diameter.BuildAfterGraphSpecial
 
 @[expose] public section
 

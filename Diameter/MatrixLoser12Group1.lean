@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixLoser12Input
 import Diameter.MatrixLoser12Group0
+import Diameter.BuildAfterStationaryAngles32
 
 @[expose] public section
 

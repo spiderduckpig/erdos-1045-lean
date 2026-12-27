@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryHalf
+import Diameter.BuildAfterTailBulkScaled
 
 /-! # A sparse block formula for the upper sampling test -/
 

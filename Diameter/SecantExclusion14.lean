@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantBoxes14
 public import Diameter.SecantRootPrices14
+import Diameter.BuildAfterSecantLow12
 
 /-!
 # Exclusion certificates for the individual order-14 words

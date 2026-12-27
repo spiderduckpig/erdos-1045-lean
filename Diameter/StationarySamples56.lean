@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples56Part01
+import Diameter.BuildAfterFiltersProofMedium
 
 @[expose] public section
 

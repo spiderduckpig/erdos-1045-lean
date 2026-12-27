@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantFamily106
 public import Diameter.StationaryCenter
 public import Diameter.StationaryCenter106
+import Diameter.BuildAfterStationaryValue70
 
 /-!
 # Secant prices on the stationary neighborhood at order 106

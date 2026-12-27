@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.IntervalPotentialChecks
 public import Diameter.FiltersSelected
 public import Diameter.FiltersTablesA
+import Diameter.BuildAfterConvexLowBounds
 
 @[expose] public section
 

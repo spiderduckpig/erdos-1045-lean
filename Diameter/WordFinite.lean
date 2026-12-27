@@ -3,6 +3,7 @@ module
 public import Diameter.WordFilter
 public import Diameter.FiltersSmall
 public import Diameter.FiltersProofMedium
+import Diameter.BuildAfterBoxSampleV
 
 /-!
 # Applying the finite orbit tables

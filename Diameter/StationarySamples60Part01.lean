@@ -5,6 +5,7 @@ public import Diameter.StationaryDelta
 public import Diameter.StationaryDirections
 public import Diameter.StationaryCenter60
 public import Diameter.StationaryGrid60
+import Diameter.BuildAfterMatrixRoot68Input
 
 @[expose] public section
 

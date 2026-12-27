@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildAfterSecantTicks58
 
 /-!
 # Rational secant coefficients at order 60

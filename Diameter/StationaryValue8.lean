@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryValue
 public import Diameter.StationaryOrder8
+import Diameter.BuildAfterSecantClose44
 
 @[expose] public section
 

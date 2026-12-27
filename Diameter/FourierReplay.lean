@@ -4,6 +4,7 @@ public import Diameter.FourierHeight
 public import Diameter.FourierRadius
 public import Diameter.IntervalPlain
 public import Diameter.SecantRectangleCheck
+import Diameter.BuildAfterProjectionPSDSound
 
 /-!
 # Finite replay of the rectangle inequalities at each dual step

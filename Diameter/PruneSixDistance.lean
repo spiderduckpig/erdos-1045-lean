@@ -3,6 +3,7 @@ module
 public import Diameter.SmallSix
 public import Diameter.WordTarget
 public import Diameter.WordRephase
+import Diameter.BuildAfterSmallSixEquality
 
 /-!
 # Equality in the six-site triangle bound

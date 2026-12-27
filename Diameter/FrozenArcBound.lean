@@ -5,6 +5,7 @@ public import Diameter.FrozenAngle
 public import Diameter.FrozenTurn
 public import Diameter.ConeArc
 public import Diameter.TailOmega
+import Diameter.BuildAfterIntervalFourthInput
 
 @[expose] public section
 

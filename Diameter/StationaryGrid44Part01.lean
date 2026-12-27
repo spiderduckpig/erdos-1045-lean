@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryPacked
 import Diameter.StationarySamples42
+import Diameter.BuildAfterSmallCert10R18Group1
 
 @[expose] public section
 

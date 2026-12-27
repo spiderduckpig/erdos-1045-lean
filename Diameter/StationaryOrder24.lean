@@ -3,6 +3,7 @@ module
 public import Diameter.StationarySamples24
 public import Diameter.StationaryDirections
 public import Diameter.WordEdges
+import Diameter.BuildAfterMatrixRoot24Gram
 
 /-! # The certified balanced stationary root at order 24 -/
 

@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationarySineCheck
 public import Diameter.StationaryOrder8
+import Diameter.BuildAfterStationaryCenter48
 
 @[expose] public section
 

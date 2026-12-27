@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordLowRegion
 public import Diameter.SecantFamily14
+import Diameter.BuildAfterSecantClose80
 
 /-!
 # Comparison bounds at order 14

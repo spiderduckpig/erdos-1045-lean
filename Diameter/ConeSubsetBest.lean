@@ -5,6 +5,7 @@ public import Diameter.FiltersPrices
 public import Diameter.FiltersSmall
 public import Diameter.IntervalScoresSmall
 public import Mathlib.Tactic.IntervalCases
+import Diameter.BuildAfterStationaryGrid110MidPart01
 
 /-! # Sign bounds at orders 20 through 32 -/
 

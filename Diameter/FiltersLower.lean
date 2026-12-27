@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersStability
+import Diameter.BuildAfterFiltersOrientation
 
 @[expose] public section
 

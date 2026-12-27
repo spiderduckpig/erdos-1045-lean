@@ -7,6 +7,7 @@ public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import Mathlib.Data.Fintype.BigOperators
 public import Mathlib.Data.Nat.Dist
 public import Mathlib.Tactic.FieldSimp
+import Diameter.BuildAfterSecantTicks72
 
 @[expose] public section
 

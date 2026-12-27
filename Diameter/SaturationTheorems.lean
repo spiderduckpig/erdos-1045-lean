@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SaturationFull
+import Diameter.BuildAfterSaturationSineSites
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixLoser12Proof
 public import Diameter.MatrixLoser12Group0
 public import Diameter.MatrixLoser12Group1
+import Diameter.BuildAfterMatrixRoot78
 
 @[expose] public section
 

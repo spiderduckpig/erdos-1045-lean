@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallSixPrice
+import Diameter.BuildAfterFourierLowGrid
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FrozenStep
+import Diameter.BuildAfterPerimeterCell
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples82Part01
+import Diameter.BuildAfterSecantFamily124Part01
 
 @[expose] public section
 

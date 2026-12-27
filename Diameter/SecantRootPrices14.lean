@@ -5,6 +5,7 @@ public import Diameter.SecantFamily14
 public import Diameter.SecantLift
 public import Diameter.StationaryOrder14
 public import Diameter.StationaryBoxes
+import Diameter.BuildAfterMatrixRoot54Gram
 
 /-!
 # Secant prices at the isolated 14-point root

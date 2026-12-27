@@ -2,6 +2,7 @@ module
 
 public import Diameter.TailComplete
 public import Diameter.TailCross
+import Diameter.BuildAfterBoxChartDeriv
 
 /-!
 # The reference model and its mixed term for a general center displacement

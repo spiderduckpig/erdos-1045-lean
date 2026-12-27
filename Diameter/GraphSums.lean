@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphOrder
+import Diameter.BuildAfterGraphHub
 
 /-! # Summing a supported array over its ordered contacts -/
 

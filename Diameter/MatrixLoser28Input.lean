@@ -6,6 +6,7 @@ public import Diameter.MatrixLoser28Data
 public import Diameter.MatrixOrder28
 public import Diameter.SecantTicks28
 public import Diameter.SecantFamilyReference
+import Diameter.BuildAfterSecantFinal24
 
 @[expose] public section
 

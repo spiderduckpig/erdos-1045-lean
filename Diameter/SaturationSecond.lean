@@ -4,6 +4,7 @@ public import Diameter.SaturationVariation
 public import Mathlib.Analysis.Calculus.Deriv.MeanValue
 public import Mathlib.Analysis.Calculus.Deriv.Inv
 public import Mathlib.Analysis.Calculus.Deriv.Pow
+import Diameter.BuildAfterSaturationBridge
 
 @[expose] public section
 

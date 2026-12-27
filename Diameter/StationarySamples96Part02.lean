@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples96Part01
+import Diameter.BuildAfterFiltersDecisionH
 
 @[expose] public section
 

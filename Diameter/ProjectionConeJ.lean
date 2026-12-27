@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierLayer
+import Diameter.BuildAfterFiltersUsable
 
 /-!
 # The edge multiplier and quadratic form for the cone estimate

@@ -2,6 +2,7 @@ module
 
 public import Diameter.ProjectionEntropy
 public import Mathlib.Algebra.QuadraticDiscriminant
+import Diameter.BuildAfterPerimeterTangent
 
 /-!
 # Weighted estimates for symmetric positive kernels

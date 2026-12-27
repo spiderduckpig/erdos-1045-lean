@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryChunks
 public import Diameter.StationaryGrid34
+import Diameter.BuildAfterSmallCert10R11Group2
 
 @[expose] public section
 

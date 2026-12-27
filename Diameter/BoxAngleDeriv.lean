@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.EvenContactDefs
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+import Diameter.BuildAfterStationaryDeformScore
 
 @[expose] public section
 

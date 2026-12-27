@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot50Part0
 public import Diameter.MatrixRoot50Part1
+import Diameter.BuildAfterFourierTangent
 
 @[expose] public section
 

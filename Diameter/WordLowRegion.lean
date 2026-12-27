@@ -4,6 +4,7 @@ public import Diameter.WordLowAngles
 public import Diameter.IntervalLowCaps
 public import Diameter.ConvexLowCaps
 public import Diameter.FourierLowCaps
+import Diameter.BuildAfterStationarySelected42
 
 /-!
 # The secant comparison region for ordered optimal realizations

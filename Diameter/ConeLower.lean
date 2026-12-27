@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConeSecond
 public import Diameter.ConeCutLayers
+import Diameter.BuildAfterWordRecover
 
 @[expose] public section
 

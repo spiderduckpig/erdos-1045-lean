@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples120MidPart01
+import Diameter.BuildAfterGraphWordTable
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantFamily120Part01
+import Diameter.BuildAfterSecantBoxes14
 
 @[expose] public section
 

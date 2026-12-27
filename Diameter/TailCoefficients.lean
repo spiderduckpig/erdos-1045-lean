@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.FourierBounds
+import Diameter.BuildAfterTailFrame
 
 @[expose] public section
 

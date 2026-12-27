@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantGap28Part01
+import Diameter.BuildAfterIntervalPotentialProofG
 
 @[expose] public section
 

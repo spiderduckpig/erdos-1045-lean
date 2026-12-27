@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixRoot76Input
+import Diameter.BuildAfterMatrixRoot76Part0
 
 @[expose] public section
 

@@ -4,6 +4,7 @@ public import Diameter.FiltersGeo
 public import Diameter.FiltersPriced
 public import Diameter.FiltersRates
 public import Diameter.TailAngularFilter
+import Diameter.BuildAfterBaseGreen
 
 @[expose] public section
 

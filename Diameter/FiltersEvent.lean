@@ -5,6 +5,7 @@ public import Diameter.FourierAngular
 public import Diameter.IntervalAngles
 public import Diameter.IntervalLayers
 public import Diameter.TailComplete
+import Diameter.BuildAfterWordGridRegion
 
 @[expose] public section
 

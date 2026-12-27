@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersPrices
+import Diameter.BuildAfterStationaryGrid96Part01
 
 @[expose] public section
 

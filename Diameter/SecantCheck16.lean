@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantPriceTable
 public import Diameter.SecantTicks16
+import Diameter.BuildAfterSecantRootPrices14
 
 /-!
 # Triangular price certificates at order 16

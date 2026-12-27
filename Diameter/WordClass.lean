@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Word
+import Diameter.BuildAfterSaturationSinePivot
 
 /-!
 # Classification of balanced antiperiodic triples

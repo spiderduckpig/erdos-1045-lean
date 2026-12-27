@@ -1,6 +1,7 @@
 module
 
 public import Diameter.BaseGreenGrid
+import Diameter.BuildAfterFourierCurve
 
 /-!
 # Midpoint quadrature on the quarter grid

@@ -6,6 +6,7 @@ public import Diameter.MatrixLoser20Data
 public import Diameter.MatrixOrder20
 public import Diameter.SecantTicks20
 public import Diameter.SecantFamilyReference
+import Diameter.BuildAfterIntervalPotentialProofD
 
 @[expose] public section
 

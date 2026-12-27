@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordRadial
 public import Diameter.TailMean
+import Diameter.BuildAfterFrozenArcBound
 
 /-!
 # A support inequality for the normal coordinate and the radial cost

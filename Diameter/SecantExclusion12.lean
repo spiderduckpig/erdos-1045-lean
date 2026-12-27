@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantBoxes12
 public import Diameter.SecantRootPrices12
+import Diameter.BuildAfterConvexLow
 
 /-!
 # Exclusion certificates for the individual order-12 words

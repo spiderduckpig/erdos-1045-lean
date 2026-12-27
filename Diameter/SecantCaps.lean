@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.Secant
 public import Diameter.SecantAngles
 public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+import Diameter.BuildAfterMatrixParameters
 
 /-!
 # From regular-chord bounds to the relative secant

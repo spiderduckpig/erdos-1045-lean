@@ -5,6 +5,7 @@ public import Diameter.StationaryValue8
 public import Diameter.StationaryValue10
 public import Diameter.StationaryValue12
 public import Diameter.StationaryValue14
+import Diameter.BuildAfterSecantWinner14
 
 @[expose] public section
 

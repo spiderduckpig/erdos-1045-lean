@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalFast
+import Diameter.BuildAfterMatrixRoot78Part0
 
 @[expose] public section
 

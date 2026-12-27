@@ -2,6 +2,7 @@ module
 
 public import Diameter.FiltersEnergy
 public import Diameter.IntervalPi
+import Diameter.BuildAfterIntervalAngles
 
 @[expose] public section
 

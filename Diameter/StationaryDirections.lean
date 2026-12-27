@@ -3,6 +3,7 @@ module
 public import Diameter.StationaryCertificate
 public import Diameter.IntervalComplex
 public import Diameter.Regular
+import Diameter.BuildAfterIntervalInverse
 
 /-! # Regular directions for the rotation gauge -/
 

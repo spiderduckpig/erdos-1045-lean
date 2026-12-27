@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixJointMix
 public import Diameter.SecantJointData
+import Diameter.BuildAfterProjectionJointFixed
 
 @[expose] public section
 

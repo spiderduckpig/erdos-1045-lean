@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalFourthInput
 public import Diameter.IntervalFourthSum
+import Diameter.BuildAfterPerimeterIntegral
 
 @[expose] public section
 

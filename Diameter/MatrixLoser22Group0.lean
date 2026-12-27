@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixLoser22Input
+import Diameter.BuildAfterMatrixRoot102Part3
 
 @[expose] public section
 

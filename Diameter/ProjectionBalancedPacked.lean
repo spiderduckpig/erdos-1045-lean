@@ -2,6 +2,7 @@ module
 
 public import Diameter.ProjectionDense
 public import Diameter.MatrixBalancedFast
+import Diameter.BuildAfterBoxCycle
 
 @[expose] public section
 

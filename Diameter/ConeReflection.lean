@@ -4,6 +4,7 @@ public import Diameter.Fourier
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.NormNum
 public import Mathlib.Tactic.Positivity
+import Diameter.BuildAfterSaturationStress
 
 /-!
 # A bound on the reflected Fourier mode

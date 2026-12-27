@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersSamples
+import Diameter.BuildAfterIntervalPotentialChecks
 
 @[expose] public section
 

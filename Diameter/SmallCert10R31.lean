@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallCert10R31Group2
+import Diameter.BuildAfterSecantFamily112Part01
 
 @[expose] public section
 

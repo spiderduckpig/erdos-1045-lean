@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.FrozenFields
+import Diameter.BuildAfterProjectionCone
 
 @[expose] public section
 

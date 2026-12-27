@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryRemainder
+import Diameter.BuildAfterStationaryLinear
 
 /-! # The linearized stationary system as a square matrix -/
 

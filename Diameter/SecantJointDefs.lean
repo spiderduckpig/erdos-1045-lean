@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.SecantReference
+import Diameter.BuildAfterMatrixOrder16Link
 
 /-!
 # A common quadratic comparison across words

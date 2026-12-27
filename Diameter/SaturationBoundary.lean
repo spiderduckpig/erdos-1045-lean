@@ -2,6 +2,7 @@ module
 
 public import Diameter.SaturationVariation
 public import Mathlib.Analysis.Complex.Schwarz
+import Diameter.BuildAfterFiltersEnergy
 
 @[expose] public section
 

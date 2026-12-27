@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationarySparse
 public import Diameter.StationaryGrid8
+import Diameter.BuildAfterSecantAngles
 
 @[expose] public section
 

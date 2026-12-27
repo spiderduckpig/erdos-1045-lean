@@ -6,6 +6,7 @@ public import Diameter.SecantLift
 public import Diameter.ConePolygon
 public import Diameter.SecantPrices16
 public import Diameter.Base
+import Diameter.BuildAfterMatrixFrame22
 
 @[expose] public section
 

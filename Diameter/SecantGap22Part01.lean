@@ -6,6 +6,7 @@ public import Diameter.StationaryLog
 public import Diameter.IntervalTrials
 public import Diameter.MatrixLoser22Data
 import Diameter.MatrixLoser22Group4
+import Diameter.BuildAfterStationarySamples112MidPart03
 
 /-!
 # Absolute comparison target for the order-22 exclusion tests

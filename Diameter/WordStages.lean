@@ -3,6 +3,7 @@ module
 public import Diameter.WordRegion
 public import Diameter.ConeDualVerified
 public import Diameter.IntervalPlainBounds
+import Diameter.BuildAfterProjectionPSDEntries
 
 /-!
 # Induction over the finite chord-layer certificates

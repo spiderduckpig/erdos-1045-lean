@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryValue
 public import Diameter.StationaryOrder10
+import Diameter.BuildAfterSmallCert10R9
 
 @[expose] public section
 

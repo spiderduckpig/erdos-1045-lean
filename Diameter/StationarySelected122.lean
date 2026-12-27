@@ -3,6 +3,7 @@ module
 public import Diameter.StationarySelected
 public import Diameter.StationaryAngles122
 public import Diameter.StationaryValue122
+import Diameter.BuildAfterSecantReduction
 
 @[expose] public section
 

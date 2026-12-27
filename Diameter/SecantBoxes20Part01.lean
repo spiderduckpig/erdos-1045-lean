@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantFamily20
 public import Diameter.SecantFamilyReference
 import Diameter.SecantGap18
+import Diameter.BuildAfterMatrixRoot90Part0
 
 /-!
 # Exact geometric and scalar inputs for the order-20 exclusions

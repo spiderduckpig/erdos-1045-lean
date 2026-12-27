@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryBoxes
 public import Diameter.SecantLocalization
+import Diameter.BuildAfterStationaryCenter80
 
 /-! # Rotation and sine energy certificates for the balanced reference -/
 

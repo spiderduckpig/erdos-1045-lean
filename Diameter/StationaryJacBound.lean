@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryDirections
+import Diameter.BuildAfterStationaryFast
 
 /-! # Uniform magnitude bounds on the Jacobian of the Cartesian equations -/
 

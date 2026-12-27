@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantFamily126Part01
+import Diameter.BuildAfterStationaryGrid86Part01
 
 @[expose] public section
 

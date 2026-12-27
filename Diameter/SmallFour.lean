@@ -3,6 +3,7 @@ module
 public import Diameter.SmallWitness
 public import Diameter.EvenCut
 public import Mathlib.Data.Fintype.EquivFin
+import Diameter.BuildAfterFiltersBatch
 
 @[expose] public section
 

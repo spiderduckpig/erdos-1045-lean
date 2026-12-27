@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.StationaryAngles12
+import Diameter.BuildAfterWordCheck16
 
 /-! # A feasible strict trial at order 12 -/
 

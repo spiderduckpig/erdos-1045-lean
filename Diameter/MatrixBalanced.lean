@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixDigits
 public import Diameter.ProjectionDirect
 public import Diameter.SecantFamily
+import Diameter.BuildAfterSecantTicks42
 
 @[expose] public section
 

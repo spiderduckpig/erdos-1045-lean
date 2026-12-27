@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.IntervalPotentialChecks
 public import Diameter.FiltersSelected
 public import Diameter.FiltersTablesG
+import Diameter.BuildAfterIntervalProofZ
 
 @[expose] public section
 

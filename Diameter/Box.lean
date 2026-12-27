@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Ring
+import Diameter.BuildAfterSecantTicks48
 
 @[expose] public section
 

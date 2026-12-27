@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantTicks102
 import Diameter.SecantFamily100
+import Diameter.BuildAfterStationarySamples56Part01
 
 /-!
 # Integer comparisons for order 102

@@ -3,6 +3,7 @@ module
 public import Diameter.StationarySelected
 public import Diameter.StationaryAngles124
 public import Diameter.StationaryValue124
+import Diameter.BuildAfterMatrixRoot122Mid
 
 @[expose] public section
 

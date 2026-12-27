@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot108Input
 import Diameter.MatrixRoot108Part0
+import Diameter.BuildAfterSecantBoxes24
 
 @[expose] public section
 

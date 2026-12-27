@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantHarmonic
 public import Diameter.FourierEdge
+import Diameter.BuildAfterStationaryAuto
 
 /-!
 # From angle bounds to a quadratic correction

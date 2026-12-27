@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples106Mid
+import Diameter.BuildAfterSecantClose100
 
 @[expose] public section
 

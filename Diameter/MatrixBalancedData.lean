@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixBalancedFast
+import Diameter.BuildAfterSecantJointBound
 
 @[expose] public section
 

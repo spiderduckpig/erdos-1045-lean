@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionConeScalar
+import Diameter.BuildAfterFrozenChain
 
 /-!
 # The exceptional second harmonic of the cone estimate

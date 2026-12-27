@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionConeJ
+import Diameter.BuildAfterConvexDirection
 
 /-!
 # A scalar criterion for the cone quadratic form

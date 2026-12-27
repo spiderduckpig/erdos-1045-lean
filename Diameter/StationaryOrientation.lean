@@ -3,6 +3,7 @@ module
 public import Diameter.StationaryBalance
 public import Diameter.StationarySelected
 public import Diameter.WordGauge
+import Diameter.BuildAfterSecantCenters
 
 /-! # Orientation and vanishing gauge multipliers of the selected reference -/
 

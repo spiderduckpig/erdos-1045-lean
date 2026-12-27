@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConeLower
 public import Diameter.ConeTables
+import Diameter.BuildAfterFrozenState
 
 @[expose] public section
 

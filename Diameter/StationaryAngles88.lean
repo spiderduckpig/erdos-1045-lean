@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryOrder88
 public import Diameter.StationaryAngles
+import Diameter.BuildAfterIntervalPotentialProofF
 
 @[expose] public section
 

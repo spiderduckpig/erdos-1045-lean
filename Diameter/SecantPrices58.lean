@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildAfterMatrixLoser16Data
 
 /-!
 # Rational secant coefficients at order 58

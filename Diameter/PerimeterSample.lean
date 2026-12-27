@@ -3,6 +3,7 @@ module
 public import Diameter.PerimeterGreen
 public import Diameter.IntervalPi
 public import Diameter.IntervalLog
+import Diameter.BuildAfterTailFilter
 
 @[expose] public section
 

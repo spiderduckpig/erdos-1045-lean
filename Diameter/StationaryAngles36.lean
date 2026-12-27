@@ -2,6 +2,7 @@ module
 
 public import Diameter.StationaryOrder36
 public import Diameter.StationaryAngles
+import Diameter.BuildAfterIntervalScoresMedium
 
 @[expose] public section
 

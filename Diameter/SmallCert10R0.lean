@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphMatrixLower
 import Diameter.SmallCert8R8
+import Diameter.BuildAfterMatrixRoot90Gram
 
 @[expose] public section
 

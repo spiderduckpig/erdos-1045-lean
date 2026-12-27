@@ -3,6 +3,7 @@ module
 public import Diameter.WordDirections
 public import Diameter.WordGauge
 public import Diameter.TailRotation
+import Diameter.BuildAfterBaseGreenBounds
 
 /-!
 # Recovering the normalized polygon from the mean-zero angles and centers

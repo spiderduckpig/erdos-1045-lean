@@ -1,6 +1,7 @@
 module
 
 public import Diameter.IntervalTurn
+import Diameter.BuildAfterSecantJointLinear
 
 /-!
 # Chord and rotation parameters at orders twelve and fourteen

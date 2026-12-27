@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.FrozenRadial
 public import Diameter.ConeBudget
 public import Diameter.ConeRadius
+import Diameter.BuildAfterBoxWindow
 
 @[expose] public section
 

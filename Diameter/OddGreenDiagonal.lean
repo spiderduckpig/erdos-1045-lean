@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.BoxGreen
 public import Diameter.BoxTrialBound
+import Diameter.BuildAfterMatrixRoot66
 
 /-!
 # Normalization and diagonal term for the support estimate

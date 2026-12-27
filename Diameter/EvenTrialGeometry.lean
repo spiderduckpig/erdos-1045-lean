@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.EvenTrialEdge
+import Diameter.BuildAfterFourierPairEstimates
 
 /-!
 # Geometry of a half-periodic trial

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.FrozenTrig
 public import Diameter.BoxPower
+import Diameter.BuildAfterSmallPositive
 
 @[expose] public section
 

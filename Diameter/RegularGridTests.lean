@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.RegularGridData
 public import Diameter.IntervalPi
 public import Diameter.IntervalFinite
+import Diameter.BuildAfterTailCross
 
 /-!
 # Tests for the fixed-point chord and price data

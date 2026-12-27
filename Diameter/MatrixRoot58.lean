@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot58Part0
 public import Diameter.MatrixRoot58Part1
+import Diameter.BuildAfterBaseTrapGrid
 
 @[expose] public section
 

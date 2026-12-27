@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionJointSector
+import Diameter.BuildAfterProjectionJointPrices
 
 /-!
 # Supports of measurements in the four groups of variables

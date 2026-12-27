@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryGrid126Mid
+import Diameter.BuildAfterStationaryValue124
 
 @[expose] public section
 

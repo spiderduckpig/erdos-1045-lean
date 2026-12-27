@@ -6,6 +6,7 @@ public import Diameter.SecantRootPrices24
 public import Diameter.MatrixRoot24
 public import Diameter.MatrixLoser24
 public import Diameter.WordGridRegion
+import Diameter.BuildAfterStationarySelected116
 
 /-!
 # Individual comparisons at order 24

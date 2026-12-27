@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FiltersBits
+import Diameter.BuildAfterConvexGreenBound
 
 @[expose] public section
 

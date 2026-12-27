@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples68Part01
+import Diameter.BuildAfterIntervalNodesD
 
 @[expose] public section
 

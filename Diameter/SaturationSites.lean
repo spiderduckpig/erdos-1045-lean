@@ -3,6 +3,7 @@ module
 public import Diameter.SaturationMotions
 public import Diameter.SaturationHinges
 public import Diameter.ConvexGreenBound
+import Diameter.BuildAfterWordOrder
 
 @[expose] public section
 

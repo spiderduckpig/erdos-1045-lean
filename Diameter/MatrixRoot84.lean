@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot84Part0
 public import Diameter.MatrixRoot84Part1
+import Diameter.BuildAfterWordLowRegion12
 
 @[expose] public section
 

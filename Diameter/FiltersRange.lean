@@ -5,6 +5,7 @@ public import Diameter.FiltersNumbers
 public import Diameter.IntervalAngles
 public import Diameter.IntervalLayers
 public import Diameter.IntervalTrials
+import Diameter.BuildAfterGraphForceCut
 
 @[expose] public section
 

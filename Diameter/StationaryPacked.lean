@@ -3,6 +3,7 @@ module
 public import Diameter.StationaryGrid
 public import Diameter.MatrixPackedCheck
 public import Mathlib.Data.Nat.Bitwise
+import Diameter.BuildAfterProjectionRadixRows
 
 /-! # Simultaneous bounds on all signed digits of a product row -/
 

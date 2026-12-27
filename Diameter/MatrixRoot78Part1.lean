@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixRoot78Input
+import Diameter.BuildAfterSmallCert10R30Group2
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantRows
 public import Diameter.WordNarrowGrid
+import Diameter.BuildAfterWordLowGeometry
 
 /-!
 # Global conclusions from the finite stationary tests

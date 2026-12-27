@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildAfterIntervalPixels
 
 /-!
 # Upper bounds for the two squared box constants

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FourierProjection
+import Diameter.BuildAfterFiltersDirect
 
 /-!
 # Fourier multipliers of the linearized radial force

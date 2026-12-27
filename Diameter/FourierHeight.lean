@@ -2,6 +2,7 @@ module
 
 public import Diameter.FourierPrices
 public import Diameter.IntervalSeries
+import Diameter.BuildAfterStationaryGrid68Part01
 
 /-!
 # Height caps for the finite angular tests

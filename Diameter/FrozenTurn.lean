@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.FrozenProduct
 public import Diameter.WordEdgePhase
 public import Diameter.FourierEdge
+import Diameter.BuildAfterBoxSampleP
 
 @[expose] public section
 

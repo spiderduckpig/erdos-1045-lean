@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.IntervalScore
 public import Diameter.FiltersTablesC
+import Diameter.BuildAfterBoxSamplesC
 
 @[expose] public section
 

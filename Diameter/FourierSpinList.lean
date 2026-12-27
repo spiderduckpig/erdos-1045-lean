@@ -3,6 +3,7 @@ module
 public import Diameter.FourierSpinNorm
 public import Diameter.FrozenArcBound
 public import Diameter.FrozenZero
+import Diameter.BuildAfterEvenContactDeriv
 
 /-!
 # Mean-zero periodic angle lists

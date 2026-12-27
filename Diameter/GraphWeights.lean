@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphRegular
 public import Mathlib.Tactic.Linarith
+import Diameter.BuildAfterIntervalTurn
 
 /-! # Constant weighted degrees in a contact graph of maximum degree two -/
 

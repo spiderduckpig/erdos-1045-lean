@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordRegion16
 public import Diameter.IntervalMiddle16
+import Diameter.BuildAfterStationarySelected38
 
 /-!
 # Geometric reduction at order sixteen

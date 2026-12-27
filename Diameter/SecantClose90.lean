@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantRootPrices90
 public import Diameter.MatrixRoot90
 public import Diameter.WordGridRegion
+import Diameter.BuildAfterMatrixRoot92Input
 
 /-!
 # The stationary comparison in the grid region at order 90

@@ -2,6 +2,7 @@ module
 
 public import Diameter.TailBulkScaled
 import Diameter.StationarySamples46
+import Diameter.BuildAfterMatrixFrame94
 
 @[expose] public section
 

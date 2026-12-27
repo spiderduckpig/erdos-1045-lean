@@ -3,6 +3,7 @@ module
 public import Diameter.StationarySelected
 public import Diameter.StationaryAngles100
 public import Diameter.StationaryValue100
+import Diameter.BuildAfterFiltersCover
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.FrozenChain
+import Diameter.BuildAfterIntervalNodesE
 
 @[expose] public section
 

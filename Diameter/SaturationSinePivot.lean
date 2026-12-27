@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallFrame
+import Diameter.BuildAfterStationaryRemainder
 
 @[expose] public section
 

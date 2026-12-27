@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallConclusion
 public import Diameter.StationarySine10
+import Diameter.BuildAfterSmallSymmetry
 
 @[expose] public section
 

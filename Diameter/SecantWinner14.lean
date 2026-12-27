@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantRootPrices14
 public import Diameter.SecantComparison
 public import Diameter.StationaryAngles14
+import Diameter.BuildAfterStationaryTrial14
 
 /-!
 # Comparison at the isolated root of order 14

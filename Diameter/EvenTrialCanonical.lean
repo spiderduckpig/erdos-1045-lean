@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.EvenTrialEnergy
 public import Diameter.EvenTrialPower
 public import Diameter.TailKernel
+import Diameter.BuildAfterConeCapRough
 
 /-!
 # First and third Fourier coefficients of the balanced edge field

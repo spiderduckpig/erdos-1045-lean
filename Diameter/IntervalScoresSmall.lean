@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.IntervalScore
+import Diameter.BuildAfterConeMediumCover
 
 @[expose] public section
 

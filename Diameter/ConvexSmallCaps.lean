@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildAfterMatrixLoser32Data
 
 @[expose] public section
 

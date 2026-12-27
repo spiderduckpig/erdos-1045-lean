@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildAfterIntervalLog
 
 /-!
 # Integer tests for contact and three-segment identities

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryGrid38Part01
+import Diameter.BuildAfterMatrixRoot102Gram
 
 @[expose] public section
 

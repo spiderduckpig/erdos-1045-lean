@@ -3,6 +3,7 @@ module
 public import Diameter.WordCheckAngles
 public import Diameter.IntervalPrice16
 public import Diameter.FiltersBest16
+import Diameter.BuildAfterPruneSixGeometry
 
 /-!
 # The order-sixteen instance of the finite induction

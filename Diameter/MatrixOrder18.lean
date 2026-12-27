@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionCholeskyProof
+import Diameter.BuildAfterStationaryGrid24Part01
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import Diameter.MatrixDigits
+import Diameter.BuildAfterSmallSliceWin10
 
 @[expose] public section
 

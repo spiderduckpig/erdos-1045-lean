@@ -5,6 +5,7 @@ public import Diameter.SecantCheck16
 public import Diameter.SecantLift
 public import Diameter.StationaryOrder16
 public import Diameter.StationaryBoxes
+import Diameter.BuildAfterMatrixFrame74
 
 /-!
 # Secant prices at the isolated sixteen-point root

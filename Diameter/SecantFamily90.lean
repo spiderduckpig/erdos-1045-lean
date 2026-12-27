@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SecantFamily90Part01
+import Diameter.BuildAfterMatrixFrame90
 
 @[expose] public section
 

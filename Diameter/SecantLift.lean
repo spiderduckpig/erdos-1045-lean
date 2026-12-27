@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.Regular
 public import Diameter.SecantRegular
+import Diameter.BuildAfterMatrixSparsePair
 
 /-!
 # Exact completion of the prescribed center increments

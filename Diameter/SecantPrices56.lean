@@ -1,6 +1,7 @@
 module
 
 public import Diameter.Defs
+import Diameter.BuildAfterFiltersBits
 
 /-!
 # Rational secant coefficients at order 56

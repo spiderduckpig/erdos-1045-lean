@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryGrid104MidPart01
+import Diameter.BuildAfterStationaryOrder102
 
 @[expose] public section
 

@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantRootPrices16
 public import Diameter.SecantComparison
 public import Diameter.StationaryAngles16
+import Diameter.BuildAfterConvexDirectionMoments
 
 /-!
 # Comparison at the isolated root of order sixteen

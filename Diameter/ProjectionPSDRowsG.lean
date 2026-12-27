@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionPSDCheck
+import Diameter.BuildAfterMatrixRoot74Part1
 
 @[expose] public section
 

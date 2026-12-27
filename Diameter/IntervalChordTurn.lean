@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.IntervalAngles
 public import Diameter.SecantLocalization
 public import Diameter.Convex
+import Diameter.BuildAfterEvenFixedSmooth
 
 @[expose] public section
 

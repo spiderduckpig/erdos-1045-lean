@@ -3,6 +3,7 @@ module
 public import Diameter.FourierLowCheck
 public import Diameter.FourierLowGrid
 public import Diameter.SecantRectangle
+import Diameter.BuildAfterFrozenValue
 
 /-!
 # Scalar soundness for the short cone chains

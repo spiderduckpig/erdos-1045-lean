@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ConeEntropy
+import Diameter.BuildAfterConvexSmallTrig
 
 @[expose] public section
 

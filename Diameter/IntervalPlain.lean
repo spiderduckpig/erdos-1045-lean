@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.ConeDualDefs
 public import Diameter.ConvexSmallCaps
+import Diameter.BuildAfterMatrixOrder32
 
 @[expose] public section
 

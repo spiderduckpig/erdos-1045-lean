@@ -6,6 +6,7 @@ public import Diameter.StationaryLog
 public import Diameter.IntervalTrials
 public import Diameter.MatrixLoser28Data
 import Diameter.MatrixLoser28Group0
+import Diameter.BuildAfterStationaryGrid124Mid
 
 /-!
 # Absolute comparison target for the order-28 exclusion tests

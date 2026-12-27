@@ -3,6 +3,7 @@ module
 public import Diameter.PerimeterIntegral
 public import Diameter.PerimeterActive
 public import Diameter.BaseMidpoint
+import Diameter.BuildAfterSmallSixBands
 
 /-!
 # Support on a quarter grid

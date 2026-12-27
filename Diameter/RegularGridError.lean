@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.RegularGrid
 public import Diameter.FourierLayer
 public import Diameter.FourierSpectrum
+import Diameter.BuildAfterWordJointCheck
 
 /-!
 # Propagating the chord grid through a quotient

@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordJointDefs
 public import Diameter.FiltersMoves
+import Diameter.BuildAfterFourierReplay126
 
 /-!
 # Verifying the count of differing signs in two packed half-words

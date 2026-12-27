@@ -2,6 +2,7 @@ module
 
 public import Diameter.FiltersTree
 public import Diameter.FiltersTablesH
+import Diameter.BuildAfterBoxSamplesD
 
 @[expose] public section
 

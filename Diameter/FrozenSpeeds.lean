@@ -2,6 +2,7 @@ module
 
 public import Diameter.Defs
 public import Diameter.FrozenSlot
+import Diameter.BuildAfterBoxError
 
 @[expose] public section
 

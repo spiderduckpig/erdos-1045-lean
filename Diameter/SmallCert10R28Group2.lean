@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallCert10R28Group1
+import Diameter.BuildAfterSecantRadius
 
 @[expose] public section
 

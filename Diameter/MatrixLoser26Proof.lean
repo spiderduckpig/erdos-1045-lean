@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixLoser26Input
 public import Diameter.SecantBoxes26
 public import Diameter.MatrixDigitsCheck
+import Diameter.BuildAfterMatrixRoot114Mid
 
 @[expose] public section
 

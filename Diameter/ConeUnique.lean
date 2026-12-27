@@ -2,6 +2,7 @@ module
 
 public import Diameter.WordContacts
 public import Diameter.WordGlobal
+import Diameter.BuildAfterWordReady
 
 @[expose] public section
 

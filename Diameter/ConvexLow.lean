@@ -4,6 +4,7 @@ public import Diameter.ConvexLowChain
 public import Diameter.ConvexLowLog
 public import Diameter.FourierLow
 public import Diameter.ProjectionLowOrder
+import Diameter.BuildAfterSecantJoint
 
 /-!
 # Matching of diameter contacts at orders twelve and fourteen

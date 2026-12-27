@@ -6,6 +6,7 @@ public import Diameter.FiltersAssemble
 public import Diameter.FiltersSelections
 public import Diameter.WordGridRegion
 public import Diameter.WordReady
+import Diameter.BuildAfterGraphNearby10
 
 /-!
 # Balanced contact words at orders 34 through 46

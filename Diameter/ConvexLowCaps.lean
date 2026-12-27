@@ -2,6 +2,7 @@ module
 
 public import Diameter.ConvexLow
 public import Diameter.WordLowData
+import Diameter.BuildAfterIntervalLowCaps
 
 /-!
 # Bounds for the comparison at orders twelve and fourteen

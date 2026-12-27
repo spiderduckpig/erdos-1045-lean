@@ -6,6 +6,7 @@ public import Diameter.GraphNearby8
 public import Diameter.StationaryDet8
 public import Diameter.StationarySlots8
 public import Diameter.SmallCert8R8
+import Diameter.BuildAfterSmallSymmetry8
 
 @[expose] public section
 

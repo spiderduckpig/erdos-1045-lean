@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.BoxSampleP
 public import Diameter.FiltersSamples
 public import Diameter.FiltersTablesC
+import Diameter.BuildAfterFiltersDecisionC
 
 @[expose] public section
 

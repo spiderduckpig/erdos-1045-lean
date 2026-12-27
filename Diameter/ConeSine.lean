@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ConeControl
+import Diameter.BuildAfterConeReal
 
 @[expose] public section
 

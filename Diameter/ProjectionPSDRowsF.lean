@@ -1,6 +1,7 @@
 module
 
 public import Diameter.ProjectionPSDCheck
+import Diameter.BuildAfterIntervalProofH
 
 @[expose] public section
 

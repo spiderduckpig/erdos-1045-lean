@@ -3,6 +3,7 @@ module
 public import Diameter.WordJointCheck
 public import Diameter.SecantJointData
 public import Diameter.FiltersSmall
+import Diameter.BuildAfterIntervalPotentialProofA
 
 /-!
 # Simultaneous comparison of sign words at orders twenty-two through thirty-two

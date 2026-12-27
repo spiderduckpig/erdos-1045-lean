@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantBoxes16
 public import Diameter.SecantWinner16
+import Diameter.BuildAfterStationarySelected40
 
 /-!
 # Exclusion certificates for the individual order-sixteen words

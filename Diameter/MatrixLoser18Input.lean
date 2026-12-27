@@ -6,6 +6,7 @@ public import Diameter.MatrixLoser18Data
 public import Diameter.MatrixOrder18
 public import Diameter.SecantTicks18
 public import Diameter.SecantFamilyReference
+import Diameter.BuildAfterStationaryGrid90
 
 @[expose] public section
 

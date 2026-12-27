@@ -2,6 +2,7 @@ module
 
 public import Diameter.FiltersPrices
 public import Diameter.IntervalScoresSmall
+import Diameter.BuildAfterSecantClose40
 
 @[expose] public section
 

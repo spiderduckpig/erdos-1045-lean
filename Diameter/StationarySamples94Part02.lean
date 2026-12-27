@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationarySamples94Part01
+import Diameter.BuildAfterSecantGap18
 
 @[expose] public section
 

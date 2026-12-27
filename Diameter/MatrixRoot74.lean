@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot74Part0
 public import Diameter.MatrixRoot74Part1
+import Diameter.BuildAfterConeMediumFacts
 
 @[expose] public section
 

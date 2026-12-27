@@ -1,6 +1,7 @@
 module
 
 public import Diameter.PerimeterSine
+import Diameter.BuildAfterSaturationSinePhase
 
 @[expose] public section
 

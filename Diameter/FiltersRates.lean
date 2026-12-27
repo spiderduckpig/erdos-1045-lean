@@ -2,6 +2,7 @@ module
 
 public import Diameter.FiltersGrid
 public import Diameter.TailCenter
+import Diameter.BuildAfterWordSecant
 
 @[expose] public section
 

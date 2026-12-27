@@ -3,6 +3,7 @@ module
 public import Diameter.StationarySelected
 public import Diameter.StationaryAngles86
 public import Diameter.StationaryValue86
+import Diameter.BuildAfterSecantSixteen
 
 @[expose] public section
 

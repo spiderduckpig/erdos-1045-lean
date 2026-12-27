@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixRoot16Input
 import Diameter.MatrixLoser16B
+import Diameter.BuildAfterStationarySamples86Part04
 
 @[expose] public section
 

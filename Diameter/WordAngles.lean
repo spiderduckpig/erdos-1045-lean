@@ -5,6 +5,7 @@ public import Diameter.WordCone
 public import Diameter.IntervalRotations
 public import Diameter.IntervalEndpoints
 public import Diameter.ConeField
+import Diameter.BuildAfterFrozenTurn
 
 /-!
 # Angular localization of boundary edges and matching diameters

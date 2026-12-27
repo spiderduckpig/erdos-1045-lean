@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixLoser28Proof
 public import Diameter.MatrixLoser28Group0
+import Diameter.BuildAfterSecantFinal18
 
 @[expose] public section
 

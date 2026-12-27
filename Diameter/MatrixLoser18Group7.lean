@@ -2,6 +2,7 @@ module
 
 public import Diameter.MatrixLoser18Input
 import Diameter.MatrixLoser18Group6
+import Diameter.BuildAfterFiltersReverseH
 
 @[expose] public section
 

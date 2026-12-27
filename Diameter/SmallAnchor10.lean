@@ -6,6 +6,7 @@ public import Diameter.GraphNearby10
 public import Diameter.StationaryDet10
 public import Diameter.StationarySlots10
 public import Diameter.SmallCert10R30
+import Diameter.BuildAfterStationarySelected118
 
 @[expose] public section
 

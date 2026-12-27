@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SaturationBlocks
+import Diameter.BuildAfterFrozenSolved
 
 @[expose] public section
 

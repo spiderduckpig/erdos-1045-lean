@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.SecantJointDefs
 public import Diameter.FiltersSector
+import Diameter.BuildAfterStationaryCenterRange
 
 /-!
 # Half-period pairing of the linear and constant remainders

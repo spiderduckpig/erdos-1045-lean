@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantFamily
 public import Diameter.SecantTicks90
 import Diameter.SecantFamily88
+import Diameter.BuildAfterMatrixFrame88
 
 /-!
 # Integer comparisons for order 90

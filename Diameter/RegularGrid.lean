@@ -3,6 +3,7 @@ module
 public import Diameter.Defs
 public import Diameter.RegularGridProof
 public import Diameter.PerimeterKernel
+import Diameter.BuildAfterWordJointPop
 
 /-!
 # Certified sine and cosine intervals and split prices
