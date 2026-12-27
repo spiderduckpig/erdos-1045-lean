@@ -3,6 +3,7 @@ module
 public import Diameter.MatrixJointCheck
 public import Diameter.MatrixJointGram32
 public import Diameter.MatrixFrame32
+import Diameter.SecantBoxes32
 
 @[expose] public section
 

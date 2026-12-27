@@ -1,6 +1,7 @@
 module
 
 public import Diameter.GraphMatrixLower
+import Diameter.SmallCert8R8
 
 @[expose] public section
 

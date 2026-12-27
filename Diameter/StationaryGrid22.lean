@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryGrid
+import Diameter.StationarySamples20
 
 @[expose] public section
 

@@ -5,6 +5,7 @@ public import Diameter.MatrixRoot22Gram
 public import Diameter.MatrixFrame22
 public import Diameter.SecantPrices22
 public import Diameter.StationaryOrder22
+import Diameter.MatrixJoint22
 
 @[expose] public section
 

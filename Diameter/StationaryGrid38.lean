@@ -1,6 +1,7 @@
 module
 
 public import Diameter.StationaryPacked
+import Diameter.StationarySamples36
 
 @[expose] public section
 

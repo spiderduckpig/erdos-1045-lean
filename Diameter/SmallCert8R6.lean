@@ -1,6 +1,7 @@
 module
 
 public import Diameter.SmallBound
+import Diameter.SmallCert8R5
 
 @[expose] public section
 

@@ -5,6 +5,7 @@ public import Diameter.SecantExclusion16
 public import Diameter.StationaryLog
 public import Diameter.IntervalTrials
 public import Diameter.MatrixLoser16Data
+import Diameter.MatrixRoot16Rows27
 
 /-!
 # Absolute comparison target for the order-sixteen exclusion tests

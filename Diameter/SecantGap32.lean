@@ -5,6 +5,7 @@ public import Diameter.SecantBoxes32
 public import Diameter.StationaryLog
 public import Diameter.IntervalTrials
 public import Diameter.MatrixLoser32Data
+import Diameter.MatrixLoser32Group0
 
 /-!
 # Absolute comparison target for the order-32 exclusion tests

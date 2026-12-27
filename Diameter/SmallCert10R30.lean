@@ -2,6 +2,7 @@ module
 
 public import Diameter.GraphMatrixLower
 public import Diameter.StationarySine10
+import Diameter.SmallCert10R9
 
 @[expose] public section
 

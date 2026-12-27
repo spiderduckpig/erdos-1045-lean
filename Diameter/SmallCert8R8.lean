@@ -2,6 +2,7 @@ module
 
 public import Diameter.SmallBound
 public import Diameter.StationarySine8
+import Diameter.SmallCert8R10
 
 @[expose] public section
 

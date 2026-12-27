@@ -5,6 +5,7 @@ public import Diameter.MatrixRoot18Gram
 public import Diameter.MatrixFrame18
 public import Diameter.SecantPrices18
 public import Diameter.StationaryOrder18
+import Diameter.SecantBoxes18
 
 @[expose] public section
 

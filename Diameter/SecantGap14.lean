@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantExclusion14
 public import Diameter.StationaryLog
 public import Diameter.MatrixLoser14Data
+import Diameter.MatrixLoser14Group2
 
 /-!
 # Absolute comparison target for the order-14 exclusion tests

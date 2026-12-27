@@ -5,6 +5,7 @@ public import Diameter.SecantBoxes28
 public import Diameter.StationaryLog
 public import Diameter.IntervalTrials
 public import Diameter.MatrixLoser28Data
+import Diameter.MatrixLoser28Group0
 
 /-!
 # Absolute comparison target for the order-28 exclusion tests

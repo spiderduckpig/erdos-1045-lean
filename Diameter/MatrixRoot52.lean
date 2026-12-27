@@ -5,6 +5,7 @@ public import Diameter.MatrixFrame52
 public import Diameter.MatrixRoot52Gram
 public import Diameter.SecantFamily52
 public import Diameter.StationaryCenter52
+import Diameter.MatrixRoot50
 
 @[expose] public section
 

@@ -5,6 +5,7 @@ public import Diameter.SecantBoxes22
 public import Diameter.StationaryLog
 public import Diameter.IntervalTrials
 public import Diameter.MatrixLoser22Data
+import Diameter.MatrixLoser22Group4
 
 /-!
 # Absolute comparison target for the order-22 exclusion tests

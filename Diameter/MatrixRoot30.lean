@@ -5,6 +5,7 @@ public import Diameter.MatrixRoot30Gram
 public import Diameter.MatrixFrame30
 public import Diameter.SecantPrices30
 public import Diameter.StationaryOrder30
+import Diameter.MatrixJoint30
 
 @[expose] public section
 

@@ -5,6 +5,7 @@ public import Diameter.SecantBoxes30
 public import Diameter.StationaryLog
 public import Diameter.IntervalTrials
 public import Diameter.MatrixLoser30Data
+import Diameter.MatrixLoser30Group0
 
 /-!
 # Absolute comparison target for the order-30 exclusion tests

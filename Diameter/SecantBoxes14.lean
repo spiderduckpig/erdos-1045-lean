@@ -4,6 +4,7 @@ public import Diameter.Defs
 public import Diameter.SecantBoxes
 public import Diameter.SecantFamily14
 public import Diameter.FiltersWord
+import Diameter.SecantGap12
 
 /-!
 # Certified rational vertex boxes for the 8 exclusion references
