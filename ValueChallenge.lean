@@ -69,20 +69,12 @@ theorem erdos_1045.variants.odd (n : ℕ) (hn : 3 ≤ n) (hodd : Odd n) :
     M n = Real.cos (π / (2 * n)) ^ (-((n : ℝ) * (n - 1))) * (n : ℝ) ^ n := by
   sorry
 
-/-- A primitive root of unity for a positive order. -/
-def regularRoot (n : ℕ) : ℂ := Complex.exp (2 * Real.pi * Complex.I / n)
-
-/-- The regular polygon with circumradius one, listed counterclockwise. -/
-def regular (n : ℕ) (i : Fin n) : ℂ := regularRoot n ^ i.val
-
-/-- The regular polygon scaled to diameter two for odd orders at least three. -/
-def oddRegular (n : ℕ) (i : Fin n) : ℂ :=
-  ((Real.cos (Real.pi / (2 * n)))⁻¹ : ℝ) * regular n i
-
-/-- For odd sizes at least three, equality characterizes the scaled regular polygon. -/
-theorem optimal_iff_oddRegular {n : ℕ} {z : Fin n → ℂ} (hn : 3 ≤ n) (hodd : Odd n) :
+/-- Equality holds precisely for similarities of the unit regular polygon
+with the prescribed radius, up to reindexing. -/
+theorem optimal_iff_vertices {n : ℕ} {z : Fin n → ℂ} (hn : 3 ≤ n) (hodd : Odd n) :
     Optimal z ↔ ∃ (u v : ℂ) (σ : Equiv.Perm (Fin n)), ‖u‖ = 1 ∧
-      ∀ i, z i = u * oddRegular n (σ i) + v := by
+      ∀ i, z i = u * (Complex.ofReal ((Real.cos (Real.pi / (2 * n)))⁻¹) *
+        (Complex.exp (2 * Real.pi * Complex.I / n)) ^ (σ i).val) + v := by
   sorry
 
 /-- The normalized maximum tends to exp (π² / 8) through odd sizes. -/
