@@ -1,4 +1,8 @@
-# The maximum product of distances for planar sets of diameter two
+We prove unconditionally an exact-value maximum product of distances for planar sets of diameter 2 (the Erdős–Herzog–Piranian problem, or Erdős Problem #1045) and give methods for the construction of the optimal shape for every number of points.
+
+We also compile the Lean statement of Erdős' conjecture given by Google DeepMind's Formal Conjectures project.
+
+
 
 **Brian Yu** · [Erdős problem 1045](https://www.erdosproblems.com/1045) · [Mathematical argument](https://github.com/spiderduckpig/erdos-1045/tree/651f846561407ae222c2a322118adcc54b97982e) · [Finite formula](METHOD.md)
 
