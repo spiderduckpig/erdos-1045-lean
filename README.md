@@ -1,6 +1,6 @@
 We prove unconditionally an exact-value maximum product of distances for planar sets of diameter 2 (the Erdős–Herzog–Piranian problem, or Erdős Problem #1045) and give methods for the construction of the optimal shape for every number of points.
 
-We also compile the Lean statement of Erdős' conjecture given by Google DeepMind's Formal Conjectures project.
+Our argument compiles and solves the Lean statement of Erdős Problem 1045 given by Google DeepMind's Formal Conjectures project, which gives formal statements of mathematical conjectures. 
 
 
 
