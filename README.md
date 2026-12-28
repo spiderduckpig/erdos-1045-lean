@@ -8,7 +8,7 @@ Our argument compiles and solves the Lean statement of Erdős Problem 1045 given
 
 Place $n$ points $z_0,\ldots,z_{n-1}$ in the plane with all mutual distances at most two. Write
 
-$$M_n=\max_z\prod_i\prod_{j\ne i}|z_i-z_j|=\max_z\prod_{i<j}|z_i-z_j|^2.$$
+$$M_n=\max_z\prod_i\prod_{j\ne i}|z_i-z_j|=\max_z\prod_{i \lt j}|z_i-z_j|^2.$$
 
 **For each $n$ there is a single maximizing shape.** Any two maximizers agree after translation, rotation and relabeling. Reflections are unnecessary. Repeated points are allowed in the domain. The empty product gives $M_0=M_1=1$, and $M_2=4$.
 
